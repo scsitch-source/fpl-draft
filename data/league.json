@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T21:23:16.804812+00:00",
+  "generated_at": "2026-11-30T02:47:17.691206+00:00",
   "league": {
     "id": 6038,
     "name": "FPL Draft 26/7",
@@ -180173,9 +180173,9 @@
                 "own_goals": 0,
                 "goals_conceded": 2,
                 "saves": 0,
-                "xg": 0.56,
-                "xa": 0.02,
-                "xgi": 0.57,
+                "xg": 0.54,
+                "xa": 0.01,
+                "xgi": 0.55,
                 "subbed_out": false,
                 "multiplier": 1,
                 "points": 6
@@ -181249,8 +181249,8 @@
                 "goals_conceded": 1,
                 "saves": 0,
                 "xg": 0.04,
-                "xa": 0.03,
-                "xgi": 0.07,
+                "xa": 0.14,
+                "xgi": 0.18,
                 "subbed_out": false,
                 "multiplier": 1,
                 "points": 2
@@ -183296,8 +183296,8 @@
                 "goals_conceded": 0,
                 "saves": 0,
                 "xg": 0.74,
-                "xa": 0.03,
-                "xgi": 0.77,
+                "xa": 0.01,
+                "xgi": 0.75,
                 "subbed_in": true,
                 "multiplier": 1,
                 "points": 1
@@ -185049,9 +185049,9 @@
                 "own_goals": 0,
                 "goals_conceded": 1,
                 "saves": 0,
-                "xg": 0.27,
+                "xg": 0.28,
                 "xa": 0.08,
-                "xgi": 0.35,
+                "xgi": 0.36,
                 "subbed_out": false,
                 "multiplier": 1,
                 "points": 6
@@ -189216,7 +189216,7 @@
                 "season_assists": 4,
                 "season_clean_sheets": 2,
                 "season_bonus": 1,
-                "season_defcon": 75,
+                "season_defcon": 76,
                 "badges": [],
                 "position_ranks": {
                   "goals": 95,
@@ -189224,7 +189224,7 @@
                   "bonus": 77,
                   "clean_sheets": 62,
                   "ga": 29,
-                  "defcon": 43
+                  "defcon": 42
                 },
                 "form": [
                   5,
@@ -189242,7 +189242,7 @@
                 "match_finished": true,
                 "clean_sheet": false,
                 "defensive_contribution": false,
-                "defensive_contribution_count": 2,
+                "defensive_contribution_count": 3,
                 "opponents": [
                   {
                     "opponent": "ARS",
@@ -189260,9 +189260,9 @@
                 "own_goals": 0,
                 "goals_conceded": 1,
                 "saves": 0,
-                "xg": 0.06,
-                "xa": 0.06,
-                "xgi": 0.12,
+                "xg": 0.09,
+                "xa": 0.05,
+                "xgi": 0.14,
                 "subbed_out": false,
                 "multiplier": 1,
                 "points": 1
@@ -190626,9 +190626,9 @@
                 "own_goals": 0,
                 "goals_conceded": 2,
                 "saves": 0,
-                "xg": 0.1,
-                "xa": 0.28,
-                "xgi": 0.38,
+                "xg": 0.09,
+                "xa": 0.27,
+                "xgi": 0.36,
                 "subbed_out": false,
                 "multiplier": 1,
                 "points": 2
@@ -191440,9 +191440,9 @@
                 "own_goals": 0,
                 "goals_conceded": 2,
                 "saves": 0,
-                "xg": 0.47,
-                "xa": 0.02,
-                "xgi": 0.49,
+                "xg": 0.37,
+                "xa": 0.03,
+                "xgi": 0.4,
                 "subbed_out": false,
                 "multiplier": 1,
                 "points": 9
@@ -192335,7 +192335,7 @@
                 "season_assists": 0,
                 "season_clean_sheets": 7,
                 "season_bonus": 5,
-                "season_defcon": 101,
+                "season_defcon": 103,
                 "badges": [
                   {
                     "code": "top10",
@@ -192349,7 +192349,7 @@
                   "bonus": 9,
                   "clean_sheets": 2,
                   "ga": 26,
-                  "defcon": 18
+                  "defcon": 15
                 },
                 "form": [
                   8,
@@ -192367,7 +192367,7 @@
                 "match_finished": true,
                 "clean_sheet": false,
                 "defensive_contribution": false,
-                "defensive_contribution_count": 4,
+                "defensive_contribution_count": 6,
                 "opponents": [
                   {
                     "opponent": "MCI",
@@ -193449,9 +193449,9 @@
                 "own_goals": 0,
                 "goals_conceded": 2,
                 "saves": 0,
-                "xg": 0.56,
+                "xg": 0.61,
                 "xa": 0.01,
-                "xgi": 0.57,
+                "xgi": 0.62,
                 "subbed_out": false,
                 "multiplier": 1,
                 "points": 8
@@ -198468,7 +198468,7 @@
                 "season_assists": 0,
                 "season_clean_sheets": 7,
                 "season_bonus": 5,
-                "season_defcon": 101,
+                "season_defcon": 103,
                 "badges": [
                   {
                     "code": "top10",
@@ -198482,7 +198482,7 @@
                   "bonus": 9,
                   "clean_sheets": 2,
                   "ga": 26,
-                  "defcon": 18
+                  "defcon": 15
                 },
                 "form": [
                   8,
@@ -203513,7 +203513,7 @@
                 "season_assists": 4,
                 "season_clean_sheets": 2,
                 "season_bonus": 1,
-                "season_defcon": 75,
+                "season_defcon": 76,
                 "badges": [],
                 "position_ranks": {
                   "goals": 95,
@@ -203521,7 +203521,7 @@
                   "bonus": 77,
                   "clean_sheets": 62,
                   "ga": 29,
-                  "defcon": 43
+                  "defcon": 42
                 },
                 "form": [
                   5,
@@ -210747,7 +210747,7 @@
                 "season_assists": 0,
                 "season_clean_sheets": 7,
                 "season_bonus": 5,
-                "season_defcon": 101,
+                "season_defcon": 103,
                 "badges": [
                   {
                     "code": "top10",
@@ -210761,7 +210761,7 @@
                   "bonus": 9,
                   "clean_sheets": 2,
                   "ga": 26,
-                  "defcon": 18
+                  "defcon": 15
                 },
                 "form": [
                   8,
@@ -215781,7 +215781,7 @@
                 "season_assists": 4,
                 "season_clean_sheets": 2,
                 "season_bonus": 1,
-                "season_defcon": 75,
+                "season_defcon": 76,
                 "badges": [],
                 "position_ranks": {
                   "goals": 95,
@@ -215789,7 +215789,7 @@
                   "bonus": 77,
                   "clean_sheets": 62,
                   "ga": 29,
-                  "defcon": 43
+                  "defcon": 42
                 },
                 "form": [
                   5,
@@ -228065,7 +228065,7 @@
                 "season_assists": 4,
                 "season_clean_sheets": 2,
                 "season_bonus": 1,
-                "season_defcon": 75,
+                "season_defcon": 76,
                 "badges": [],
                 "position_ranks": {
                   "goals": 95,
@@ -228073,7 +228073,7 @@
                   "bonus": 77,
                   "clean_sheets": 62,
                   "ga": 29,
-                  "defcon": 43
+                  "defcon": 42
                 },
                 "form": [
                   5,
@@ -233247,7 +233247,7 @@
                 "season_assists": 0,
                 "season_clean_sheets": 7,
                 "season_bonus": 5,
-                "season_defcon": 101,
+                "season_defcon": 103,
                 "badges": [
                   {
                     "code": "top10",
@@ -233261,7 +233261,7 @@
                   "bonus": 9,
                   "clean_sheets": 2,
                   "ga": 26,
-                  "defcon": 18
+                  "defcon": 15
                 },
                 "form": [
                   8,
@@ -255767,7 +255767,7 @@
                 "season_assists": 0,
                 "season_clean_sheets": 7,
                 "season_bonus": 5,
-                "season_defcon": 101,
+                "season_defcon": 103,
                 "badges": [
                   {
                     "code": "top10",
@@ -255781,7 +255781,7 @@
                   "bonus": 9,
                   "clean_sheets": 2,
                   "ga": 26,
-                  "defcon": 18
+                  "defcon": 15
                 },
                 "form": [
                   8,
@@ -258751,7 +258751,7 @@
                 "season_assists": 4,
                 "season_clean_sheets": 2,
                 "season_bonus": 1,
-                "season_defcon": 75,
+                "season_defcon": 76,
                 "badges": [],
                 "position_ranks": {
                   "goals": 95,
@@ -258759,7 +258759,7 @@
                   "bonus": 77,
                   "clean_sheets": 62,
                   "ga": 29,
-                  "defcon": 43
+                  "defcon": 42
                 },
                 "form": [
                   5,
@@ -266923,7 +266923,7 @@
                 "season_assists": 4,
                 "season_clean_sheets": 2,
                 "season_bonus": 1,
-                "season_defcon": 75,
+                "season_defcon": 76,
                 "badges": [],
                 "position_ranks": {
                   "goals": 95,
@@ -266931,7 +266931,7 @@
                   "bonus": 77,
                   "clean_sheets": 62,
                   "ga": 29,
-                  "defcon": 43
+                  "defcon": 42
                 },
                 "form": [
                   5,
@@ -270064,7 +270064,7 @@
                 "season_assists": 0,
                 "season_clean_sheets": 7,
                 "season_bonus": 5,
-                "season_defcon": 101,
+                "season_defcon": 103,
                 "badges": [
                   {
                     "code": "top10",
@@ -270078,7 +270078,7 @@
                   "bonus": 9,
                   "clean_sheets": 2,
                   "ga": 26,
-                  "defcon": 18
+                  "defcon": 15
                 },
                 "form": [
                   8,
@@ -284414,7 +284414,7 @@
                 "season_assists": 0,
                 "season_clean_sheets": 7,
                 "season_bonus": 5,
-                "season_defcon": 101,
+                "season_defcon": 103,
                 "badges": [
                   {
                     "code": "top10",
@@ -284428,7 +284428,7 @@
                   "bonus": 9,
                   "clean_sheets": 2,
                   "ga": 26,
-                  "defcon": 18
+                  "defcon": 15
                 },
                 "form": [
                   8,
@@ -289437,7 +289437,7 @@
                 "season_assists": 4,
                 "season_clean_sheets": 2,
                 "season_bonus": 1,
-                "season_defcon": 75,
+                "season_defcon": 76,
                 "badges": [],
                 "position_ranks": {
                   "goals": 95,
@@ -289445,7 +289445,7 @@
                   "bonus": 77,
                   "clean_sheets": 62,
                   "ga": 29,
-                  "defcon": 43
+                  "defcon": 42
                 },
                 "form": [
                   5,
@@ -303762,7 +303762,7 @@
                 "season_assists": 4,
                 "season_clean_sheets": 2,
                 "season_bonus": 1,
-                "season_defcon": 75,
+                "season_defcon": 76,
                 "badges": [],
                 "position_ranks": {
                   "goals": 95,
@@ -303770,7 +303770,7 @@
                   "bonus": 77,
                   "clean_sheets": 62,
                   "ga": 29,
-                  "defcon": 43
+                  "defcon": 42
                 },
                 "form": [
                   5,
@@ -306903,7 +306903,7 @@
                 "season_assists": 0,
                 "season_clean_sheets": 7,
                 "season_bonus": 5,
-                "season_defcon": 101,
+                "season_defcon": 103,
                 "badges": [
                   {
                     "code": "top10",
@@ -306917,7 +306917,7 @@
                   "bonus": 9,
                   "clean_sheets": 2,
                   "ga": 26,
-                  "defcon": 18
+                  "defcon": 15
                 },
                 "form": [
                   8,
@@ -313051,7 +313051,7 @@
                 "season_assists": 0,
                 "season_clean_sheets": 7,
                 "season_bonus": 5,
-                "season_defcon": 101,
+                "season_defcon": 103,
                 "badges": [
                   {
                     "code": "top10",
@@ -313065,7 +313065,7 @@
                   "bonus": 9,
                   "clean_sheets": 2,
                   "ga": 26,
-                  "defcon": 18
+                  "defcon": 15
                 },
                 "form": [
                   8,
@@ -318096,7 +318096,7 @@
                 "season_assists": 4,
                 "season_clean_sheets": 2,
                 "season_bonus": 1,
-                "season_defcon": 75,
+                "season_defcon": 76,
                 "badges": [],
                 "position_ranks": {
                   "goals": 95,
@@ -318104,7 +318104,7 @@
                   "bonus": 77,
                   "clean_sheets": 62,
                   "ga": 29,
-                  "defcon": 43
+                  "defcon": 42
                 },
                 "form": [
                   5,
@@ -325330,7 +325330,7 @@
                 "season_assists": 0,
                 "season_clean_sheets": 7,
                 "season_bonus": 5,
-                "season_defcon": 101,
+                "season_defcon": 103,
                 "badges": [
                   {
                     "code": "top10",
@@ -325344,7 +325344,7 @@
                   "bonus": 9,
                   "clean_sheets": 2,
                   "ga": 26,
-                  "defcon": 18
+                  "defcon": 15
                 },
                 "form": [
                   8,
@@ -330364,7 +330364,7 @@
                 "season_assists": 4,
                 "season_clean_sheets": 2,
                 "season_bonus": 1,
-                "season_defcon": 75,
+                "season_defcon": 76,
                 "badges": [],
                 "position_ranks": {
                   "goals": 95,
@@ -330372,7 +330372,7 @@
                   "bonus": 77,
                   "clean_sheets": 62,
                   "ga": 29,
-                  "defcon": 43
+                  "defcon": 42
                 },
                 "form": [
                   5,
@@ -342648,7 +342648,7 @@
                 "season_assists": 4,
                 "season_clean_sheets": 2,
                 "season_bonus": 1,
-                "season_defcon": 75,
+                "season_defcon": 76,
                 "badges": [],
                 "position_ranks": {
                   "goals": 95,
@@ -342656,7 +342656,7 @@
                   "bonus": 77,
                   "clean_sheets": 62,
                   "ga": 29,
-                  "defcon": 43
+                  "defcon": 42
                 },
                 "form": [
                   5,
@@ -347830,7 +347830,7 @@
                 "season_assists": 0,
                 "season_clean_sheets": 7,
                 "season_bonus": 5,
-                "season_defcon": 101,
+                "season_defcon": 103,
                 "badges": [
                   {
                     "code": "top10",
@@ -347844,7 +347844,7 @@
                   "bonus": 9,
                   "clean_sheets": 2,
                   "ga": 26,
-                  "defcon": 18
+                  "defcon": 15
                 },
                 "form": [
                   8,
@@ -370350,7 +370350,7 @@
                 "season_assists": 0,
                 "season_clean_sheets": 7,
                 "season_bonus": 5,
-                "season_defcon": 101,
+                "season_defcon": 103,
                 "badges": [
                   {
                     "code": "top10",
@@ -370364,7 +370364,7 @@
                   "bonus": 9,
                   "clean_sheets": 2,
                   "ga": 26,
-                  "defcon": 18
+                  "defcon": 15
                 },
                 "form": [
                   8,
@@ -373334,7 +373334,7 @@
                 "season_assists": 4,
                 "season_clean_sheets": 2,
                 "season_bonus": 1,
-                "season_defcon": 75,
+                "season_defcon": 76,
                 "badges": [],
                 "position_ranks": {
                   "goals": 95,
@@ -373342,7 +373342,7 @@
                   "bonus": 77,
                   "clean_sheets": 62,
                   "ga": 29,
-                  "defcon": 43
+                  "defcon": 42
                 },
                 "form": [
                   5,
@@ -381506,7 +381506,7 @@
                 "season_assists": 4,
                 "season_clean_sheets": 2,
                 "season_bonus": 1,
-                "season_defcon": 75,
+                "season_defcon": 76,
                 "badges": [],
                 "position_ranks": {
                   "goals": 95,
@@ -381514,7 +381514,7 @@
                   "bonus": 77,
                   "clean_sheets": 62,
                   "ga": 29,
-                  "defcon": 43
+                  "defcon": 42
                 },
                 "form": [
                   5,
@@ -384647,7 +384647,7 @@
                 "season_assists": 0,
                 "season_clean_sheets": 7,
                 "season_bonus": 5,
-                "season_defcon": 101,
+                "season_defcon": 103,
                 "badges": [
                   {
                     "code": "top10",
@@ -384661,7 +384661,7 @@
                   "bonus": 9,
                   "clean_sheets": 2,
                   "ga": 26,
-                  "defcon": 18
+                  "defcon": 15
                 },
                 "form": [
                   8,
@@ -398997,7 +398997,7 @@
                 "season_assists": 0,
                 "season_clean_sheets": 7,
                 "season_bonus": 5,
-                "season_defcon": 101,
+                "season_defcon": 103,
                 "badges": [
                   {
                     "code": "top10",
@@ -399011,7 +399011,7 @@
                   "bonus": 9,
                   "clean_sheets": 2,
                   "ga": 26,
-                  "defcon": 18
+                  "defcon": 15
                 },
                 "form": [
                   8,
@@ -404020,7 +404020,7 @@
                 "season_assists": 4,
                 "season_clean_sheets": 2,
                 "season_bonus": 1,
-                "season_defcon": 75,
+                "season_defcon": 76,
                 "badges": [],
                 "position_ranks": {
                   "goals": 95,
@@ -404028,7 +404028,7 @@
                   "bonus": 77,
                   "clean_sheets": 62,
                   "ga": 29,
-                  "defcon": 43
+                  "defcon": 42
                 },
                 "form": [
                   5,
@@ -418345,7 +418345,7 @@
                 "season_assists": 4,
                 "season_clean_sheets": 2,
                 "season_bonus": 1,
-                "season_defcon": 75,
+                "season_defcon": 76,
                 "badges": [],
                 "position_ranks": {
                   "goals": 95,
@@ -418353,7 +418353,7 @@
                   "bonus": 77,
                   "clean_sheets": 62,
                   "ga": 29,
-                  "defcon": 43
+                  "defcon": 42
                 },
                 "form": [
                   5,
@@ -421486,7 +421486,7 @@
                 "season_assists": 0,
                 "season_clean_sheets": 7,
                 "season_bonus": 5,
-                "season_defcon": 101,
+                "season_defcon": 103,
                 "badges": [
                   {
                     "code": "top10",
@@ -421500,7 +421500,7 @@
                   "bonus": 9,
                   "clean_sheets": 2,
                   "ga": 26,
-                  "defcon": 18
+                  "defcon": 15
                 },
                 "form": [
                   8,
@@ -427634,7 +427634,7 @@
                 "season_assists": 0,
                 "season_clean_sheets": 7,
                 "season_bonus": 5,
-                "season_defcon": 101,
+                "season_defcon": 103,
                 "badges": [
                   {
                     "code": "top10",
@@ -427648,7 +427648,7 @@
                   "bonus": 9,
                   "clean_sheets": 2,
                   "ga": 26,
-                  "defcon": 18
+                  "defcon": 15
                 },
                 "form": [
                   8,
@@ -432679,7 +432679,7 @@
                 "season_assists": 4,
                 "season_clean_sheets": 2,
                 "season_bonus": 1,
-                "season_defcon": 75,
+                "season_defcon": 76,
                 "badges": [],
                 "position_ranks": {
                   "goals": 95,
@@ -432687,7 +432687,7 @@
                   "bonus": 77,
                   "clean_sheets": 62,
                   "ga": 29,
-                  "defcon": 43
+                  "defcon": 42
                 },
                 "form": [
                   5,
@@ -439913,7 +439913,7 @@
                 "season_assists": 0,
                 "season_clean_sheets": 7,
                 "season_bonus": 5,
-                "season_defcon": 101,
+                "season_defcon": 103,
                 "badges": [
                   {
                     "code": "top10",
@@ -439927,7 +439927,7 @@
                   "bonus": 9,
                   "clean_sheets": 2,
                   "ga": 26,
-                  "defcon": 18
+                  "defcon": 15
                 },
                 "form": [
                   8,
@@ -444947,7 +444947,7 @@
                 "season_assists": 4,
                 "season_clean_sheets": 2,
                 "season_bonus": 1,
-                "season_defcon": 75,
+                "season_defcon": 76,
                 "badges": [],
                 "position_ranks": {
                   "goals": 95,
@@ -444955,7 +444955,7 @@
                   "bonus": 77,
                   "clean_sheets": 62,
                   "ga": 29,
-                  "defcon": 43
+                  "defcon": 42
                 },
                 "form": [
                   5,
@@ -457231,7 +457231,7 @@
                 "season_assists": 4,
                 "season_clean_sheets": 2,
                 "season_bonus": 1,
-                "season_defcon": 75,
+                "season_defcon": 76,
                 "badges": [],
                 "position_ranks": {
                   "goals": 95,
@@ -457239,7 +457239,7 @@
                   "bonus": 77,
                   "clean_sheets": 62,
                   "ga": 29,
-                  "defcon": 43
+                  "defcon": 42
                 },
                 "form": [
                   5,
@@ -462413,7 +462413,7 @@
                 "season_assists": 0,
                 "season_clean_sheets": 7,
                 "season_bonus": 5,
-                "season_defcon": 101,
+                "season_defcon": 103,
                 "badges": [
                   {
                     "code": "top10",
@@ -462427,7 +462427,7 @@
                   "bonus": 9,
                   "clean_sheets": 2,
                   "ga": 26,
-                  "defcon": 18
+                  "defcon": 15
                 },
                 "form": [
                   8,
@@ -484933,7 +484933,7 @@
                 "season_assists": 0,
                 "season_clean_sheets": 7,
                 "season_bonus": 5,
-                "season_defcon": 101,
+                "season_defcon": 103,
                 "badges": [
                   {
                     "code": "top10",
@@ -484947,7 +484947,7 @@
                   "bonus": 9,
                   "clean_sheets": 2,
                   "ga": 26,
-                  "defcon": 18
+                  "defcon": 15
                 },
                 "form": [
                   8,
@@ -487917,7 +487917,7 @@
                 "season_assists": 4,
                 "season_clean_sheets": 2,
                 "season_bonus": 1,
-                "season_defcon": 75,
+                "season_defcon": 76,
                 "badges": [],
                 "position_ranks": {
                   "goals": 95,
@@ -487925,7 +487925,7 @@
                   "bonus": 77,
                   "clean_sheets": 62,
                   "ga": 29,
-                  "defcon": 43
+                  "defcon": 42
                 },
                 "form": [
                   5,
@@ -496089,7 +496089,7 @@
                 "season_assists": 4,
                 "season_clean_sheets": 2,
                 "season_bonus": 1,
-                "season_defcon": 75,
+                "season_defcon": 76,
                 "badges": [],
                 "position_ranks": {
                   "goals": 95,
@@ -496097,7 +496097,7 @@
                   "bonus": 77,
                   "clean_sheets": 62,
                   "ga": 29,
-                  "defcon": 43
+                  "defcon": 42
                 },
                 "form": [
                   5,
@@ -499230,7 +499230,7 @@
                 "season_assists": 0,
                 "season_clean_sheets": 7,
                 "season_bonus": 5,
-                "season_defcon": 101,
+                "season_defcon": 103,
                 "badges": [
                   {
                     "code": "top10",
@@ -499244,7 +499244,7 @@
                   "bonus": 9,
                   "clean_sheets": 2,
                   "ga": 26,
-                  "defcon": 18
+                  "defcon": 15
                 },
                 "form": [
                   8,
@@ -513580,7 +513580,7 @@
                 "season_assists": 0,
                 "season_clean_sheets": 7,
                 "season_bonus": 5,
-                "season_defcon": 101,
+                "season_defcon": 103,
                 "badges": [
                   {
                     "code": "top10",
@@ -513594,7 +513594,7 @@
                   "bonus": 9,
                   "clean_sheets": 2,
                   "ga": 26,
-                  "defcon": 18
+                  "defcon": 15
                 },
                 "form": [
                   8,
@@ -518603,7 +518603,7 @@
                 "season_assists": 4,
                 "season_clean_sheets": 2,
                 "season_bonus": 1,
-                "season_defcon": 75,
+                "season_defcon": 76,
                 "badges": [],
                 "position_ranks": {
                   "goals": 95,
@@ -518611,7 +518611,7 @@
                   "bonus": 77,
                   "clean_sheets": 62,
                   "ga": 29,
-                  "defcon": 43
+                  "defcon": 42
                 },
                 "form": [
                   5,
@@ -532928,7 +532928,7 @@
                 "season_assists": 4,
                 "season_clean_sheets": 2,
                 "season_bonus": 1,
-                "season_defcon": 75,
+                "season_defcon": 76,
                 "badges": [],
                 "position_ranks": {
                   "goals": 95,
@@ -532936,7 +532936,7 @@
                   "bonus": 77,
                   "clean_sheets": 62,
                   "ga": 29,
-                  "defcon": 43
+                  "defcon": 42
                 },
                 "form": [
                   5,
@@ -536069,7 +536069,7 @@
                 "season_assists": 0,
                 "season_clean_sheets": 7,
                 "season_bonus": 5,
-                "season_defcon": 101,
+                "season_defcon": 103,
                 "badges": [
                   {
                     "code": "top10",
@@ -536083,7 +536083,7 @@
                   "bonus": 9,
                   "clean_sheets": 2,
                   "ga": 26,
-                  "defcon": 18
+                  "defcon": 15
                 },
                 "form": [
                   8,
@@ -542217,7 +542217,7 @@
                 "season_assists": 0,
                 "season_clean_sheets": 7,
                 "season_bonus": 5,
-                "season_defcon": 101,
+                "season_defcon": 103,
                 "badges": [
                   {
                     "code": "top10",
@@ -542231,7 +542231,7 @@
                   "bonus": 9,
                   "clean_sheets": 2,
                   "ga": 26,
-                  "defcon": 18
+                  "defcon": 15
                 },
                 "form": [
                   8,
@@ -547262,7 +547262,7 @@
                 "season_assists": 4,
                 "season_clean_sheets": 2,
                 "season_bonus": 1,
-                "season_defcon": 75,
+                "season_defcon": 76,
                 "badges": [],
                 "position_ranks": {
                   "goals": 95,
@@ -547270,7 +547270,7 @@
                   "bonus": 77,
                   "clean_sheets": 62,
                   "ga": 29,
-                  "defcon": 43
+                  "defcon": 42
                 },
                 "form": [
                   5,
@@ -554496,7 +554496,7 @@
                 "season_assists": 0,
                 "season_clean_sheets": 7,
                 "season_bonus": 5,
-                "season_defcon": 101,
+                "season_defcon": 103,
                 "badges": [
                   {
                     "code": "top10",
@@ -554510,7 +554510,7 @@
                   "bonus": 9,
                   "clean_sheets": 2,
                   "ga": 26,
-                  "defcon": 18
+                  "defcon": 15
                 },
                 "form": [
                   8,
@@ -559530,7 +559530,7 @@
                 "season_assists": 4,
                 "season_clean_sheets": 2,
                 "season_bonus": 1,
-                "season_defcon": 75,
+                "season_defcon": 76,
                 "badges": [],
                 "position_ranks": {
                   "goals": 95,
@@ -559538,7 +559538,7 @@
                   "bonus": 77,
                   "clean_sheets": 62,
                   "ga": 29,
-                  "defcon": 43
+                  "defcon": 42
                 },
                 "form": [
                   5,
@@ -571814,7 +571814,7 @@
                 "season_assists": 4,
                 "season_clean_sheets": 2,
                 "season_bonus": 1,
-                "season_defcon": 75,
+                "season_defcon": 76,
                 "badges": [],
                 "position_ranks": {
                   "goals": 95,
@@ -571822,7 +571822,7 @@
                   "bonus": 77,
                   "clean_sheets": 62,
                   "ga": 29,
-                  "defcon": 43
+                  "defcon": 42
                 },
                 "form": [
                   5,
@@ -576996,7 +576996,7 @@
                 "season_assists": 0,
                 "season_clean_sheets": 7,
                 "season_bonus": 5,
-                "season_defcon": 101,
+                "season_defcon": 103,
                 "badges": [
                   {
                     "code": "top10",
@@ -577010,7 +577010,7 @@
                   "bonus": 9,
                   "clean_sheets": 2,
                   "ga": 26,
-                  "defcon": 18
+                  "defcon": 15
                 },
                 "form": [
                   8,
@@ -599516,7 +599516,7 @@
                 "season_assists": 0,
                 "season_clean_sheets": 7,
                 "season_bonus": 5,
-                "season_defcon": 101,
+                "season_defcon": 103,
                 "badges": [
                   {
                     "code": "top10",
@@ -599530,7 +599530,7 @@
                   "bonus": 9,
                   "clean_sheets": 2,
                   "ga": 26,
-                  "defcon": 18
+                  "defcon": 15
                 },
                 "form": [
                   8,
@@ -602500,7 +602500,7 @@
                 "season_assists": 4,
                 "season_clean_sheets": 2,
                 "season_bonus": 1,
-                "season_defcon": 75,
+                "season_defcon": 76,
                 "badges": [],
                 "position_ranks": {
                   "goals": 95,
@@ -602508,7 +602508,7 @@
                   "bonus": 77,
                   "clean_sheets": 62,
                   "ga": 29,
-                  "defcon": 43
+                  "defcon": 42
                 },
                 "form": [
                   5,
@@ -610672,7 +610672,7 @@
                 "season_assists": 4,
                 "season_clean_sheets": 2,
                 "season_bonus": 1,
-                "season_defcon": 75,
+                "season_defcon": 76,
                 "badges": [],
                 "position_ranks": {
                   "goals": 95,
@@ -610680,7 +610680,7 @@
                   "bonus": 77,
                   "clean_sheets": 62,
                   "ga": 29,
-                  "defcon": 43
+                  "defcon": 42
                 },
                 "form": [
                   5,
@@ -613813,7 +613813,7 @@
                 "season_assists": 0,
                 "season_clean_sheets": 7,
                 "season_bonus": 5,
-                "season_defcon": 101,
+                "season_defcon": 103,
                 "badges": [
                   {
                     "code": "top10",
@@ -613827,7 +613827,7 @@
                   "bonus": 9,
                   "clean_sheets": 2,
                   "ga": 26,
-                  "defcon": 18
+                  "defcon": 15
                 },
                 "form": [
                   8,
@@ -626888,7 +626888,7 @@
         "match_finished": true,
         "clean_sheet": false,
         "defensive_contribution": false,
-        "defensive_contribution_count": 4,
+        "defensive_contribution_count": 6,
         "opponents": [
           {
             "opponent": "MCI",
@@ -627347,9 +627347,9 @@
           }
         ],
         "form": 4.6,
-        "season_xg": 8.56,
-        "season_xa": 0.94,
-        "season_xgi": 9.5,
+        "season_xg": 8.46,
+        "season_xa": 0.95,
+        "season_xgi": 9.41,
         "season_minutes": 1069,
         "api_rank": null,
         "is_captain": true,
@@ -627382,9 +627382,9 @@
         "own_goals": 0,
         "goals_conceded": 2,
         "saves": 0,
-        "xg": 0.47,
-        "xa": 0.02,
-        "xgi": 0.49,
+        "xg": 0.37,
+        "xa": 0.03,
+        "xgi": 0.4,
         "owner_team_name": "Eki-Tiki"
       },
       {
@@ -632959,9 +632959,9 @@
             }
           ],
           "form": 4.6,
-          "season_xg": 8.56,
-          "season_xa": 0.94,
-          "season_xgi": 9.5,
+          "season_xg": 8.46,
+          "season_xa": 0.95,
+          "season_xgi": 9.41,
           "season_minutes": 1069,
           "api_rank": null,
           "is_captain": false,
@@ -634750,9 +634750,9 @@
             }
           ],
           "form": 4.6,
-          "season_xg": 8.56,
-          "season_xa": 0.94,
-          "season_xgi": 9.5,
+          "season_xg": 8.46,
+          "season_xa": 0.95,
+          "season_xgi": 9.41,
           "season_minutes": 1069,
           "api_rank": null,
           "is_captain": false,
@@ -635228,9 +635228,9 @@
             }
           ],
           "form": 5.0,
-          "season_xg": 3.4,
+          "season_xg": 3.45,
           "season_xa": 0.78,
-          "season_xgi": 4.18,
+          "season_xgi": 4.23,
           "season_minutes": 911,
           "api_rank": null,
           "is_captain": false,
@@ -639648,8 +639648,8 @@
           ],
           "form": 2.0,
           "season_xg": 0.94,
-          "season_xa": 1.8,
-          "season_xgi": 2.74,
+          "season_xa": 1.91,
+          "season_xgi": 2.85,
           "season_minutes": 551,
           "api_rank": null,
           "is_captain": false,
@@ -641676,9 +641676,9 @@
             }
           ],
           "form": 4.6,
-          "season_xg": 8.56,
-          "season_xa": 0.94,
-          "season_xgi": 9.5,
+          "season_xg": 8.46,
+          "season_xa": 0.95,
+          "season_xgi": 9.41,
           "season_minutes": 1069,
           "api_rank": null,
           "is_captain": false,
@@ -645377,9 +645377,9 @@
             }
           ],
           "form": 5.0,
-          "season_xg": 3.4,
+          "season_xg": 3.45,
           "season_xa": 0.78,
-          "season_xgi": 4.18,
+          "season_xgi": 4.23,
           "season_minutes": 911,
           "api_rank": null,
           "is_captain": false,
@@ -663788,9 +663788,9 @@
           }
         ],
         "form": 4.6,
-        "season_xg": 8.56,
-        "season_xa": 0.94,
-        "season_xgi": 9.5,
+        "season_xg": 8.46,
+        "season_xa": 0.95,
+        "season_xgi": 9.41,
         "season_minutes": 1069,
         "api_rank": null,
         "is_captain": false,
@@ -663823,9 +663823,9 @@
         "own_goals": 0,
         "goals_conceded": 2,
         "saves": 0,
-        "xg": 0.47,
-        "xa": 0.02,
-        "xgi": 0.49,
+        "xg": 0.37,
+        "xa": 0.03,
+        "xgi": 0.4,
         "rank": 1,
         "owner_team_name": "Eki-Tiki"
       },
@@ -664645,7 +664645,7 @@
         "match_finished": true,
         "clean_sheet": false,
         "defensive_contribution": false,
-        "defensive_contribution_count": 4,
+        "defensive_contribution_count": 6,
         "opponents": [
           {
             "opponent": "MCI",
@@ -666569,7 +666569,7 @@
         "match_finished": true,
         "clean_sheet": false,
         "defensive_contribution": false,
-        "defensive_contribution_count": 4,
+        "defensive_contribution_count": 6,
         "opponents": [
           {
             "opponent": "MCI",
@@ -668596,9 +668596,9 @@
           }
         ],
         "form": 4.6,
-        "season_xg": 8.56,
-        "season_xa": 0.94,
-        "season_xgi": 9.5,
+        "season_xg": 8.46,
+        "season_xa": 0.95,
+        "season_xgi": 9.41,
         "season_minutes": 1069,
         "api_rank": null,
         "is_captain": false,
@@ -668631,9 +668631,9 @@
         "own_goals": 0,
         "goals_conceded": 2,
         "saves": 0,
-        "xg": 0.47,
-        "xa": 0.02,
-        "xgi": 0.49,
+        "xg": 0.37,
+        "xa": 0.03,
+        "xgi": 0.4,
         "rank": 1,
         "owner_team_name": "Eki-Tiki"
       },
@@ -669436,9 +669436,9 @@
           }
         ],
         "form": 5.0,
-        "season_xg": 3.4,
+        "season_xg": 3.45,
         "season_xa": 0.78,
-        "season_xgi": 4.18,
+        "season_xgi": 4.23,
         "season_minutes": 911,
         "api_rank": null,
         "is_captain": false,
@@ -669471,9 +669471,9 @@
         "own_goals": 0,
         "goals_conceded": 2,
         "saves": 0,
-        "xg": 0.56,
+        "xg": 0.61,
         "xa": 0.01,
-        "xgi": 0.57,
+        "xgi": 0.62,
         "rank": 8,
         "owner_team_name": ":)"
       },
@@ -669800,9 +669800,9 @@
           }
         ],
         "form": 4.6,
-        "season_xg": 8.56,
-        "season_xa": 0.94,
-        "season_xgi": 9.5,
+        "season_xg": 8.46,
+        "season_xa": 0.95,
+        "season_xgi": 9.41,
         "season_minutes": 1069,
         "api_rank": null,
         "is_captain": false,
@@ -669835,9 +669835,9 @@
         "own_goals": 0,
         "goals_conceded": 2,
         "saves": 0,
-        "xg": 0.47,
-        "xa": 0.02,
-        "xgi": 0.49,
+        "xg": 0.37,
+        "xa": 0.03,
+        "xgi": 0.4,
         "rank": 1,
         "owner_team_name": "Eki-Tiki"
       },
@@ -670657,7 +670657,7 @@
         "match_finished": true,
         "clean_sheet": false,
         "defensive_contribution": false,
-        "defensive_contribution_count": 4,
+        "defensive_contribution_count": 6,
         "opponents": [
           {
             "opponent": "MCI",
@@ -676760,9 +676760,9 @@
           }
         ],
         "form": 5.0,
-        "season_xg": 3.4,
+        "season_xg": 3.45,
         "season_xa": 0.78,
-        "season_xgi": 4.18,
+        "season_xgi": 4.23,
         "season_minutes": 911,
         "api_rank": null,
         "is_captain": false,
@@ -676795,9 +676795,9 @@
         "own_goals": 0,
         "goals_conceded": 2,
         "saves": 0,
-        "xg": 0.56,
+        "xg": 0.61,
         "xa": 0.01,
-        "xgi": 0.57,
+        "xgi": 0.62,
         "rank": 59,
         "owner_team_name": ":)"
       },
@@ -680720,9 +680720,9 @@
           }
         ],
         "form": 2.4,
-        "season_xg": 1.8,
-        "season_xa": 1.76,
-        "season_xgi": 3.56,
+        "season_xg": 1.83,
+        "season_xa": 1.75,
+        "season_xgi": 3.58,
         "season_minutes": 919,
         "api_rank": null,
         "is_captain": false,
@@ -680737,7 +680737,7 @@
         "match_finished": true,
         "clean_sheet": false,
         "defensive_contribution": false,
-        "defensive_contribution_count": 2,
+        "defensive_contribution_count": 3,
         "opponents": [
           {
             "opponent": "ARS",
@@ -680755,9 +680755,9 @@
         "own_goals": 0,
         "goals_conceded": 1,
         "saves": 0,
-        "xg": 0.06,
-        "xa": 0.06,
-        "xgi": 0.12,
+        "xg": 0.09,
+        "xa": 0.05,
+        "xgi": 0.14,
         "rank": 92,
         "owner_team_name": "I am chucky kirkez"
       },
@@ -685880,9 +685880,9 @@
           }
         ],
         "form": 4.6,
-        "season_xg": 1.39,
-        "season_xa": 1.89,
-        "season_xgi": 3.28,
+        "season_xg": 1.38,
+        "season_xa": 1.88,
+        "season_xgi": 3.26,
         "season_minutes": 597,
         "api_rank": null,
         "is_captain": false,
@@ -685915,9 +685915,9 @@
         "own_goals": 0,
         "goals_conceded": 2,
         "saves": 0,
-        "xg": 0.1,
-        "xa": 0.28,
-        "xgi": 0.38,
+        "xg": 0.09,
+        "xa": 0.27,
+        "xgi": 0.36,
         "rank": 135,
         "owner_team_name": "Eki-Tiki"
       },
@@ -688760,9 +688760,9 @@
           }
         ],
         "form": 2.6,
-        "season_xg": 1.83,
+        "season_xg": 1.84,
         "season_xa": 1.51,
-        "season_xgi": 3.34,
+        "season_xgi": 3.35,
         "season_minutes": 691,
         "api_rank": null,
         "is_captain": false,
@@ -688795,9 +688795,9 @@
         "own_goals": 0,
         "goals_conceded": 1,
         "saves": 0,
-        "xg": 0.27,
+        "xg": 0.28,
         "xa": 0.08,
-        "xgi": 0.35,
+        "xgi": 0.36,
         "rank": 159,
         "owner_team_name": "Clean Machine FC"
       },
@@ -689841,8 +689841,8 @@
         ],
         "form": 2.0,
         "season_xg": 0.94,
-        "season_xa": 1.8,
-        "season_xgi": 2.74,
+        "season_xa": 1.91,
+        "season_xgi": 2.85,
         "season_minutes": 551,
         "api_rank": null,
         "is_captain": false,
@@ -689876,8 +689876,8 @@
         "goals_conceded": 1,
         "saves": 0,
         "xg": 0.04,
-        "xa": 0.03,
-        "xgi": 0.07,
+        "xa": 0.14,
+        "xgi": 0.18,
         "rank": 168,
         "owner_team_name": "FC Strup"
       },
@@ -693921,8 +693921,8 @@
         ],
         "form": 1.6,
         "season_xg": 0.44,
-        "season_xa": 0.98,
-        "season_xgi": 1.42,
+        "season_xa": 1.09,
+        "season_xgi": 1.53,
         "season_minutes": 590,
         "api_rank": null,
         "is_captain": false,
@@ -693956,8 +693956,8 @@
         "goals_conceded": 2,
         "saves": 0,
         "xg": 0.0,
-        "xa": 0.07,
-        "xgi": 0.07,
+        "xa": 0.18,
+        "xgi": 0.18,
         "rank": 202,
         "owner_team_name": null
       },
@@ -696680,9 +696680,9 @@
           }
         ],
         "form": 3.6,
-        "season_xg": 0.58,
-        "season_xa": 0.62,
-        "season_xgi": 1.19,
+        "season_xg": 0.56,
+        "season_xa": 0.61,
+        "season_xgi": 1.17,
         "season_minutes": 515,
         "api_rank": null,
         "is_captain": false,
@@ -696715,9 +696715,9 @@
         "own_goals": 0,
         "goals_conceded": 2,
         "saves": 0,
-        "xg": 0.56,
-        "xa": 0.02,
-        "xgi": 0.57,
+        "xg": 0.54,
+        "xa": 0.01,
+        "xgi": 0.55,
         "rank": 225,
         "owner_team_name": "FC Strup"
       },
@@ -702441,8 +702441,8 @@
         ],
         "form": 1.8,
         "season_xg": 0.82,
-        "season_xa": 0.54,
-        "season_xgi": 1.36,
+        "season_xa": 0.63,
+        "season_xgi": 1.45,
         "season_minutes": 260,
         "api_rank": null,
         "is_captain": false,
@@ -702457,7 +702457,7 @@
         "match_finished": true,
         "clean_sheet": false,
         "defensive_contribution": false,
-        "defensive_contribution_count": 2,
+        "defensive_contribution_count": 3,
         "opponents": [
           {
             "opponent": "MCI",
@@ -702476,8 +702476,8 @@
         "goals_conceded": 2,
         "saves": 0,
         "xg": 0.0,
-        "xa": 0.18,
-        "xgi": 0.18,
+        "xa": 0.27,
+        "xgi": 0.27,
         "rank": 273,
         "owner_team_name": null
       },
@@ -704000,8 +704000,8 @@
           }
         ],
         "form": 1.8,
-        "season_xg": 0.06,
-        "season_xa": 0.41,
+        "season_xg": 0.07,
+        "season_xa": 0.4,
         "season_xgi": 0.47,
         "season_minutes": 350,
         "api_rank": null,
@@ -704035,8 +704035,8 @@
         "own_goals": 0,
         "goals_conceded": 2,
         "saves": 0,
-        "xg": 0.01,
-        "xa": 0.21,
+        "xg": 0.02,
+        "xa": 0.2,
         "xgi": 0.22,
         "rank": 286,
         "owner_team_name": null
@@ -704361,8 +704361,8 @@
         ],
         "form": 1.6,
         "season_xg": 0.87,
-        "season_xa": 0.52,
-        "season_xgi": 1.39,
+        "season_xa": 0.5,
+        "season_xgi": 1.37,
         "season_minutes": 213,
         "api_rank": null,
         "is_captain": false,
@@ -704396,8 +704396,8 @@
         "goals_conceded": 0,
         "saves": 0,
         "xg": 0.74,
-        "xa": 0.03,
-        "xgi": 0.77,
+        "xa": 0.01,
+        "xgi": 0.75,
         "rank": 289,
         "owner_team_name": "H\u00f6chengladbach"
       },
@@ -760301,7 +760301,7 @@
         "match_finished": true,
         "clean_sheet": false,
         "defensive_contribution": false,
-        "defensive_contribution_count": 4,
+        "defensive_contribution_count": 6,
         "opponents": [
           {
             "opponent": "MCI",
@@ -769044,9 +769044,9 @@
           }
         ],
         "form": 3.6,
-        "season_xg": 0.58,
-        "season_xa": 0.62,
-        "season_xgi": 1.19,
+        "season_xg": 0.56,
+        "season_xa": 0.61,
+        "season_xgi": 1.17,
         "season_minutes": 515,
         "api_rank": null,
         "is_captain": false,
@@ -769079,9 +769079,9 @@
         "own_goals": 0,
         "goals_conceded": 2,
         "saves": 0,
-        "xg": 0.56,
-        "xa": 0.02,
-        "xgi": 0.57,
+        "xg": 0.54,
+        "xa": 0.01,
+        "xgi": 0.55,
         "rank": 77,
         "owner_team_name": "FC Strup"
       },
@@ -791126,9 +791126,9 @@
           }
         ],
         "form": 2.4,
-        "season_xg": 1.8,
-        "season_xa": 1.76,
-        "season_xgi": 3.56,
+        "season_xg": 1.83,
+        "season_xa": 1.75,
+        "season_xgi": 3.58,
         "season_minutes": 919,
         "api_rank": null,
         "is_captain": false,
@@ -791143,7 +791143,7 @@
         "match_finished": true,
         "clean_sheet": false,
         "defensive_contribution": false,
-        "defensive_contribution_count": 2,
+        "defensive_contribution_count": 3,
         "opponents": [
           {
             "opponent": "ARS",
@@ -791161,9 +791161,9 @@
         "own_goals": 0,
         "goals_conceded": 1,
         "saves": 0,
-        "xg": 0.06,
-        "xa": 0.06,
-        "xgi": 0.12,
+        "xg": 0.09,
+        "xa": 0.05,
+        "xgi": 0.14,
         "rank": 42,
         "owner_team_name": "I am chucky kirkez"
       },
@@ -793406,9 +793406,9 @@
           }
         ],
         "form": 4.6,
-        "season_xg": 1.39,
-        "season_xa": 1.89,
-        "season_xgi": 3.28,
+        "season_xg": 1.38,
+        "season_xa": 1.88,
+        "season_xgi": 3.26,
         "season_minutes": 597,
         "api_rank": null,
         "is_captain": false,
@@ -793441,9 +793441,9 @@
         "own_goals": 0,
         "goals_conceded": 2,
         "saves": 0,
-        "xg": 0.1,
-        "xa": 0.28,
-        "xgi": 0.38,
+        "xg": 0.09,
+        "xa": 0.27,
+        "xgi": 0.36,
         "rank": 61,
         "owner_team_name": "Eki-Tiki"
       },
@@ -795086,9 +795086,9 @@
           }
         ],
         "form": 2.6,
-        "season_xg": 1.83,
+        "season_xg": 1.84,
         "season_xa": 1.51,
-        "season_xgi": 3.34,
+        "season_xgi": 3.35,
         "season_minutes": 691,
         "api_rank": null,
         "is_captain": false,
@@ -795121,9 +795121,9 @@
         "own_goals": 0,
         "goals_conceded": 1,
         "saves": 0,
-        "xg": 0.27,
+        "xg": 0.28,
         "xa": 0.08,
-        "xgi": 0.35,
+        "xgi": 0.36,
         "rank": 75,
         "owner_team_name": "Clean Machine FC"
       },
@@ -795567,8 +795567,8 @@
         ],
         "form": 2.0,
         "season_xg": 0.94,
-        "season_xa": 1.8,
-        "season_xgi": 2.74,
+        "season_xa": 1.91,
+        "season_xgi": 2.85,
         "season_minutes": 551,
         "api_rank": null,
         "is_captain": false,
@@ -795602,8 +795602,8 @@
         "goals_conceded": 1,
         "saves": 0,
         "xg": 0.04,
-        "xa": 0.03,
-        "xgi": 0.07,
+        "xa": 0.14,
+        "xgi": 0.18,
         "rank": 79,
         "owner_team_name": "FC Strup"
       },
@@ -797487,8 +797487,8 @@
         ],
         "form": 1.6,
         "season_xg": 0.44,
-        "season_xa": 0.98,
-        "season_xgi": 1.42,
+        "season_xa": 1.09,
+        "season_xgi": 1.53,
         "season_minutes": 590,
         "api_rank": null,
         "is_captain": false,
@@ -797522,8 +797522,8 @@
         "goals_conceded": 2,
         "saves": 0,
         "xg": 0.0,
-        "xa": 0.07,
-        "xgi": 0.07,
+        "xa": 0.18,
+        "xgi": 0.18,
         "rank": 95,
         "owner_team_name": null
       },
@@ -801447,8 +801447,8 @@
         ],
         "form": 1.8,
         "season_xg": 0.82,
-        "season_xa": 0.54,
-        "season_xgi": 1.36,
+        "season_xa": 0.63,
+        "season_xgi": 1.45,
         "season_minutes": 260,
         "api_rank": null,
         "is_captain": false,
@@ -801463,7 +801463,7 @@
         "match_finished": true,
         "clean_sheet": false,
         "defensive_contribution": false,
-        "defensive_contribution_count": 2,
+        "defensive_contribution_count": 3,
         "opponents": [
           {
             "opponent": "MCI",
@@ -801482,8 +801482,8 @@
         "goals_conceded": 2,
         "saves": 0,
         "xg": 0.0,
-        "xa": 0.18,
-        "xgi": 0.18,
+        "xa": 0.27,
+        "xgi": 0.27,
         "rank": 128,
         "owner_team_name": null
       },
@@ -802286,8 +802286,8 @@
           }
         ],
         "form": 1.8,
-        "season_xg": 0.06,
-        "season_xa": 0.41,
+        "season_xg": 0.07,
+        "season_xa": 0.4,
         "season_xgi": 0.47,
         "season_minutes": 350,
         "api_rank": null,
@@ -802321,8 +802321,8 @@
         "own_goals": 0,
         "goals_conceded": 2,
         "saves": 0,
-        "xg": 0.01,
-        "xa": 0.21,
+        "xg": 0.02,
+        "xa": 0.2,
         "xgi": 0.22,
         "rank": 135,
         "owner_team_name": null
@@ -822328,9 +822328,9 @@
           }
         ],
         "form": 4.6,
-        "season_xg": 8.56,
-        "season_xa": 0.94,
-        "season_xgi": 9.5,
+        "season_xg": 8.46,
+        "season_xa": 0.95,
+        "season_xgi": 9.41,
         "season_minutes": 1069,
         "api_rank": null,
         "is_captain": false,
@@ -822363,9 +822363,9 @@
         "own_goals": 0,
         "goals_conceded": 2,
         "saves": 0,
-        "xg": 0.47,
-        "xa": 0.02,
-        "xgi": 0.49,
+        "xg": 0.37,
+        "xa": 0.03,
+        "xgi": 0.4,
         "rank": 1,
         "owner_team_name": "Eki-Tiki"
       },
@@ -823168,9 +823168,9 @@
           }
         ],
         "form": 5.0,
-        "season_xg": 3.4,
+        "season_xg": 3.45,
         "season_xa": 0.78,
-        "season_xgi": 4.18,
+        "season_xgi": 4.23,
         "season_minutes": 911,
         "api_rank": null,
         "is_captain": false,
@@ -823203,9 +823203,9 @@
         "own_goals": 0,
         "goals_conceded": 2,
         "saves": 0,
-        "xg": 0.56,
+        "xg": 0.61,
         "xa": 0.01,
-        "xgi": 0.57,
+        "xgi": 0.62,
         "rank": 8,
         "owner_team_name": ":)"
       },
@@ -826169,8 +826169,8 @@
         ],
         "form": 1.6,
         "season_xg": 0.87,
-        "season_xa": 0.52,
-        "season_xgi": 1.39,
+        "season_xa": 0.5,
+        "season_xgi": 1.37,
         "season_minutes": 213,
         "api_rank": null,
         "is_captain": false,
@@ -826204,8 +826204,8 @@
         "goals_conceded": 0,
         "saves": 0,
         "xg": 0.74,
-        "xa": 0.03,
-        "xgi": 0.77,
+        "xa": 0.01,
+        "xgi": 0.75,
         "rank": 33,
         "owner_team_name": "H\u00f6chengladbach"
       },
@@ -833996,9 +833996,9 @@
           "own_goals": 0,
           "goals_conceded": 2,
           "saves": 0,
-          "xg": 0.56,
-          "xa": 0.02,
-          "xgi": 0.57,
+          "xg": 0.54,
+          "xa": 0.01,
+          "xgi": 0.55,
           "subbed_out": false,
           "multiplier": 1,
           "points": 6
@@ -835072,8 +835072,8 @@
           "goals_conceded": 1,
           "saves": 0,
           "xg": 0.04,
-          "xa": 0.03,
-          "xgi": 0.07,
+          "xa": 0.14,
+          "xgi": 0.18,
           "subbed_out": false,
           "multiplier": 1,
           "points": 2
@@ -837097,8 +837097,8 @@
           "goals_conceded": 0,
           "saves": 0,
           "xg": 0.74,
-          "xa": 0.03,
-          "xgi": 0.77,
+          "xa": 0.01,
+          "xgi": 0.75,
           "subbed_in": true,
           "multiplier": 1,
           "points": 1
@@ -838850,9 +838850,9 @@
           "own_goals": 0,
           "goals_conceded": 1,
           "saves": 0,
-          "xg": 0.27,
+          "xg": 0.28,
           "xa": 0.08,
-          "xgi": 0.35,
+          "xgi": 0.36,
           "subbed_out": false,
           "multiplier": 1,
           "points": 6
@@ -842995,7 +842995,7 @@
           "season_assists": 4,
           "season_clean_sheets": 2,
           "season_bonus": 1,
-          "season_defcon": 75,
+          "season_defcon": 76,
           "badges": [],
           "position_ranks": {
             "goals": 95,
@@ -843003,7 +843003,7 @@
             "bonus": 77,
             "clean_sheets": 62,
             "ga": 29,
-            "defcon": 43
+            "defcon": 42
           },
           "form": [
             5,
@@ -843021,7 +843021,7 @@
           "match_finished": true,
           "clean_sheet": false,
           "defensive_contribution": false,
-          "defensive_contribution_count": 2,
+          "defensive_contribution_count": 3,
           "opponents": [
             {
               "opponent": "ARS",
@@ -843039,9 +843039,9 @@
           "own_goals": 0,
           "goals_conceded": 1,
           "saves": 0,
-          "xg": 0.06,
-          "xa": 0.06,
-          "xgi": 0.12,
+          "xg": 0.09,
+          "xa": 0.05,
+          "xgi": 0.14,
           "subbed_out": false,
           "multiplier": 1,
           "points": 1
@@ -844383,9 +844383,9 @@
           "own_goals": 0,
           "goals_conceded": 2,
           "saves": 0,
-          "xg": 0.1,
-          "xa": 0.28,
-          "xgi": 0.38,
+          "xg": 0.09,
+          "xa": 0.27,
+          "xgi": 0.36,
           "subbed_out": false,
           "multiplier": 1,
           "points": 2
@@ -845197,9 +845197,9 @@
           "own_goals": 0,
           "goals_conceded": 2,
           "saves": 0,
-          "xg": 0.47,
-          "xa": 0.02,
-          "xgi": 0.49,
+          "xg": 0.37,
+          "xa": 0.03,
+          "xgi": 0.4,
           "subbed_out": false,
           "multiplier": 1,
           "points": 9
@@ -846092,7 +846092,7 @@
           "season_assists": 0,
           "season_clean_sheets": 7,
           "season_bonus": 5,
-          "season_defcon": 101,
+          "season_defcon": 103,
           "badges": [
             {
               "code": "top10",
@@ -846106,7 +846106,7 @@
             "bonus": 9,
             "clean_sheets": 2,
             "ga": 26,
-            "defcon": 18
+            "defcon": 15
           },
           "form": [
             8,
@@ -846124,7 +846124,7 @@
           "match_finished": true,
           "clean_sheet": false,
           "defensive_contribution": false,
-          "defensive_contribution_count": 4,
+          "defensive_contribution_count": 6,
           "opponents": [
             {
               "opponent": "MCI",
@@ -847206,9 +847206,9 @@
           "own_goals": 0,
           "goals_conceded": 2,
           "saves": 0,
-          "xg": 0.56,
+          "xg": 0.61,
           "xa": 0.01,
-          "xgi": 0.57,
+          "xgi": 0.62,
           "subbed_out": false,
           "multiplier": 1,
           "points": 8
