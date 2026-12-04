@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T09:15:52.026199+00:00",
+  "generated_at": "2026-12-04T17:59:59.758512+00:00",
   "league": {
     "id": 6038,
     "name": "FPL Draft 26/7",
@@ -213144,107 +213144,95 @@
                 "subbed_in": false
               },
               {
-                "name": "Rudoni",
+                "name": "Scott",
                 "position": "MID",
-                "club": "COV",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/480457.png",
-                "shirt_color": "#6B7280",
-                "initials": "RU",
-                "season_points": 61,
+                "club": "BOU",
+                "club_id": 3,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/503139.png",
+                "shirt_color": "#DA020E",
+                "initials": "SC",
+                "season_points": 37,
                 "next_fixtures": [
                   {
                     "event": 14,
-                    "opponent": "MUN",
-                    "is_home": false,
+                    "opponent": "HUL",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 3,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-05T15:00:00Z"
                   },
                   {
                     "event": 15,
-                    "opponent": "AVL",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2026-12-13T16:30:00Z"
-                  },
-                  {
-                    "event": 16,
-                    "opponent": "BOU",
+                    "opponent": "ARS",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
+                    "difficulty": 5,
+                    "kickoff_time": "2026-12-13T14:00:00Z"
+                  },
+                  {
+                    "event": 16,
+                    "opponent": "COV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-19T15:00:00Z"
                   },
                   {
                     "event": 17,
-                    "opponent": "CHE",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-27T14:00:00Z"
-                  },
-                  {
-                    "event": 18,
-                    "opponent": "BRE",
-                    "is_home": true,
+                    "opponent": "TOT",
+                    "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
+                    "kickoff_time": "2026-12-26T15:00:00Z"
+                  },
+                  {
+                    "event": 18,
+                    "opponent": "CRY",
+                    "is_home": false,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-30T19:30:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 11,
-                    "points": 10,
-                    "opponent_label": "CRY"
+                    "points": 0,
+                    "opponent_label": "NFO"
                   },
                   {
                     "event": 12,
-                    "points": 2,
-                    "opponent_label": "lee"
+                    "points": 4,
+                    "opponent_label": "ful"
                   },
                   {
                     "event": 13,
-                    "points": 10,
-                    "opponent_label": "IPS"
+                    "points": 3,
+                    "opponent_label": "BHA"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 3,
-                "season_assists": 3,
-                "season_clean_sheets": 3,
-                "season_bonus": 6,
-                "season_defcon": 91,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 11,
-                  "assists": 14,
-                  "bonus": 16,
-                  "clean_sheets": 47,
-                  "ga": 10,
-                  "defcon": 30
-                },
-                "form": [
-                  9,
-                  2,
-                  10,
-                  2,
-                  10
-                ],
+                "form": 1.4,
+                "season_xg": 0.82,
+                "season_xa": 1.36,
+                "season_xgi": 2.18,
+                "season_minutes": 564,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -213254,12 +213242,12 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "MUN",
-                    "is_home": false,
+                    "opponent": "HUL",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 3,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-05T15:00:00Z"
                   }
                 ],
@@ -213271,11 +213259,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_out": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_in": false
+                "xgi": 0.0
               },
               {
                 "name": "Manzambi",
@@ -229512,107 +229496,95 @@
                 "subbed_in": false
               },
               {
-                "name": "Rudoni",
+                "name": "Scott",
                 "position": "MID",
-                "club": "COV",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/480457.png",
-                "shirt_color": "#6B7280",
-                "initials": "RU",
-                "season_points": 61,
+                "club": "BOU",
+                "club_id": 3,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/503139.png",
+                "shirt_color": "#DA020E",
+                "initials": "SC",
+                "season_points": 37,
                 "next_fixtures": [
                   {
                     "event": 14,
-                    "opponent": "MUN",
-                    "is_home": false,
+                    "opponent": "HUL",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 3,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-05T15:00:00Z"
                   },
                   {
                     "event": 15,
-                    "opponent": "AVL",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2026-12-13T16:30:00Z"
-                  },
-                  {
-                    "event": 16,
-                    "opponent": "BOU",
+                    "opponent": "ARS",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
+                    "difficulty": 5,
+                    "kickoff_time": "2026-12-13T14:00:00Z"
+                  },
+                  {
+                    "event": 16,
+                    "opponent": "COV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-19T15:00:00Z"
                   },
                   {
                     "event": 17,
-                    "opponent": "CHE",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-27T14:00:00Z"
-                  },
-                  {
-                    "event": 18,
-                    "opponent": "BRE",
-                    "is_home": true,
+                    "opponent": "TOT",
+                    "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
+                    "kickoff_time": "2026-12-26T15:00:00Z"
+                  },
+                  {
+                    "event": 18,
+                    "opponent": "CRY",
+                    "is_home": false,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-30T19:30:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 11,
-                    "points": 10,
-                    "opponent_label": "CRY"
+                    "points": 0,
+                    "opponent_label": "NFO"
                   },
                   {
                     "event": 12,
-                    "points": 2,
-                    "opponent_label": "lee"
+                    "points": 4,
+                    "opponent_label": "ful"
                   },
                   {
                     "event": 13,
-                    "points": 10,
-                    "opponent_label": "IPS"
+                    "points": 3,
+                    "opponent_label": "BHA"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 3,
-                "season_assists": 3,
-                "season_clean_sheets": 3,
-                "season_bonus": 6,
-                "season_defcon": 91,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 11,
-                  "assists": 14,
-                  "bonus": 16,
-                  "clean_sheets": 47,
-                  "ga": 10,
-                  "defcon": 30
-                },
-                "form": [
-                  9,
-                  2,
-                  10,
-                  2,
-                  10
-                ],
+                "form": 1.4,
+                "season_xg": 0.82,
+                "season_xa": 1.36,
+                "season_xgi": 2.18,
+                "season_minutes": 564,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -229622,13 +229594,13 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "AVL",
-                    "is_home": true,
+                    "opponent": "ARS",
+                    "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2026-12-13T16:30:00Z"
+                    "difficulty": 5,
+                    "kickoff_time": "2026-12-13T14:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -229639,11 +229611,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_out": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_in": false
+                "xgi": 0.0
               },
               {
                 "name": "Manzambi",
@@ -243862,107 +243830,95 @@
                 "subbed_in": false
               },
               {
-                "name": "Rudoni",
+                "name": "Scott",
                 "position": "MID",
-                "club": "COV",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/480457.png",
-                "shirt_color": "#6B7280",
-                "initials": "RU",
-                "season_points": 61,
+                "club": "BOU",
+                "club_id": 3,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/503139.png",
+                "shirt_color": "#DA020E",
+                "initials": "SC",
+                "season_points": 37,
                 "next_fixtures": [
                   {
                     "event": 14,
-                    "opponent": "MUN",
-                    "is_home": false,
+                    "opponent": "HUL",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 3,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-05T15:00:00Z"
                   },
                   {
                     "event": 15,
-                    "opponent": "AVL",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2026-12-13T16:30:00Z"
-                  },
-                  {
-                    "event": 16,
-                    "opponent": "BOU",
+                    "opponent": "ARS",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
+                    "difficulty": 5,
+                    "kickoff_time": "2026-12-13T14:00:00Z"
+                  },
+                  {
+                    "event": 16,
+                    "opponent": "COV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-19T15:00:00Z"
                   },
                   {
                     "event": 17,
-                    "opponent": "CHE",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-27T14:00:00Z"
-                  },
-                  {
-                    "event": 18,
-                    "opponent": "BRE",
-                    "is_home": true,
+                    "opponent": "TOT",
+                    "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
+                    "kickoff_time": "2026-12-26T15:00:00Z"
+                  },
+                  {
+                    "event": 18,
+                    "opponent": "CRY",
+                    "is_home": false,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-30T19:30:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 11,
-                    "points": 10,
-                    "opponent_label": "CRY"
+                    "points": 0,
+                    "opponent_label": "NFO"
                   },
                   {
                     "event": 12,
-                    "points": 2,
-                    "opponent_label": "lee"
+                    "points": 4,
+                    "opponent_label": "ful"
                   },
                   {
                     "event": 13,
-                    "points": 10,
-                    "opponent_label": "IPS"
+                    "points": 3,
+                    "opponent_label": "BHA"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 3,
-                "season_assists": 3,
-                "season_clean_sheets": 3,
-                "season_bonus": 6,
-                "season_defcon": 91,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 11,
-                  "assists": 14,
-                  "bonus": 16,
-                  "clean_sheets": 47,
-                  "ga": 10,
-                  "defcon": 30
-                },
-                "form": [
-                  9,
-                  2,
-                  10,
-                  2,
-                  10
-                ],
+                "form": 1.4,
+                "season_xg": 0.82,
+                "season_xa": 1.36,
+                "season_xgi": 2.18,
+                "season_minutes": 564,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -243972,12 +243928,12 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "BOU",
-                    "is_home": false,
+                    "opponent": "COV",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-19T15:00:00Z"
                   }
                 ],
@@ -243989,11 +243945,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_out": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_in": false
+                "xgi": 0.0
               },
               {
                 "name": "Manzambi",
@@ -262293,107 +262245,95 @@
                 "subbed_in": false
               },
               {
-                "name": "Rudoni",
+                "name": "Scott",
                 "position": "MID",
-                "club": "COV",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/480457.png",
-                "shirt_color": "#6B7280",
-                "initials": "RU",
-                "season_points": 61,
+                "club": "BOU",
+                "club_id": 3,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/503139.png",
+                "shirt_color": "#DA020E",
+                "initials": "SC",
+                "season_points": 37,
                 "next_fixtures": [
                   {
                     "event": 14,
-                    "opponent": "MUN",
-                    "is_home": false,
+                    "opponent": "HUL",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 3,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-05T15:00:00Z"
                   },
                   {
                     "event": 15,
-                    "opponent": "AVL",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2026-12-13T16:30:00Z"
-                  },
-                  {
-                    "event": 16,
-                    "opponent": "BOU",
+                    "opponent": "ARS",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
+                    "difficulty": 5,
+                    "kickoff_time": "2026-12-13T14:00:00Z"
+                  },
+                  {
+                    "event": 16,
+                    "opponent": "COV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-19T15:00:00Z"
                   },
                   {
                     "event": 17,
-                    "opponent": "CHE",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-27T14:00:00Z"
-                  },
-                  {
-                    "event": 18,
-                    "opponent": "BRE",
-                    "is_home": true,
+                    "opponent": "TOT",
+                    "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
+                    "kickoff_time": "2026-12-26T15:00:00Z"
+                  },
+                  {
+                    "event": 18,
+                    "opponent": "CRY",
+                    "is_home": false,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-30T19:30:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 11,
-                    "points": 10,
-                    "opponent_label": "CRY"
+                    "points": 0,
+                    "opponent_label": "NFO"
                   },
                   {
                     "event": 12,
-                    "points": 2,
-                    "opponent_label": "lee"
+                    "points": 4,
+                    "opponent_label": "ful"
                   },
                   {
                     "event": 13,
-                    "points": 10,
-                    "opponent_label": "IPS"
+                    "points": 3,
+                    "opponent_label": "BHA"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 3,
-                "season_assists": 3,
-                "season_clean_sheets": 3,
-                "season_bonus": 6,
-                "season_defcon": 91,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 11,
-                  "assists": 14,
-                  "bonus": 16,
-                  "clean_sheets": 47,
-                  "ga": 10,
-                  "defcon": 30
-                },
-                "form": [
-                  9,
-                  2,
-                  10,
-                  2,
-                  10
-                ],
+                "form": 1.4,
+                "season_xg": 0.82,
+                "season_xa": 1.36,
+                "season_xgi": 2.18,
+                "season_minutes": 564,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -262403,13 +262343,13 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "CHE",
-                    "is_home": true,
+                    "opponent": "TOT",
+                    "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-27T14:00:00Z"
+                    "difficulty": 3,
+                    "kickoff_time": "2026-12-26T15:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -262420,11 +262360,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_out": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_in": false
+                "xgi": 0.0
               },
               {
                 "name": "Manzambi",
@@ -276620,107 +276556,95 @@
                 "subbed_in": false
               },
               {
-                "name": "Rudoni",
+                "name": "Scott",
                 "position": "MID",
-                "club": "COV",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/480457.png",
-                "shirt_color": "#6B7280",
-                "initials": "RU",
-                "season_points": 61,
+                "club": "BOU",
+                "club_id": 3,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/503139.png",
+                "shirt_color": "#DA020E",
+                "initials": "SC",
+                "season_points": 37,
                 "next_fixtures": [
                   {
                     "event": 14,
-                    "opponent": "MUN",
-                    "is_home": false,
+                    "opponent": "HUL",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 3,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-05T15:00:00Z"
                   },
                   {
                     "event": 15,
-                    "opponent": "AVL",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2026-12-13T16:30:00Z"
-                  },
-                  {
-                    "event": 16,
-                    "opponent": "BOU",
+                    "opponent": "ARS",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
+                    "difficulty": 5,
+                    "kickoff_time": "2026-12-13T14:00:00Z"
+                  },
+                  {
+                    "event": 16,
+                    "opponent": "COV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-19T15:00:00Z"
                   },
                   {
                     "event": 17,
-                    "opponent": "CHE",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-27T14:00:00Z"
-                  },
-                  {
-                    "event": 18,
-                    "opponent": "BRE",
-                    "is_home": true,
+                    "opponent": "TOT",
+                    "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
+                    "kickoff_time": "2026-12-26T15:00:00Z"
+                  },
+                  {
+                    "event": 18,
+                    "opponent": "CRY",
+                    "is_home": false,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-30T19:30:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 11,
-                    "points": 10,
-                    "opponent_label": "CRY"
+                    "points": 0,
+                    "opponent_label": "NFO"
                   },
                   {
                     "event": 12,
-                    "points": 2,
-                    "opponent_label": "lee"
+                    "points": 4,
+                    "opponent_label": "ful"
                   },
                   {
                     "event": 13,
-                    "points": 10,
-                    "opponent_label": "IPS"
+                    "points": 3,
+                    "opponent_label": "BHA"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 3,
-                "season_assists": 3,
-                "season_clean_sheets": 3,
-                "season_bonus": 6,
-                "season_defcon": 91,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 11,
-                  "assists": 14,
-                  "bonus": 16,
-                  "clean_sheets": 47,
-                  "ga": 10,
-                  "defcon": 30
-                },
-                "form": [
-                  9,
-                  2,
-                  10,
-                  2,
-                  10
-                ],
+                "form": 1.4,
+                "season_xg": 0.82,
+                "season_xa": 1.36,
+                "season_xgi": 2.18,
+                "season_minutes": 564,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -276730,12 +276654,12 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "BRE",
-                    "is_home": true,
+                    "opponent": "CRY",
+                    "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 3,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-30T19:30:00Z"
                   }
                 ],
@@ -276747,11 +276671,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_out": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_in": false
+                "xgi": 0.0
               },
               {
                 "name": "Manzambi",
@@ -295023,107 +294943,95 @@
                 "subbed_in": false
               },
               {
-                "name": "Rudoni",
+                "name": "Scott",
                 "position": "MID",
-                "club": "COV",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/480457.png",
-                "shirt_color": "#6B7280",
-                "initials": "RU",
-                "season_points": 61,
+                "club": "BOU",
+                "club_id": 3,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/503139.png",
+                "shirt_color": "#DA020E",
+                "initials": "SC",
+                "season_points": 37,
                 "next_fixtures": [
                   {
                     "event": 14,
-                    "opponent": "MUN",
-                    "is_home": false,
+                    "opponent": "HUL",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 3,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-05T15:00:00Z"
                   },
                   {
                     "event": 15,
-                    "opponent": "AVL",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2026-12-13T16:30:00Z"
-                  },
-                  {
-                    "event": 16,
-                    "opponent": "BOU",
+                    "opponent": "ARS",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
+                    "difficulty": 5,
+                    "kickoff_time": "2026-12-13T14:00:00Z"
+                  },
+                  {
+                    "event": 16,
+                    "opponent": "COV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-19T15:00:00Z"
                   },
                   {
                     "event": 17,
-                    "opponent": "CHE",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-27T14:00:00Z"
-                  },
-                  {
-                    "event": 18,
-                    "opponent": "BRE",
-                    "is_home": true,
+                    "opponent": "TOT",
+                    "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
+                    "kickoff_time": "2026-12-26T15:00:00Z"
+                  },
+                  {
+                    "event": 18,
+                    "opponent": "CRY",
+                    "is_home": false,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-30T19:30:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 11,
-                    "points": 10,
-                    "opponent_label": "CRY"
+                    "points": 0,
+                    "opponent_label": "NFO"
                   },
                   {
                     "event": 12,
-                    "points": 2,
-                    "opponent_label": "lee"
+                    "points": 4,
+                    "opponent_label": "ful"
                   },
                   {
                     "event": 13,
-                    "points": 10,
-                    "opponent_label": "IPS"
+                    "points": 3,
+                    "opponent_label": "BHA"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 3,
-                "season_assists": 3,
-                "season_clean_sheets": 3,
-                "season_bonus": 6,
-                "season_defcon": 91,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 11,
-                  "assists": 14,
-                  "bonus": 16,
-                  "clean_sheets": 47,
-                  "ga": 10,
-                  "defcon": 30
-                },
-                "form": [
-                  9,
-                  2,
-                  10,
-                  2,
-                  10
-                ],
+                "form": 1.4,
+                "season_xg": 0.82,
+                "season_xa": 1.36,
+                "season_xgi": 2.18,
+                "season_minutes": 564,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -295133,13 +295041,13 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "LIV",
-                    "is_home": false,
+                    "opponent": "AVL",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2027-01-02T15:00:00Z"
+                    "difficulty": 3,
+                    "kickoff_time": "2027-01-02T17:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -295150,11 +295058,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_out": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_in": false
+                "xgi": 0.0
               },
               {
                 "name": "Manzambi",
@@ -309378,107 +309282,95 @@
                 "subbed_in": false
               },
               {
-                "name": "Rudoni",
+                "name": "Scott",
                 "position": "MID",
-                "club": "COV",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/480457.png",
-                "shirt_color": "#6B7280",
-                "initials": "RU",
-                "season_points": 61,
+                "club": "BOU",
+                "club_id": 3,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/503139.png",
+                "shirt_color": "#DA020E",
+                "initials": "SC",
+                "season_points": 37,
                 "next_fixtures": [
                   {
                     "event": 14,
-                    "opponent": "MUN",
-                    "is_home": false,
+                    "opponent": "HUL",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 3,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-05T15:00:00Z"
                   },
                   {
                     "event": 15,
-                    "opponent": "AVL",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2026-12-13T16:30:00Z"
-                  },
-                  {
-                    "event": 16,
-                    "opponent": "BOU",
+                    "opponent": "ARS",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
+                    "difficulty": 5,
+                    "kickoff_time": "2026-12-13T14:00:00Z"
+                  },
+                  {
+                    "event": 16,
+                    "opponent": "COV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-19T15:00:00Z"
                   },
                   {
                     "event": 17,
-                    "opponent": "CHE",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-27T14:00:00Z"
-                  },
-                  {
-                    "event": 18,
-                    "opponent": "BRE",
-                    "is_home": true,
+                    "opponent": "TOT",
+                    "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
+                    "kickoff_time": "2026-12-26T15:00:00Z"
+                  },
+                  {
+                    "event": 18,
+                    "opponent": "CRY",
+                    "is_home": false,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-30T19:30:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 11,
-                    "points": 10,
-                    "opponent_label": "CRY"
+                    "points": 0,
+                    "opponent_label": "NFO"
                   },
                   {
                     "event": 12,
-                    "points": 2,
-                    "opponent_label": "lee"
+                    "points": 4,
+                    "opponent_label": "ful"
                   },
                   {
                     "event": 13,
-                    "points": 10,
-                    "opponent_label": "IPS"
+                    "points": 3,
+                    "opponent_label": "BHA"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 3,
-                "season_assists": 3,
-                "season_clean_sheets": 3,
-                "season_bonus": 6,
-                "season_defcon": 91,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 11,
-                  "assists": 14,
-                  "bonus": 16,
-                  "clean_sheets": 47,
-                  "ga": 10,
-                  "defcon": 30
-                },
-                "form": [
-                  9,
-                  2,
-                  10,
-                  2,
-                  10
-                ],
+                "form": 1.4,
+                "season_xg": 0.82,
+                "season_xa": 1.36,
+                "season_xgi": 2.18,
+                "season_minutes": 564,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -309488,13 +309380,13 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "IPS",
+                    "opponent": "BHA",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 2,
-                    "kickoff_time": "2027-01-06T19:30:00Z"
+                    "difficulty": 4,
+                    "kickoff_time": "2027-01-05T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -309505,11 +309397,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_out": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_in": false
+                "xgi": 0.0
               },
               {
                 "name": "Manzambi",
@@ -327797,107 +327685,95 @@
                 "subbed_in": false
               },
               {
-                "name": "Rudoni",
+                "name": "Scott",
                 "position": "MID",
-                "club": "COV",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/480457.png",
-                "shirt_color": "#6B7280",
-                "initials": "RU",
-                "season_points": 61,
+                "club": "BOU",
+                "club_id": 3,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/503139.png",
+                "shirt_color": "#DA020E",
+                "initials": "SC",
+                "season_points": 37,
                 "next_fixtures": [
                   {
                     "event": 14,
-                    "opponent": "MUN",
-                    "is_home": false,
+                    "opponent": "HUL",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 3,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-05T15:00:00Z"
                   },
                   {
                     "event": 15,
-                    "opponent": "AVL",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2026-12-13T16:30:00Z"
-                  },
-                  {
-                    "event": 16,
-                    "opponent": "BOU",
+                    "opponent": "ARS",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
+                    "difficulty": 5,
+                    "kickoff_time": "2026-12-13T14:00:00Z"
+                  },
+                  {
+                    "event": 16,
+                    "opponent": "COV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-19T15:00:00Z"
                   },
                   {
                     "event": 17,
-                    "opponent": "CHE",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-27T14:00:00Z"
-                  },
-                  {
-                    "event": 18,
-                    "opponent": "BRE",
-                    "is_home": true,
+                    "opponent": "TOT",
+                    "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
+                    "kickoff_time": "2026-12-26T15:00:00Z"
+                  },
+                  {
+                    "event": 18,
+                    "opponent": "CRY",
+                    "is_home": false,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-30T19:30:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 11,
-                    "points": 10,
-                    "opponent_label": "CRY"
+                    "points": 0,
+                    "opponent_label": "NFO"
                   },
                   {
                     "event": 12,
-                    "points": 2,
-                    "opponent_label": "lee"
+                    "points": 4,
+                    "opponent_label": "ful"
                   },
                   {
                     "event": 13,
-                    "points": 10,
-                    "opponent_label": "IPS"
+                    "points": 3,
+                    "opponent_label": "BHA"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 3,
-                "season_assists": 3,
-                "season_clean_sheets": 3,
-                "season_bonus": 6,
-                "season_defcon": 91,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 11,
-                  "assists": 14,
-                  "bonus": 16,
-                  "clean_sheets": 47,
-                  "ga": 10,
-                  "defcon": 30
-                },
-                "form": [
-                  9,
-                  2,
-                  10,
-                  2,
-                  10
-                ],
+                "form": 1.4,
+                "season_xg": 0.82,
+                "season_xa": 1.36,
+                "season_xgi": 2.18,
+                "season_minutes": 564,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -327907,13 +327783,13 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "EVE",
+                    "opponent": "IPS",
                     "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2027-01-16T12:30:00Z"
+                    "difficulty": 2,
+                    "kickoff_time": "2027-01-17T14:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -327924,11 +327800,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_out": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_in": false
+                "xgi": 0.0
               },
               {
                 "name": "Manzambi",
@@ -344165,107 +344037,95 @@
                 "subbed_in": false
               },
               {
-                "name": "Rudoni",
+                "name": "Scott",
                 "position": "MID",
-                "club": "COV",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/480457.png",
-                "shirt_color": "#6B7280",
-                "initials": "RU",
-                "season_points": 61,
+                "club": "BOU",
+                "club_id": 3,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/503139.png",
+                "shirt_color": "#DA020E",
+                "initials": "SC",
+                "season_points": 37,
                 "next_fixtures": [
                   {
                     "event": 14,
-                    "opponent": "MUN",
-                    "is_home": false,
+                    "opponent": "HUL",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 3,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-05T15:00:00Z"
                   },
                   {
                     "event": 15,
-                    "opponent": "AVL",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2026-12-13T16:30:00Z"
-                  },
-                  {
-                    "event": 16,
-                    "opponent": "BOU",
+                    "opponent": "ARS",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
+                    "difficulty": 5,
+                    "kickoff_time": "2026-12-13T14:00:00Z"
+                  },
+                  {
+                    "event": 16,
+                    "opponent": "COV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-19T15:00:00Z"
                   },
                   {
                     "event": 17,
-                    "opponent": "CHE",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-27T14:00:00Z"
-                  },
-                  {
-                    "event": 18,
-                    "opponent": "BRE",
-                    "is_home": true,
+                    "opponent": "TOT",
+                    "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
+                    "kickoff_time": "2026-12-26T15:00:00Z"
+                  },
+                  {
+                    "event": 18,
+                    "opponent": "CRY",
+                    "is_home": false,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-30T19:30:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 11,
-                    "points": 10,
-                    "opponent_label": "CRY"
+                    "points": 0,
+                    "opponent_label": "NFO"
                   },
                   {
                     "event": 12,
-                    "points": 2,
-                    "opponent_label": "lee"
+                    "points": 4,
+                    "opponent_label": "ful"
                   },
                   {
                     "event": 13,
-                    "points": 10,
-                    "opponent_label": "IPS"
+                    "points": 3,
+                    "opponent_label": "BHA"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 3,
-                "season_assists": 3,
-                "season_clean_sheets": 3,
-                "season_bonus": 6,
-                "season_defcon": 91,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 11,
-                  "assists": 14,
-                  "bonus": 16,
-                  "clean_sheets": 47,
-                  "ga": 10,
-                  "defcon": 30
-                },
-                "form": [
-                  9,
-                  2,
-                  10,
-                  2,
-                  10
-                ],
+                "form": 1.4,
+                "season_xg": 0.82,
+                "season_xa": 1.36,
+                "season_xgi": 2.18,
+                "season_minutes": 564,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -344275,12 +344135,12 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "SUN",
+                    "opponent": "NFO",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 3,
+                    "difficulty": 2,
                     "kickoff_time": "2027-01-24T14:00:00Z"
                   }
                 ],
@@ -344292,11 +344152,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_out": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_in": false
+                "xgi": 0.0
               },
               {
                 "name": "Manzambi",
@@ -358515,107 +358371,95 @@
                 "subbed_in": false
               },
               {
-                "name": "Rudoni",
+                "name": "Scott",
                 "position": "MID",
-                "club": "COV",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/480457.png",
-                "shirt_color": "#6B7280",
-                "initials": "RU",
-                "season_points": 61,
+                "club": "BOU",
+                "club_id": 3,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/503139.png",
+                "shirt_color": "#DA020E",
+                "initials": "SC",
+                "season_points": 37,
                 "next_fixtures": [
                   {
                     "event": 14,
-                    "opponent": "MUN",
-                    "is_home": false,
+                    "opponent": "HUL",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 3,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-05T15:00:00Z"
                   },
                   {
                     "event": 15,
-                    "opponent": "AVL",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2026-12-13T16:30:00Z"
-                  },
-                  {
-                    "event": 16,
-                    "opponent": "BOU",
+                    "opponent": "ARS",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
+                    "difficulty": 5,
+                    "kickoff_time": "2026-12-13T14:00:00Z"
+                  },
+                  {
+                    "event": 16,
+                    "opponent": "COV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-19T15:00:00Z"
                   },
                   {
                     "event": 17,
-                    "opponent": "CHE",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-27T14:00:00Z"
-                  },
-                  {
-                    "event": 18,
-                    "opponent": "BRE",
-                    "is_home": true,
+                    "opponent": "TOT",
+                    "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
+                    "kickoff_time": "2026-12-26T15:00:00Z"
+                  },
+                  {
+                    "event": 18,
+                    "opponent": "CRY",
+                    "is_home": false,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-30T19:30:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 11,
-                    "points": 10,
-                    "opponent_label": "CRY"
+                    "points": 0,
+                    "opponent_label": "NFO"
                   },
                   {
                     "event": 12,
-                    "points": 2,
-                    "opponent_label": "lee"
+                    "points": 4,
+                    "opponent_label": "ful"
                   },
                   {
                     "event": 13,
-                    "points": 10,
-                    "opponent_label": "IPS"
+                    "points": 3,
+                    "opponent_label": "BHA"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 3,
-                "season_assists": 3,
-                "season_clean_sheets": 3,
-                "season_bonus": 6,
-                "season_defcon": 91,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 11,
-                  "assists": 14,
-                  "bonus": 16,
-                  "clean_sheets": 47,
-                  "ga": 10,
-                  "defcon": 30
-                },
-                "form": [
-                  9,
-                  2,
-                  10,
-                  2,
-                  10
-                ],
+                "form": 1.4,
+                "season_xg": 0.82,
+                "season_xa": 1.36,
+                "season_xgi": 2.18,
+                "season_minutes": 564,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -358625,12 +358469,12 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "LEE",
+                    "opponent": "FUL",
                     "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 3,
+                    "difficulty": 2,
                     "kickoff_time": "2027-01-31T14:00:00Z"
                   }
                 ],
@@ -358642,11 +358486,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_out": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_in": false
+                "xgi": 0.0
               },
               {
                 "name": "Manzambi",
@@ -376946,107 +376786,95 @@
                 "subbed_in": false
               },
               {
-                "name": "Rudoni",
+                "name": "Scott",
                 "position": "MID",
-                "club": "COV",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/480457.png",
-                "shirt_color": "#6B7280",
-                "initials": "RU",
-                "season_points": 61,
+                "club": "BOU",
+                "club_id": 3,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/503139.png",
+                "shirt_color": "#DA020E",
+                "initials": "SC",
+                "season_points": 37,
                 "next_fixtures": [
                   {
                     "event": 14,
-                    "opponent": "MUN",
-                    "is_home": false,
+                    "opponent": "HUL",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 3,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-05T15:00:00Z"
                   },
                   {
                     "event": 15,
-                    "opponent": "AVL",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2026-12-13T16:30:00Z"
-                  },
-                  {
-                    "event": 16,
-                    "opponent": "BOU",
+                    "opponent": "ARS",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
+                    "difficulty": 5,
+                    "kickoff_time": "2026-12-13T14:00:00Z"
+                  },
+                  {
+                    "event": 16,
+                    "opponent": "COV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-19T15:00:00Z"
                   },
                   {
                     "event": 17,
-                    "opponent": "CHE",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-27T14:00:00Z"
-                  },
-                  {
-                    "event": 18,
-                    "opponent": "BRE",
-                    "is_home": true,
+                    "opponent": "TOT",
+                    "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
+                    "kickoff_time": "2026-12-26T15:00:00Z"
+                  },
+                  {
+                    "event": 18,
+                    "opponent": "CRY",
+                    "is_home": false,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-30T19:30:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 11,
-                    "points": 10,
-                    "opponent_label": "CRY"
+                    "points": 0,
+                    "opponent_label": "NFO"
                   },
                   {
                     "event": 12,
-                    "points": 2,
-                    "opponent_label": "lee"
+                    "points": 4,
+                    "opponent_label": "ful"
                   },
                   {
                     "event": 13,
-                    "points": 10,
-                    "opponent_label": "IPS"
+                    "points": 3,
+                    "opponent_label": "BHA"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 3,
-                "season_assists": 3,
-                "season_clean_sheets": 3,
-                "season_bonus": 6,
-                "season_defcon": 91,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 11,
-                  "assists": 14,
-                  "bonus": 16,
-                  "clean_sheets": 47,
-                  "ga": 10,
-                  "defcon": 30
-                },
-                "form": [
-                  9,
-                  2,
-                  10,
-                  2,
-                  10
-                ],
+                "form": 1.4,
+                "season_xg": 0.82,
+                "season_xa": 1.36,
+                "season_xgi": 2.18,
+                "season_minutes": 564,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -377056,12 +376884,12 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "CRY",
+                    "opponent": "LEE",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 2,
+                    "difficulty": 3,
                     "kickoff_time": "2027-02-06T15:00:00Z"
                   }
                 ],
@@ -377073,11 +376901,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_out": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_in": false
+                "xgi": 0.0
               },
               {
                 "name": "Manzambi",
@@ -391273,107 +391097,95 @@
                 "subbed_in": false
               },
               {
-                "name": "Rudoni",
+                "name": "Scott",
                 "position": "MID",
-                "club": "COV",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/480457.png",
-                "shirt_color": "#6B7280",
-                "initials": "RU",
-                "season_points": 61,
+                "club": "BOU",
+                "club_id": 3,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/503139.png",
+                "shirt_color": "#DA020E",
+                "initials": "SC",
+                "season_points": 37,
                 "next_fixtures": [
                   {
                     "event": 14,
-                    "opponent": "MUN",
-                    "is_home": false,
+                    "opponent": "HUL",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 3,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-05T15:00:00Z"
                   },
                   {
                     "event": 15,
-                    "opponent": "AVL",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2026-12-13T16:30:00Z"
-                  },
-                  {
-                    "event": 16,
-                    "opponent": "BOU",
+                    "opponent": "ARS",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
+                    "difficulty": 5,
+                    "kickoff_time": "2026-12-13T14:00:00Z"
+                  },
+                  {
+                    "event": 16,
+                    "opponent": "COV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-19T15:00:00Z"
                   },
                   {
                     "event": 17,
-                    "opponent": "CHE",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-27T14:00:00Z"
-                  },
-                  {
-                    "event": 18,
-                    "opponent": "BRE",
-                    "is_home": true,
+                    "opponent": "TOT",
+                    "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
+                    "kickoff_time": "2026-12-26T15:00:00Z"
+                  },
+                  {
+                    "event": 18,
+                    "opponent": "CRY",
+                    "is_home": false,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-30T19:30:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 11,
-                    "points": 10,
-                    "opponent_label": "CRY"
+                    "points": 0,
+                    "opponent_label": "NFO"
                   },
                   {
                     "event": 12,
-                    "points": 2,
-                    "opponent_label": "lee"
+                    "points": 4,
+                    "opponent_label": "ful"
                   },
                   {
                     "event": 13,
-                    "points": 10,
-                    "opponent_label": "IPS"
+                    "points": 3,
+                    "opponent_label": "BHA"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 3,
-                "season_assists": 3,
-                "season_clean_sheets": 3,
-                "season_bonus": 6,
-                "season_defcon": 91,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 11,
-                  "assists": 14,
-                  "bonus": 16,
-                  "clean_sheets": 47,
-                  "ga": 10,
-                  "defcon": 30
-                },
-                "form": [
-                  9,
-                  2,
-                  10,
-                  2,
-                  10
-                ],
+                "form": 1.4,
+                "season_xg": 0.82,
+                "season_xa": 1.36,
+                "season_xgi": 2.18,
+                "season_minutes": 564,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -391383,12 +391195,12 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "LIV",
-                    "is_home": true,
+                    "opponent": "AVL",
+                    "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
+                    "difficulty": 3,
                     "kickoff_time": "2027-02-10T20:00:00Z"
                   }
                 ],
@@ -391400,11 +391212,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_out": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_in": false
+                "xgi": 0.0
               },
               {
                 "name": "Manzambi",
@@ -409676,107 +409484,95 @@
                 "subbed_in": false
               },
               {
-                "name": "Rudoni",
+                "name": "Scott",
                 "position": "MID",
-                "club": "COV",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/480457.png",
-                "shirt_color": "#6B7280",
-                "initials": "RU",
-                "season_points": 61,
+                "club": "BOU",
+                "club_id": 3,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/503139.png",
+                "shirt_color": "#DA020E",
+                "initials": "SC",
+                "season_points": 37,
                 "next_fixtures": [
                   {
                     "event": 14,
-                    "opponent": "MUN",
-                    "is_home": false,
+                    "opponent": "HUL",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 3,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-05T15:00:00Z"
                   },
                   {
                     "event": 15,
-                    "opponent": "AVL",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2026-12-13T16:30:00Z"
-                  },
-                  {
-                    "event": 16,
-                    "opponent": "BOU",
+                    "opponent": "ARS",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
+                    "difficulty": 5,
+                    "kickoff_time": "2026-12-13T14:00:00Z"
+                  },
+                  {
+                    "event": 16,
+                    "opponent": "COV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-19T15:00:00Z"
                   },
                   {
                     "event": 17,
-                    "opponent": "CHE",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-27T14:00:00Z"
-                  },
-                  {
-                    "event": 18,
-                    "opponent": "BRE",
-                    "is_home": true,
+                    "opponent": "TOT",
+                    "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
+                    "kickoff_time": "2026-12-26T15:00:00Z"
+                  },
+                  {
+                    "event": 18,
+                    "opponent": "CRY",
+                    "is_home": false,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-30T19:30:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 11,
-                    "points": 10,
-                    "opponent_label": "CRY"
+                    "points": 0,
+                    "opponent_label": "NFO"
                   },
                   {
                     "event": 12,
-                    "points": 2,
-                    "opponent_label": "lee"
+                    "points": 4,
+                    "opponent_label": "ful"
                   },
                   {
                     "event": 13,
-                    "points": 10,
-                    "opponent_label": "IPS"
+                    "points": 3,
+                    "opponent_label": "BHA"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 3,
-                "season_assists": 3,
-                "season_clean_sheets": 3,
-                "season_bonus": 6,
-                "season_defcon": 91,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 11,
-                  "assists": 14,
-                  "bonus": 16,
-                  "clean_sheets": 47,
-                  "ga": 10,
-                  "defcon": 30
-                },
-                "form": [
-                  9,
-                  2,
-                  10,
-                  2,
-                  10
-                ],
+                "form": 1.4,
+                "season_xg": 0.82,
+                "season_xa": 1.36,
+                "season_xgi": 2.18,
+                "season_minutes": 564,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -409786,12 +409582,12 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "BRE",
-                    "is_home": false,
+                    "opponent": "CRY",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
+                    "difficulty": 2,
                     "kickoff_time": "2027-02-20T15:00:00Z"
                   }
                 ],
@@ -409803,11 +409599,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_out": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_in": false
+                "xgi": 0.0
               },
               {
                 "name": "Manzambi",
@@ -424031,107 +423823,95 @@
                 "subbed_in": false
               },
               {
-                "name": "Rudoni",
+                "name": "Scott",
                 "position": "MID",
-                "club": "COV",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/480457.png",
-                "shirt_color": "#6B7280",
-                "initials": "RU",
-                "season_points": 61,
+                "club": "BOU",
+                "club_id": 3,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/503139.png",
+                "shirt_color": "#DA020E",
+                "initials": "SC",
+                "season_points": 37,
                 "next_fixtures": [
                   {
                     "event": 14,
-                    "opponent": "MUN",
-                    "is_home": false,
+                    "opponent": "HUL",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 3,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-05T15:00:00Z"
                   },
                   {
                     "event": 15,
-                    "opponent": "AVL",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2026-12-13T16:30:00Z"
-                  },
-                  {
-                    "event": 16,
-                    "opponent": "BOU",
+                    "opponent": "ARS",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
+                    "difficulty": 5,
+                    "kickoff_time": "2026-12-13T14:00:00Z"
+                  },
+                  {
+                    "event": 16,
+                    "opponent": "COV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-19T15:00:00Z"
                   },
                   {
                     "event": 17,
-                    "opponent": "CHE",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-27T14:00:00Z"
-                  },
-                  {
-                    "event": 18,
-                    "opponent": "BRE",
-                    "is_home": true,
+                    "opponent": "TOT",
+                    "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
+                    "kickoff_time": "2026-12-26T15:00:00Z"
+                  },
+                  {
+                    "event": 18,
+                    "opponent": "CRY",
+                    "is_home": false,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-30T19:30:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 11,
-                    "points": 10,
-                    "opponent_label": "CRY"
+                    "points": 0,
+                    "opponent_label": "NFO"
                   },
                   {
                     "event": 12,
-                    "points": 2,
-                    "opponent_label": "lee"
+                    "points": 4,
+                    "opponent_label": "ful"
                   },
                   {
                     "event": 13,
-                    "points": 10,
-                    "opponent_label": "IPS"
+                    "points": 3,
+                    "opponent_label": "BHA"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 3,
-                "season_assists": 3,
-                "season_clean_sheets": 3,
-                "season_bonus": 6,
-                "season_defcon": 91,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 11,
-                  "assists": 14,
-                  "bonus": 16,
-                  "clean_sheets": 47,
-                  "ga": 10,
-                  "defcon": 30
-                },
-                "form": [
-                  9,
-                  2,
-                  10,
-                  2,
-                  10
-                ],
+                "form": 1.4,
+                "season_xg": 0.82,
+                "season_xa": 1.36,
+                "season_xgi": 2.18,
+                "season_minutes": 564,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -424141,12 +423921,12 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "BOU",
-                    "is_home": true,
+                    "opponent": "COV",
+                    "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 3,
+                    "difficulty": 2,
                     "kickoff_time": "2027-02-27T15:00:00Z"
                   }
                 ],
@@ -424158,11 +423938,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_out": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_in": false
+                "xgi": 0.0
               },
               {
                 "name": "Manzambi",
@@ -442450,107 +442226,95 @@
                 "subbed_in": false
               },
               {
-                "name": "Rudoni",
+                "name": "Scott",
                 "position": "MID",
-                "club": "COV",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/480457.png",
-                "shirt_color": "#6B7280",
-                "initials": "RU",
-                "season_points": 61,
+                "club": "BOU",
+                "club_id": 3,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/503139.png",
+                "shirt_color": "#DA020E",
+                "initials": "SC",
+                "season_points": 37,
                 "next_fixtures": [
                   {
                     "event": 14,
-                    "opponent": "MUN",
-                    "is_home": false,
+                    "opponent": "HUL",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 3,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-05T15:00:00Z"
                   },
                   {
                     "event": 15,
-                    "opponent": "AVL",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2026-12-13T16:30:00Z"
-                  },
-                  {
-                    "event": 16,
-                    "opponent": "BOU",
+                    "opponent": "ARS",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
+                    "difficulty": 5,
+                    "kickoff_time": "2026-12-13T14:00:00Z"
+                  },
+                  {
+                    "event": 16,
+                    "opponent": "COV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-19T15:00:00Z"
                   },
                   {
                     "event": 17,
-                    "opponent": "CHE",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-27T14:00:00Z"
-                  },
-                  {
-                    "event": 18,
-                    "opponent": "BRE",
-                    "is_home": true,
+                    "opponent": "TOT",
+                    "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
+                    "kickoff_time": "2026-12-26T15:00:00Z"
+                  },
+                  {
+                    "event": 18,
+                    "opponent": "CRY",
+                    "is_home": false,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-30T19:30:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 11,
-                    "points": 10,
-                    "opponent_label": "CRY"
+                    "points": 0,
+                    "opponent_label": "NFO"
                   },
                   {
                     "event": 12,
-                    "points": 2,
-                    "opponent_label": "lee"
+                    "points": 4,
+                    "opponent_label": "ful"
                   },
                   {
                     "event": 13,
-                    "points": 10,
-                    "opponent_label": "IPS"
+                    "points": 3,
+                    "opponent_label": "BHA"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 3,
-                "season_assists": 3,
-                "season_clean_sheets": 3,
-                "season_bonus": 6,
-                "season_defcon": 91,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 11,
-                  "assists": 14,
-                  "bonus": 16,
-                  "clean_sheets": 47,
-                  "ga": 10,
-                  "defcon": 30
-                },
-                "form": [
-                  9,
-                  2,
-                  10,
-                  2,
-                  10
-                ],
+                "form": 1.4,
+                "season_xg": 0.82,
+                "season_xa": 1.36,
+                "season_xgi": 2.18,
+                "season_minutes": 564,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -442560,12 +442324,12 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "CHE",
-                    "is_home": false,
+                    "opponent": "TOT",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
+                    "difficulty": 3,
                     "kickoff_time": "2027-03-03T20:00:00Z"
                   }
                 ],
@@ -442577,11 +442341,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_out": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_in": false
+                "xgi": 0.0
               },
               {
                 "name": "Manzambi",
@@ -458818,107 +458578,95 @@
                 "subbed_in": false
               },
               {
-                "name": "Rudoni",
+                "name": "Scott",
                 "position": "MID",
-                "club": "COV",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/480457.png",
-                "shirt_color": "#6B7280",
-                "initials": "RU",
-                "season_points": 61,
+                "club": "BOU",
+                "club_id": 3,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/503139.png",
+                "shirt_color": "#DA020E",
+                "initials": "SC",
+                "season_points": 37,
                 "next_fixtures": [
                   {
                     "event": 14,
-                    "opponent": "MUN",
-                    "is_home": false,
+                    "opponent": "HUL",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 3,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-05T15:00:00Z"
                   },
                   {
                     "event": 15,
-                    "opponent": "AVL",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2026-12-13T16:30:00Z"
-                  },
-                  {
-                    "event": 16,
-                    "opponent": "BOU",
+                    "opponent": "ARS",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
+                    "difficulty": 5,
+                    "kickoff_time": "2026-12-13T14:00:00Z"
+                  },
+                  {
+                    "event": 16,
+                    "opponent": "COV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-19T15:00:00Z"
                   },
                   {
                     "event": 17,
-                    "opponent": "CHE",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-27T14:00:00Z"
-                  },
-                  {
-                    "event": 18,
-                    "opponent": "BRE",
-                    "is_home": true,
+                    "opponent": "TOT",
+                    "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
+                    "kickoff_time": "2026-12-26T15:00:00Z"
+                  },
+                  {
+                    "event": 18,
+                    "opponent": "CRY",
+                    "is_home": false,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-30T19:30:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 11,
-                    "points": 10,
-                    "opponent_label": "CRY"
+                    "points": 0,
+                    "opponent_label": "NFO"
                   },
                   {
                     "event": 12,
-                    "points": 2,
-                    "opponent_label": "lee"
+                    "points": 4,
+                    "opponent_label": "ful"
                   },
                   {
                     "event": 13,
-                    "points": 10,
-                    "opponent_label": "IPS"
+                    "points": 3,
+                    "opponent_label": "BHA"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 3,
-                "season_assists": 3,
-                "season_clean_sheets": 3,
-                "season_bonus": 6,
-                "season_defcon": 91,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 11,
-                  "assists": 14,
-                  "bonus": 16,
-                  "clean_sheets": 47,
-                  "ga": 10,
-                  "defcon": 30
-                },
-                "form": [
-                  9,
-                  2,
-                  10,
-                  2,
-                  10
-                ],
+                "form": 1.4,
+                "season_xg": 0.82,
+                "season_xa": 1.36,
+                "season_xgi": 2.18,
+                "season_minutes": 564,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -458928,12 +458676,12 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "MCI",
+                    "opponent": "NEW",
                     "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
+                    "difficulty": 3,
                     "kickoff_time": "2027-03-13T15:00:00Z"
                   }
                 ],
@@ -458945,11 +458693,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_out": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_in": false
+                "xgi": 0.0
               },
               {
                 "name": "Manzambi",
@@ -473168,107 +472912,95 @@
                 "subbed_in": false
               },
               {
-                "name": "Rudoni",
+                "name": "Scott",
                 "position": "MID",
-                "club": "COV",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/480457.png",
-                "shirt_color": "#6B7280",
-                "initials": "RU",
-                "season_points": 61,
+                "club": "BOU",
+                "club_id": 3,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/503139.png",
+                "shirt_color": "#DA020E",
+                "initials": "SC",
+                "season_points": 37,
                 "next_fixtures": [
                   {
                     "event": 14,
-                    "opponent": "MUN",
-                    "is_home": false,
+                    "opponent": "HUL",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 3,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-05T15:00:00Z"
                   },
                   {
                     "event": 15,
-                    "opponent": "AVL",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2026-12-13T16:30:00Z"
-                  },
-                  {
-                    "event": 16,
-                    "opponent": "BOU",
+                    "opponent": "ARS",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
+                    "difficulty": 5,
+                    "kickoff_time": "2026-12-13T14:00:00Z"
+                  },
+                  {
+                    "event": 16,
+                    "opponent": "COV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-19T15:00:00Z"
                   },
                   {
                     "event": 17,
-                    "opponent": "CHE",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-27T14:00:00Z"
-                  },
-                  {
-                    "event": 18,
-                    "opponent": "BRE",
-                    "is_home": true,
+                    "opponent": "TOT",
+                    "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
+                    "kickoff_time": "2026-12-26T15:00:00Z"
+                  },
+                  {
+                    "event": 18,
+                    "opponent": "CRY",
+                    "is_home": false,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-30T19:30:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 11,
-                    "points": 10,
-                    "opponent_label": "CRY"
+                    "points": 0,
+                    "opponent_label": "NFO"
                   },
                   {
                     "event": 12,
-                    "points": 2,
-                    "opponent_label": "lee"
+                    "points": 4,
+                    "opponent_label": "ful"
                   },
                   {
                     "event": 13,
-                    "points": 10,
-                    "opponent_label": "IPS"
+                    "points": 3,
+                    "opponent_label": "BHA"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 3,
-                "season_assists": 3,
-                "season_clean_sheets": 3,
-                "season_bonus": 6,
-                "season_defcon": 91,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 11,
-                  "assists": 14,
-                  "bonus": 16,
-                  "clean_sheets": 47,
-                  "ga": 10,
-                  "defcon": 30
-                },
-                "form": [
-                  9,
-                  2,
-                  10,
-                  2,
-                  10
-                ],
+                "form": 1.4,
+                "season_xg": 0.82,
+                "season_xa": 1.36,
+                "season_xgi": 2.18,
+                "season_minutes": 564,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -473278,7 +473010,7 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "BHA",
+                    "opponent": "BRE",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
@@ -473295,11 +473027,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_out": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_in": false
+                "xgi": 0.0
               },
               {
                 "name": "Manzambi",
@@ -491599,107 +491327,95 @@
                 "subbed_in": false
               },
               {
-                "name": "Rudoni",
+                "name": "Scott",
                 "position": "MID",
-                "club": "COV",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/480457.png",
-                "shirt_color": "#6B7280",
-                "initials": "RU",
-                "season_points": 61,
+                "club": "BOU",
+                "club_id": 3,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/503139.png",
+                "shirt_color": "#DA020E",
+                "initials": "SC",
+                "season_points": 37,
                 "next_fixtures": [
                   {
                     "event": 14,
-                    "opponent": "MUN",
-                    "is_home": false,
+                    "opponent": "HUL",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 3,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-05T15:00:00Z"
                   },
                   {
                     "event": 15,
-                    "opponent": "AVL",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2026-12-13T16:30:00Z"
-                  },
-                  {
-                    "event": 16,
-                    "opponent": "BOU",
+                    "opponent": "ARS",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
+                    "difficulty": 5,
+                    "kickoff_time": "2026-12-13T14:00:00Z"
+                  },
+                  {
+                    "event": 16,
+                    "opponent": "COV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-19T15:00:00Z"
                   },
                   {
                     "event": 17,
-                    "opponent": "CHE",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-27T14:00:00Z"
-                  },
-                  {
-                    "event": 18,
-                    "opponent": "BRE",
-                    "is_home": true,
+                    "opponent": "TOT",
+                    "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
+                    "kickoff_time": "2026-12-26T15:00:00Z"
+                  },
+                  {
+                    "event": 18,
+                    "opponent": "CRY",
+                    "is_home": false,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-30T19:30:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 11,
-                    "points": 10,
-                    "opponent_label": "CRY"
+                    "points": 0,
+                    "opponent_label": "NFO"
                   },
                   {
                     "event": 12,
-                    "points": 2,
-                    "opponent_label": "lee"
+                    "points": 4,
+                    "opponent_label": "ful"
                   },
                   {
                     "event": 13,
-                    "points": 10,
-                    "opponent_label": "IPS"
+                    "points": 3,
+                    "opponent_label": "BHA"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 3,
-                "season_assists": 3,
-                "season_clean_sheets": 3,
-                "season_bonus": 6,
-                "season_defcon": 91,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 11,
-                  "assists": 14,
-                  "bonus": 16,
-                  "clean_sheets": 47,
-                  "ga": 10,
-                  "defcon": 30
-                },
-                "form": [
-                  9,
-                  2,
-                  10,
-                  2,
-                  10
-                ],
+                "form": 1.4,
+                "season_xg": 0.82,
+                "season_xa": 1.36,
+                "season_xgi": 2.18,
+                "season_minutes": 564,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -491709,7 +491425,7 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "ARS",
+                    "opponent": "MCI",
                     "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
@@ -491726,11 +491442,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_out": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_in": false
+                "xgi": 0.0
               },
               {
                 "name": "Manzambi",
@@ -505926,107 +505638,95 @@
                 "subbed_in": false
               },
               {
-                "name": "Rudoni",
+                "name": "Scott",
                 "position": "MID",
-                "club": "COV",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/480457.png",
-                "shirt_color": "#6B7280",
-                "initials": "RU",
-                "season_points": 61,
+                "club": "BOU",
+                "club_id": 3,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/503139.png",
+                "shirt_color": "#DA020E",
+                "initials": "SC",
+                "season_points": 37,
                 "next_fixtures": [
                   {
                     "event": 14,
-                    "opponent": "MUN",
-                    "is_home": false,
+                    "opponent": "HUL",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 3,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-05T15:00:00Z"
                   },
                   {
                     "event": 15,
-                    "opponent": "AVL",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2026-12-13T16:30:00Z"
-                  },
-                  {
-                    "event": 16,
-                    "opponent": "BOU",
+                    "opponent": "ARS",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
+                    "difficulty": 5,
+                    "kickoff_time": "2026-12-13T14:00:00Z"
+                  },
+                  {
+                    "event": 16,
+                    "opponent": "COV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-19T15:00:00Z"
                   },
                   {
                     "event": 17,
-                    "opponent": "CHE",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-27T14:00:00Z"
-                  },
-                  {
-                    "event": 18,
-                    "opponent": "BRE",
-                    "is_home": true,
+                    "opponent": "TOT",
+                    "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
+                    "kickoff_time": "2026-12-26T15:00:00Z"
+                  },
+                  {
+                    "event": 18,
+                    "opponent": "CRY",
+                    "is_home": false,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-30T19:30:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 11,
-                    "points": 10,
-                    "opponent_label": "CRY"
+                    "points": 0,
+                    "opponent_label": "NFO"
                   },
                   {
                     "event": 12,
-                    "points": 2,
-                    "opponent_label": "lee"
+                    "points": 4,
+                    "opponent_label": "ful"
                   },
                   {
                     "event": 13,
-                    "points": 10,
-                    "opponent_label": "IPS"
+                    "points": 3,
+                    "opponent_label": "BHA"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 3,
-                "season_assists": 3,
-                "season_clean_sheets": 3,
-                "season_bonus": 6,
-                "season_defcon": 91,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 11,
-                  "assists": 14,
-                  "bonus": 16,
-                  "clean_sheets": 47,
-                  "ga": 10,
-                  "defcon": 30
-                },
-                "form": [
-                  9,
-                  2,
-                  10,
-                  2,
-                  10
-                ],
+                "form": 1.4,
+                "season_xg": 0.82,
+                "season_xa": 1.36,
+                "season_xgi": 2.18,
+                "season_minutes": 564,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -506036,12 +505736,12 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "HUL",
+                    "opponent": "EVE",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 2,
+                    "difficulty": 3,
                     "kickoff_time": "2027-04-17T14:00:00Z"
                   }
                 ],
@@ -506053,11 +505753,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_out": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_in": false
+                "xgi": 0.0
               },
               {
                 "name": "Manzambi",
@@ -524329,107 +524025,95 @@
                 "subbed_in": false
               },
               {
-                "name": "Rudoni",
+                "name": "Scott",
                 "position": "MID",
-                "club": "COV",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/480457.png",
-                "shirt_color": "#6B7280",
-                "initials": "RU",
-                "season_points": 61,
+                "club": "BOU",
+                "club_id": 3,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/503139.png",
+                "shirt_color": "#DA020E",
+                "initials": "SC",
+                "season_points": 37,
                 "next_fixtures": [
                   {
                     "event": 14,
-                    "opponent": "MUN",
-                    "is_home": false,
+                    "opponent": "HUL",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 3,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-05T15:00:00Z"
                   },
                   {
                     "event": 15,
-                    "opponent": "AVL",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2026-12-13T16:30:00Z"
-                  },
-                  {
-                    "event": 16,
-                    "opponent": "BOU",
+                    "opponent": "ARS",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
+                    "difficulty": 5,
+                    "kickoff_time": "2026-12-13T14:00:00Z"
+                  },
+                  {
+                    "event": 16,
+                    "opponent": "COV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-19T15:00:00Z"
                   },
                   {
                     "event": 17,
-                    "opponent": "CHE",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-27T14:00:00Z"
-                  },
-                  {
-                    "event": 18,
-                    "opponent": "BRE",
-                    "is_home": true,
+                    "opponent": "TOT",
+                    "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
+                    "kickoff_time": "2026-12-26T15:00:00Z"
+                  },
+                  {
+                    "event": 18,
+                    "opponent": "CRY",
+                    "is_home": false,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-30T19:30:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 11,
-                    "points": 10,
-                    "opponent_label": "CRY"
+                    "points": 0,
+                    "opponent_label": "NFO"
                   },
                   {
                     "event": 12,
-                    "points": 2,
-                    "opponent_label": "lee"
+                    "points": 4,
+                    "opponent_label": "ful"
                   },
                   {
                     "event": 13,
-                    "points": 10,
-                    "opponent_label": "IPS"
+                    "points": 3,
+                    "opponent_label": "BHA"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 3,
-                "season_assists": 3,
-                "season_clean_sheets": 3,
-                "season_bonus": 6,
-                "season_defcon": 91,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 11,
-                  "assists": 14,
-                  "bonus": 16,
-                  "clean_sheets": 47,
-                  "ga": 10,
-                  "defcon": 30
-                },
-                "form": [
-                  9,
-                  2,
-                  10,
-                  2,
-                  10
-                ],
+                "form": 1.4,
+                "season_xg": 0.82,
+                "season_xa": 1.36,
+                "season_xgi": 2.18,
+                "season_minutes": 564,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -524439,12 +524123,12 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "AVL",
-                    "is_home": false,
+                    "opponent": "ARS",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 3,
+                    "difficulty": 4,
                     "kickoff_time": "2027-04-24T14:00:00Z"
                   }
                 ],
@@ -524456,11 +524140,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_out": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_in": false
+                "xgi": 0.0
               },
               {
                 "name": "Manzambi",
@@ -538684,107 +538364,95 @@
                 "subbed_in": false
               },
               {
-                "name": "Rudoni",
+                "name": "Scott",
                 "position": "MID",
-                "club": "COV",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/480457.png",
-                "shirt_color": "#6B7280",
-                "initials": "RU",
-                "season_points": 61,
+                "club": "BOU",
+                "club_id": 3,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/503139.png",
+                "shirt_color": "#DA020E",
+                "initials": "SC",
+                "season_points": 37,
                 "next_fixtures": [
                   {
                     "event": 14,
-                    "opponent": "MUN",
-                    "is_home": false,
+                    "opponent": "HUL",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 3,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-05T15:00:00Z"
                   },
                   {
                     "event": 15,
-                    "opponent": "AVL",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2026-12-13T16:30:00Z"
-                  },
-                  {
-                    "event": 16,
-                    "opponent": "BOU",
+                    "opponent": "ARS",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
+                    "difficulty": 5,
+                    "kickoff_time": "2026-12-13T14:00:00Z"
+                  },
+                  {
+                    "event": 16,
+                    "opponent": "COV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-19T15:00:00Z"
                   },
                   {
                     "event": 17,
-                    "opponent": "CHE",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-27T14:00:00Z"
-                  },
-                  {
-                    "event": 18,
-                    "opponent": "BRE",
-                    "is_home": true,
+                    "opponent": "TOT",
+                    "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
+                    "kickoff_time": "2026-12-26T15:00:00Z"
+                  },
+                  {
+                    "event": 18,
+                    "opponent": "CRY",
+                    "is_home": false,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-30T19:30:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 11,
-                    "points": 10,
-                    "opponent_label": "CRY"
+                    "points": 0,
+                    "opponent_label": "NFO"
                   },
                   {
                     "event": 12,
-                    "points": 2,
-                    "opponent_label": "lee"
+                    "points": 4,
+                    "opponent_label": "ful"
                   },
                   {
                     "event": 13,
-                    "points": 10,
-                    "opponent_label": "IPS"
+                    "points": 3,
+                    "opponent_label": "BHA"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 3,
-                "season_assists": 3,
-                "season_clean_sheets": 3,
-                "season_bonus": 6,
-                "season_defcon": 91,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 11,
-                  "assists": 14,
-                  "bonus": 16,
-                  "clean_sheets": 47,
-                  "ga": 10,
-                  "defcon": 30
-                },
-                "form": [
-                  9,
-                  2,
-                  10,
-                  2,
-                  10
-                ],
+                "form": 1.4,
+                "season_xg": 0.82,
+                "season_xa": 1.36,
+                "season_xgi": 2.18,
+                "season_minutes": 564,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -538794,12 +538462,12 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "MUN",
-                    "is_home": true,
+                    "opponent": "HUL",
+                    "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 3,
+                    "difficulty": 2,
                     "kickoff_time": "2027-05-01T14:00:00Z"
                   }
                 ],
@@ -538811,11 +538479,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_out": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_in": false
+                "xgi": 0.0
               },
               {
                 "name": "Manzambi",
@@ -557103,107 +556767,95 @@
                 "subbed_in": false
               },
               {
-                "name": "Rudoni",
+                "name": "Scott",
                 "position": "MID",
-                "club": "COV",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/480457.png",
-                "shirt_color": "#6B7280",
-                "initials": "RU",
-                "season_points": 61,
+                "club": "BOU",
+                "club_id": 3,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/503139.png",
+                "shirt_color": "#DA020E",
+                "initials": "SC",
+                "season_points": 37,
                 "next_fixtures": [
                   {
                     "event": 14,
-                    "opponent": "MUN",
-                    "is_home": false,
+                    "opponent": "HUL",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 3,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-05T15:00:00Z"
                   },
                   {
                     "event": 15,
-                    "opponent": "AVL",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2026-12-13T16:30:00Z"
-                  },
-                  {
-                    "event": 16,
-                    "opponent": "BOU",
+                    "opponent": "ARS",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
+                    "difficulty": 5,
+                    "kickoff_time": "2026-12-13T14:00:00Z"
+                  },
+                  {
+                    "event": 16,
+                    "opponent": "COV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-19T15:00:00Z"
                   },
                   {
                     "event": 17,
-                    "opponent": "CHE",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-27T14:00:00Z"
-                  },
-                  {
-                    "event": 18,
-                    "opponent": "BRE",
-                    "is_home": true,
+                    "opponent": "TOT",
+                    "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
+                    "kickoff_time": "2026-12-26T15:00:00Z"
+                  },
+                  {
+                    "event": 18,
+                    "opponent": "CRY",
+                    "is_home": false,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-30T19:30:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 11,
-                    "points": 10,
-                    "opponent_label": "CRY"
+                    "points": 0,
+                    "opponent_label": "NFO"
                   },
                   {
                     "event": 12,
-                    "points": 2,
-                    "opponent_label": "lee"
+                    "points": 4,
+                    "opponent_label": "ful"
                   },
                   {
                     "event": 13,
-                    "points": 10,
-                    "opponent_label": "IPS"
+                    "points": 3,
+                    "opponent_label": "BHA"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 3,
-                "season_assists": 3,
-                "season_clean_sheets": 3,
-                "season_bonus": 6,
-                "season_defcon": 91,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 11,
-                  "assists": 14,
-                  "bonus": 16,
-                  "clean_sheets": 47,
-                  "ga": 10,
-                  "defcon": 30
-                },
-                "form": [
-                  9,
-                  2,
-                  10,
-                  2,
-                  10
-                ],
+                "form": 1.4,
+                "season_xg": 0.82,
+                "season_xa": 1.36,
+                "season_xgi": 2.18,
+                "season_minutes": 564,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -557213,8 +556865,8 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "NEW",
-                    "is_home": false,
+                    "opponent": "MUN",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
@@ -557230,11 +556882,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_out": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_in": false
+                "xgi": 0.0
               },
               {
                 "name": "Manzambi",
@@ -573471,107 +573119,95 @@
                 "subbed_in": false
               },
               {
-                "name": "Rudoni",
+                "name": "Scott",
                 "position": "MID",
-                "club": "COV",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/480457.png",
-                "shirt_color": "#6B7280",
-                "initials": "RU",
-                "season_points": 61,
+                "club": "BOU",
+                "club_id": 3,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/503139.png",
+                "shirt_color": "#DA020E",
+                "initials": "SC",
+                "season_points": 37,
                 "next_fixtures": [
                   {
                     "event": 14,
-                    "opponent": "MUN",
-                    "is_home": false,
+                    "opponent": "HUL",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 3,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-05T15:00:00Z"
                   },
                   {
                     "event": 15,
-                    "opponent": "AVL",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2026-12-13T16:30:00Z"
-                  },
-                  {
-                    "event": 16,
-                    "opponent": "BOU",
+                    "opponent": "ARS",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
+                    "difficulty": 5,
+                    "kickoff_time": "2026-12-13T14:00:00Z"
+                  },
+                  {
+                    "event": 16,
+                    "opponent": "COV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-19T15:00:00Z"
                   },
                   {
                     "event": 17,
-                    "opponent": "CHE",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-27T14:00:00Z"
-                  },
-                  {
-                    "event": 18,
-                    "opponent": "BRE",
-                    "is_home": true,
+                    "opponent": "TOT",
+                    "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
+                    "kickoff_time": "2026-12-26T15:00:00Z"
+                  },
+                  {
+                    "event": 18,
+                    "opponent": "CRY",
+                    "is_home": false,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-30T19:30:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 11,
-                    "points": 10,
-                    "opponent_label": "CRY"
+                    "points": 0,
+                    "opponent_label": "NFO"
                   },
                   {
                     "event": 12,
-                    "points": 2,
-                    "opponent_label": "lee"
+                    "points": 4,
+                    "opponent_label": "ful"
                   },
                   {
                     "event": 13,
-                    "points": 10,
-                    "opponent_label": "IPS"
+                    "points": 3,
+                    "opponent_label": "BHA"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 3,
-                "season_assists": 3,
-                "season_clean_sheets": 3,
-                "season_bonus": 6,
-                "season_defcon": 91,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 11,
-                  "assists": 14,
-                  "bonus": 16,
-                  "clean_sheets": 47,
-                  "ga": 10,
-                  "defcon": 30
-                },
-                "form": [
-                  9,
-                  2,
-                  10,
-                  2,
-                  10
-                ],
+                "form": 1.4,
+                "season_xg": 0.82,
+                "season_xa": 1.36,
+                "season_xgi": 2.18,
+                "season_minutes": 564,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -573581,8 +573217,8 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "TOT",
-                    "is_home": true,
+                    "opponent": "SUN",
+                    "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
@@ -573598,11 +573234,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_out": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_in": false
+                "xgi": 0.0
               },
               {
                 "name": "Manzambi",
@@ -587821,107 +587453,95 @@
                 "subbed_in": false
               },
               {
-                "name": "Rudoni",
+                "name": "Scott",
                 "position": "MID",
-                "club": "COV",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/480457.png",
-                "shirt_color": "#6B7280",
-                "initials": "RU",
-                "season_points": 61,
+                "club": "BOU",
+                "club_id": 3,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/503139.png",
+                "shirt_color": "#DA020E",
+                "initials": "SC",
+                "season_points": 37,
                 "next_fixtures": [
                   {
                     "event": 14,
-                    "opponent": "MUN",
-                    "is_home": false,
+                    "opponent": "HUL",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 3,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-05T15:00:00Z"
                   },
                   {
                     "event": 15,
-                    "opponent": "AVL",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2026-12-13T16:30:00Z"
-                  },
-                  {
-                    "event": 16,
-                    "opponent": "BOU",
+                    "opponent": "ARS",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
+                    "difficulty": 5,
+                    "kickoff_time": "2026-12-13T14:00:00Z"
+                  },
+                  {
+                    "event": 16,
+                    "opponent": "COV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-19T15:00:00Z"
                   },
                   {
                     "event": 17,
-                    "opponent": "CHE",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-27T14:00:00Z"
-                  },
-                  {
-                    "event": 18,
-                    "opponent": "BRE",
-                    "is_home": true,
+                    "opponent": "TOT",
+                    "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
+                    "kickoff_time": "2026-12-26T15:00:00Z"
+                  },
+                  {
+                    "event": 18,
+                    "opponent": "CRY",
+                    "is_home": false,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-30T19:30:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 11,
-                    "points": 10,
-                    "opponent_label": "CRY"
+                    "points": 0,
+                    "opponent_label": "NFO"
                   },
                   {
                     "event": 12,
-                    "points": 2,
-                    "opponent_label": "lee"
+                    "points": 4,
+                    "opponent_label": "ful"
                   },
                   {
                     "event": 13,
-                    "points": 10,
-                    "opponent_label": "IPS"
+                    "points": 3,
+                    "opponent_label": "BHA"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 3,
-                "season_assists": 3,
-                "season_clean_sheets": 3,
-                "season_bonus": 6,
-                "season_defcon": 91,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 11,
-                  "assists": 14,
-                  "bonus": 16,
-                  "clean_sheets": 47,
-                  "ga": 10,
-                  "defcon": 30
-                },
-                "form": [
-                  9,
-                  2,
-                  10,
-                  2,
-                  10
-                ],
+                "form": 1.4,
+                "season_xg": 0.82,
+                "season_xa": 1.36,
+                "season_xgi": 2.18,
+                "season_minutes": 564,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -587931,12 +587551,12 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "FUL",
-                    "is_home": false,
+                    "opponent": "CHE",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 3,
+                    "difficulty": 4,
                     "kickoff_time": "2027-05-23T14:00:00Z"
                   }
                 ],
@@ -587948,11 +587568,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_out": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_in": false
+                "xgi": 0.0
               },
               {
                 "name": "Manzambi",
@@ -606252,107 +605868,95 @@
                 "subbed_in": false
               },
               {
-                "name": "Rudoni",
+                "name": "Scott",
                 "position": "MID",
-                "club": "COV",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/480457.png",
-                "shirt_color": "#6B7280",
-                "initials": "RU",
-                "season_points": 61,
+                "club": "BOU",
+                "club_id": 3,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/503139.png",
+                "shirt_color": "#DA020E",
+                "initials": "SC",
+                "season_points": 37,
                 "next_fixtures": [
                   {
                     "event": 14,
-                    "opponent": "MUN",
-                    "is_home": false,
+                    "opponent": "HUL",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 3,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-05T15:00:00Z"
                   },
                   {
                     "event": 15,
-                    "opponent": "AVL",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2026-12-13T16:30:00Z"
-                  },
-                  {
-                    "event": 16,
-                    "opponent": "BOU",
+                    "opponent": "ARS",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
+                    "difficulty": 5,
+                    "kickoff_time": "2026-12-13T14:00:00Z"
+                  },
+                  {
+                    "event": 16,
+                    "opponent": "COV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-19T15:00:00Z"
                   },
                   {
                     "event": 17,
-                    "opponent": "CHE",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-27T14:00:00Z"
-                  },
-                  {
-                    "event": 18,
-                    "opponent": "BRE",
-                    "is_home": true,
+                    "opponent": "TOT",
+                    "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
+                    "kickoff_time": "2026-12-26T15:00:00Z"
+                  },
+                  {
+                    "event": 18,
+                    "opponent": "CRY",
+                    "is_home": false,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 2,
                     "kickoff_time": "2026-12-30T19:30:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 11,
-                    "points": 10,
-                    "opponent_label": "CRY"
+                    "points": 0,
+                    "opponent_label": "NFO"
                   },
                   {
                     "event": 12,
-                    "points": 2,
-                    "opponent_label": "lee"
+                    "points": 4,
+                    "opponent_label": "ful"
                   },
                   {
                     "event": 13,
-                    "points": 10,
-                    "opponent_label": "IPS"
+                    "points": 3,
+                    "opponent_label": "BHA"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 3,
-                "season_assists": 3,
-                "season_clean_sheets": 3,
-                "season_bonus": 6,
-                "season_defcon": 91,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 11,
-                  "assists": 14,
-                  "bonus": 16,
-                  "clean_sheets": 47,
-                  "ga": 10,
-                  "defcon": 30
-                },
-                "form": [
-                  9,
-                  2,
-                  10,
-                  2,
-                  10
-                ],
+                "form": 1.4,
+                "season_xg": 0.82,
+                "season_xa": 1.36,
+                "season_xgi": 2.18,
+                "season_minutes": 564,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -606362,12 +605966,12 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "NFO",
-                    "is_home": true,
+                    "opponent": "LIV",
+                    "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 3,
+                    "difficulty": 4,
                     "kickoff_time": "2027-05-30T15:00:00Z"
                   }
                 ],
@@ -606379,11 +605983,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_out": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_in": false
+                "xgi": 0.0
               },
               {
                 "name": "Manzambi",
@@ -622841,6 +622441,15 @@
       "player_in": "Rudoni",
       "player_out": "Kroupi.Jr",
       "kind": "Free Agent"
+    },
+    {
+      "event": 14,
+      "team_name": "FC Strup",
+      "manager_name": "Sam Sitch",
+      "league_entry_id": 27139,
+      "player_in": "Scott",
+      "player_out": "Rudoni",
+      "kind": "Waiver"
     }
   ],
   "best_signings": [
@@ -625872,8 +625481,8 @@
       "league_entry_id": 27139,
       "kind": "Free Agent",
       "signed_event": 13,
-      "dropped_event": null,
-      "still_owned": true,
+      "dropped_event": 14,
+      "still_owned": false,
       "gameweeks_owned": 1,
       "total_points": 10,
       "team_points": 10,
