@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T21:17:05.502130+00:00",
+  "generated_at": "2026-12-07T02:35:21.389000+00:00",
   "league": {
     "id": 6038,
     "name": "FPL Draft 26/7",
@@ -211511,9 +211511,9 @@
                 "own_goals": 0,
                 "goals_conceded": 1,
                 "saves": 0,
-                "xg": 0.04,
-                "xa": 0.17,
-                "xgi": 0.21,
+                "xg": 0.05,
+                "xa": 0.2,
+                "xgi": 0.25,
                 "subbed_out": false,
                 "multiplier": 1,
                 "points": 2
@@ -212993,9 +212993,9 @@
                 "own_goals": 0,
                 "goals_conceded": 1,
                 "saves": 0,
-                "xg": 0.14,
+                "xg": 0.11,
                 "xa": 0.11,
-                "xgi": 0.25,
+                "xgi": 0.22,
                 "subbed_out": false,
                 "multiplier": 1,
                 "points": 2
@@ -213500,7 +213500,7 @@
                   "bonus": 3,
                   "clean_sheets": 2,
                   "ga": 1,
-                  "defcon": 36
+                  "defcon": 37
                 },
                 "form": [
                   2,
@@ -217055,8 +217055,8 @@
                 "goals_conceded": 1,
                 "saves": 0,
                 "xg": 0.06,
-                "xa": 0.08,
-                "xgi": 0.14,
+                "xa": 0.05,
+                "xgi": 0.11,
                 "subbed_out": false,
                 "multiplier": 1,
                 "points": 2
@@ -217417,7 +217417,7 @@
                   "bonus": 104,
                   "clean_sheets": 11,
                   "ga": 96,
-                  "defcon": 53
+                  "defcon": 54
                 },
                 "form": [
                   3,
@@ -217550,7 +217550,7 @@
                   "bonus": 45,
                   "clean_sheets": 48,
                   "ga": 7,
-                  "defcon": 36
+                  "defcon": 37
                 },
                 "form": [
                   9,
@@ -219506,9 +219506,9 @@
                 "own_goals": 0,
                 "goals_conceded": 1,
                 "saves": 0,
-                "xg": 0.04,
-                "xa": 0.2,
-                "xgi": 0.24,
+                "xg": 0.02,
+                "xa": 0.19,
+                "xgi": 0.21,
                 "subbed_out": false,
                 "multiplier": 1,
                 "points": 7
@@ -220313,8 +220313,8 @@
                 "goals_conceded": 1,
                 "saves": 0,
                 "xg": 0.03,
-                "xa": 0.03,
-                "xgi": 0.06,
+                "xa": 0.05,
+                "xgi": 0.08,
                 "subbed_in": false,
                 "multiplier": 1,
                 "points": 2
@@ -222892,8 +222892,8 @@
                 "goals_conceded": 1,
                 "saves": 0,
                 "xg": 0.0,
-                "xa": 0.26,
-                "xgi": 0.26,
+                "xa": 0.33,
+                "xgi": 0.33,
                 "subbed_out": false,
                 "multiplier": 1,
                 "points": 5
@@ -225274,7 +225274,7 @@
                   "bonus": 74,
                   "clean_sheets": 42,
                   "ga": 75,
-                  "defcon": 61
+                  "defcon": 62
                 },
                 "form": [
                   2,
@@ -225576,9 +225576,9 @@
                 "own_goals": 0,
                 "goals_conceded": 1,
                 "saves": 0,
-                "xg": 0.3,
+                "xg": 0.29,
                 "xa": 0.09,
-                "xgi": 0.39,
+                "xgi": 0.38,
                 "subbed_out": false,
                 "multiplier": 1,
                 "points": 2
@@ -226387,9 +226387,9 @@
                 "own_goals": 0,
                 "goals_conceded": 0,
                 "saves": 0,
-                "xg": 0.22,
+                "xg": 0.24,
                 "xa": 0.0,
-                "xgi": 0.22,
+                "xgi": 0.24,
                 "subbed_in": false,
                 "multiplier": 1,
                 "points": 1
@@ -229756,7 +229756,7 @@
                   "bonus": 3,
                   "clean_sheets": 2,
                   "ga": 1,
-                  "defcon": 36
+                  "defcon": 37
                 },
                 "form": [
                   2,
@@ -237787,7 +237787,7 @@
                   "bonus": 104,
                   "clean_sheets": 11,
                   "ga": 96,
-                  "defcon": 53
+                  "defcon": 54
                 },
                 "form": [
                   3,
@@ -237921,7 +237921,7 @@
                   "bonus": 45,
                   "clean_sheets": 48,
                   "ga": 7,
-                  "defcon": 36
+                  "defcon": 37
                 },
                 "form": [
                   9,
@@ -239591,7 +239591,7 @@
                   "bonus": 74,
                   "clean_sheets": 42,
                   "ga": 75,
-                  "defcon": 61
+                  "defcon": 62
                 },
                 "form": [
                   2,
@@ -244090,7 +244090,7 @@
                   "bonus": 3,
                   "clean_sheets": 2,
                   "ga": 1,
-                  "defcon": 36
+                  "defcon": 37
                 },
                 "form": [
                   2,
@@ -245717,7 +245717,7 @@
                   "bonus": 74,
                   "clean_sheets": 42,
                   "ga": 75,
-                  "defcon": 61
+                  "defcon": 62
                 },
                 "form": [
                   2,
@@ -252125,7 +252125,7 @@
                   "bonus": 104,
                   "clean_sheets": 11,
                   "ga": 96,
-                  "defcon": 53
+                  "defcon": 54
                 },
                 "form": [
                   3,
@@ -252259,7 +252259,7 @@
                   "bonus": 45,
                   "clean_sheets": 48,
                   "ga": 7,
-                  "defcon": 36
+                  "defcon": 37
                 },
                 "form": [
                   9,
@@ -262483,7 +262483,7 @@
                   "bonus": 3,
                   "clean_sheets": 2,
                   "ga": 1,
-                  "defcon": 36
+                  "defcon": 37
                 },
                 "form": [
                   2,
@@ -268205,7 +268205,7 @@
                   "bonus": 74,
                   "clean_sheets": 42,
                   "ga": 75,
-                  "defcon": 61
+                  "defcon": 62
                 },
                 "form": [
                   2,
@@ -274608,7 +274608,7 @@
                   "bonus": 104,
                   "clean_sheets": 11,
                   "ga": 96,
-                  "defcon": 53
+                  "defcon": 54
                 },
                 "form": [
                   3,
@@ -274742,7 +274742,7 @@
                   "bonus": 45,
                   "clean_sheets": 48,
                   "ga": 7,
-                  "defcon": 36
+                  "defcon": 37
                 },
                 "form": [
                   9,
@@ -276816,7 +276816,7 @@
                   "bonus": 3,
                   "clean_sheets": 2,
                   "ga": 1,
-                  "defcon": 36
+                  "defcon": 37
                 },
                 "form": [
                   2,
@@ -280766,7 +280766,7 @@
                   "bonus": 104,
                   "clean_sheets": 11,
                   "ga": 96,
-                  "defcon": 53
+                  "defcon": 54
                 },
                 "form": [
                   3,
@@ -280900,7 +280900,7 @@
                   "bonus": 45,
                   "clean_sheets": 48,
                   "ga": 7,
-                  "defcon": 36
+                  "defcon": 37
                 },
                 "form": [
                   9,
@@ -282549,7 +282549,7 @@
                   "bonus": 74,
                   "clean_sheets": 42,
                   "ga": 75,
-                  "defcon": 61
+                  "defcon": 62
                 },
                 "form": [
                   2,
@@ -295203,7 +295203,7 @@
                   "bonus": 3,
                   "clean_sheets": 2,
                   "ga": 1,
-                  "defcon": 36
+                  "defcon": 37
                 },
                 "form": [
                   2,
@@ -296851,7 +296851,7 @@
                   "bonus": 74,
                   "clean_sheets": 42,
                   "ga": 75,
-                  "defcon": 61
+                  "defcon": 62
                 },
                 "form": [
                   2,
@@ -305294,7 +305294,7 @@
                   "bonus": 104,
                   "clean_sheets": 11,
                   "ga": 96,
-                  "defcon": 53
+                  "defcon": 54
                 },
                 "form": [
                   3,
@@ -305428,7 +305428,7 @@
                   "bonus": 45,
                   "clean_sheets": 48,
                   "ga": 7,
-                  "defcon": 36
+                  "defcon": 37
                 },
                 "form": [
                   9,
@@ -309542,7 +309542,7 @@
                   "bonus": 3,
                   "clean_sheets": 2,
                   "ga": 1,
-                  "defcon": 36
+                  "defcon": 37
                 },
                 "form": [
                   2,
@@ -311437,7 +311437,7 @@
                   "bonus": 104,
                   "clean_sheets": 11,
                   "ga": 96,
-                  "defcon": 53
+                  "defcon": 54
                 },
                 "form": [
                   3,
@@ -311571,7 +311571,7 @@
                   "bonus": 45,
                   "clean_sheets": 48,
                   "ga": 7,
-                  "defcon": 36
+                  "defcon": 37
                 },
                 "form": [
                   9,
@@ -319365,7 +319365,7 @@
                   "bonus": 74,
                   "clean_sheets": 42,
                   "ga": 75,
-                  "defcon": 61
+                  "defcon": 62
                 },
                 "form": [
                   2,
@@ -327945,7 +327945,7 @@
                   "bonus": 3,
                   "clean_sheets": 2,
                   "ga": 1,
-                  "defcon": 36
+                  "defcon": 37
                 },
                 "form": [
                   2,
@@ -331890,7 +331890,7 @@
                   "bonus": 104,
                   "clean_sheets": 11,
                   "ga": 96,
-                  "defcon": 53
+                  "defcon": 54
                 },
                 "form": [
                   3,
@@ -332024,7 +332024,7 @@
                   "bonus": 45,
                   "clean_sheets": 48,
                   "ga": 7,
-                  "defcon": 36
+                  "defcon": 37
                 },
                 "form": [
                   9,
@@ -339803,7 +339803,7 @@
                   "bonus": 74,
                   "clean_sheets": 42,
                   "ga": 75,
-                  "defcon": 61
+                  "defcon": 62
                 },
                 "form": [
                   2,
@@ -344297,7 +344297,7 @@
                   "bonus": 3,
                   "clean_sheets": 2,
                   "ga": 1,
-                  "defcon": 36
+                  "defcon": 37
                 },
                 "form": [
                   2,
@@ -352328,7 +352328,7 @@
                   "bonus": 104,
                   "clean_sheets": 11,
                   "ga": 96,
-                  "defcon": 53
+                  "defcon": 54
                 },
                 "form": [
                   3,
@@ -352462,7 +352462,7 @@
                   "bonus": 45,
                   "clean_sheets": 48,
                   "ga": 7,
-                  "defcon": 36
+                  "defcon": 37
                 },
                 "form": [
                   9,
@@ -354132,7 +354132,7 @@
                   "bonus": 74,
                   "clean_sheets": 42,
                   "ga": 75,
-                  "defcon": 61
+                  "defcon": 62
                 },
                 "form": [
                   2,
@@ -358631,7 +358631,7 @@
                   "bonus": 3,
                   "clean_sheets": 2,
                   "ga": 1,
-                  "defcon": 36
+                  "defcon": 37
                 },
                 "form": [
                   2,
@@ -360258,7 +360258,7 @@
                   "bonus": 74,
                   "clean_sheets": 42,
                   "ga": 75,
-                  "defcon": 61
+                  "defcon": 62
                 },
                 "form": [
                   2,
@@ -366666,7 +366666,7 @@
                   "bonus": 104,
                   "clean_sheets": 11,
                   "ga": 96,
-                  "defcon": 53
+                  "defcon": 54
                 },
                 "form": [
                   3,
@@ -366800,7 +366800,7 @@
                   "bonus": 45,
                   "clean_sheets": 48,
                   "ga": 7,
-                  "defcon": 36
+                  "defcon": 37
                 },
                 "form": [
                   9,
@@ -377024,7 +377024,7 @@
                   "bonus": 3,
                   "clean_sheets": 2,
                   "ga": 1,
-                  "defcon": 36
+                  "defcon": 37
                 },
                 "form": [
                   2,
@@ -382746,7 +382746,7 @@
                   "bonus": 74,
                   "clean_sheets": 42,
                   "ga": 75,
-                  "defcon": 61
+                  "defcon": 62
                 },
                 "form": [
                   2,
@@ -389149,7 +389149,7 @@
                   "bonus": 104,
                   "clean_sheets": 11,
                   "ga": 96,
-                  "defcon": 53
+                  "defcon": 54
                 },
                 "form": [
                   3,
@@ -389283,7 +389283,7 @@
                   "bonus": 45,
                   "clean_sheets": 48,
                   "ga": 7,
-                  "defcon": 36
+                  "defcon": 37
                 },
                 "form": [
                   9,
@@ -391357,7 +391357,7 @@
                   "bonus": 3,
                   "clean_sheets": 2,
                   "ga": 1,
-                  "defcon": 36
+                  "defcon": 37
                 },
                 "form": [
                   2,
@@ -395307,7 +395307,7 @@
                   "bonus": 104,
                   "clean_sheets": 11,
                   "ga": 96,
-                  "defcon": 53
+                  "defcon": 54
                 },
                 "form": [
                   3,
@@ -395441,7 +395441,7 @@
                   "bonus": 45,
                   "clean_sheets": 48,
                   "ga": 7,
-                  "defcon": 36
+                  "defcon": 37
                 },
                 "form": [
                   9,
@@ -397090,7 +397090,7 @@
                   "bonus": 74,
                   "clean_sheets": 42,
                   "ga": 75,
-                  "defcon": 61
+                  "defcon": 62
                 },
                 "form": [
                   2,
@@ -409744,7 +409744,7 @@
                   "bonus": 3,
                   "clean_sheets": 2,
                   "ga": 1,
-                  "defcon": 36
+                  "defcon": 37
                 },
                 "form": [
                   2,
@@ -411392,7 +411392,7 @@
                   "bonus": 74,
                   "clean_sheets": 42,
                   "ga": 75,
-                  "defcon": 61
+                  "defcon": 62
                 },
                 "form": [
                   2,
@@ -419835,7 +419835,7 @@
                   "bonus": 104,
                   "clean_sheets": 11,
                   "ga": 96,
-                  "defcon": 53
+                  "defcon": 54
                 },
                 "form": [
                   3,
@@ -419969,7 +419969,7 @@
                   "bonus": 45,
                   "clean_sheets": 48,
                   "ga": 7,
-                  "defcon": 36
+                  "defcon": 37
                 },
                 "form": [
                   9,
@@ -424083,7 +424083,7 @@
                   "bonus": 3,
                   "clean_sheets": 2,
                   "ga": 1,
-                  "defcon": 36
+                  "defcon": 37
                 },
                 "form": [
                   2,
@@ -425978,7 +425978,7 @@
                   "bonus": 104,
                   "clean_sheets": 11,
                   "ga": 96,
-                  "defcon": 53
+                  "defcon": 54
                 },
                 "form": [
                   3,
@@ -426112,7 +426112,7 @@
                   "bonus": 45,
                   "clean_sheets": 48,
                   "ga": 7,
-                  "defcon": 36
+                  "defcon": 37
                 },
                 "form": [
                   9,
@@ -433906,7 +433906,7 @@
                   "bonus": 74,
                   "clean_sheets": 42,
                   "ga": 75,
-                  "defcon": 61
+                  "defcon": 62
                 },
                 "form": [
                   2,
@@ -442486,7 +442486,7 @@
                   "bonus": 3,
                   "clean_sheets": 2,
                   "ga": 1,
-                  "defcon": 36
+                  "defcon": 37
                 },
                 "form": [
                   2,
@@ -446431,7 +446431,7 @@
                   "bonus": 104,
                   "clean_sheets": 11,
                   "ga": 96,
-                  "defcon": 53
+                  "defcon": 54
                 },
                 "form": [
                   3,
@@ -446565,7 +446565,7 @@
                   "bonus": 45,
                   "clean_sheets": 48,
                   "ga": 7,
-                  "defcon": 36
+                  "defcon": 37
                 },
                 "form": [
                   9,
@@ -454344,7 +454344,7 @@
                   "bonus": 74,
                   "clean_sheets": 42,
                   "ga": 75,
-                  "defcon": 61
+                  "defcon": 62
                 },
                 "form": [
                   2,
@@ -458838,7 +458838,7 @@
                   "bonus": 3,
                   "clean_sheets": 2,
                   "ga": 1,
-                  "defcon": 36
+                  "defcon": 37
                 },
                 "form": [
                   2,
@@ -466869,7 +466869,7 @@
                   "bonus": 104,
                   "clean_sheets": 11,
                   "ga": 96,
-                  "defcon": 53
+                  "defcon": 54
                 },
                 "form": [
                   3,
@@ -467003,7 +467003,7 @@
                   "bonus": 45,
                   "clean_sheets": 48,
                   "ga": 7,
-                  "defcon": 36
+                  "defcon": 37
                 },
                 "form": [
                   9,
@@ -468673,7 +468673,7 @@
                   "bonus": 74,
                   "clean_sheets": 42,
                   "ga": 75,
-                  "defcon": 61
+                  "defcon": 62
                 },
                 "form": [
                   2,
@@ -473172,7 +473172,7 @@
                   "bonus": 3,
                   "clean_sheets": 2,
                   "ga": 1,
-                  "defcon": 36
+                  "defcon": 37
                 },
                 "form": [
                   2,
@@ -474799,7 +474799,7 @@
                   "bonus": 74,
                   "clean_sheets": 42,
                   "ga": 75,
-                  "defcon": 61
+                  "defcon": 62
                 },
                 "form": [
                   2,
@@ -481207,7 +481207,7 @@
                   "bonus": 104,
                   "clean_sheets": 11,
                   "ga": 96,
-                  "defcon": 53
+                  "defcon": 54
                 },
                 "form": [
                   3,
@@ -481341,7 +481341,7 @@
                   "bonus": 45,
                   "clean_sheets": 48,
                   "ga": 7,
-                  "defcon": 36
+                  "defcon": 37
                 },
                 "form": [
                   9,
@@ -491565,7 +491565,7 @@
                   "bonus": 3,
                   "clean_sheets": 2,
                   "ga": 1,
-                  "defcon": 36
+                  "defcon": 37
                 },
                 "form": [
                   2,
@@ -497287,7 +497287,7 @@
                   "bonus": 74,
                   "clean_sheets": 42,
                   "ga": 75,
-                  "defcon": 61
+                  "defcon": 62
                 },
                 "form": [
                   2,
@@ -503690,7 +503690,7 @@
                   "bonus": 104,
                   "clean_sheets": 11,
                   "ga": 96,
-                  "defcon": 53
+                  "defcon": 54
                 },
                 "form": [
                   3,
@@ -503824,7 +503824,7 @@
                   "bonus": 45,
                   "clean_sheets": 48,
                   "ga": 7,
-                  "defcon": 36
+                  "defcon": 37
                 },
                 "form": [
                   9,
@@ -505898,7 +505898,7 @@
                   "bonus": 3,
                   "clean_sheets": 2,
                   "ga": 1,
-                  "defcon": 36
+                  "defcon": 37
                 },
                 "form": [
                   2,
@@ -509848,7 +509848,7 @@
                   "bonus": 104,
                   "clean_sheets": 11,
                   "ga": 96,
-                  "defcon": 53
+                  "defcon": 54
                 },
                 "form": [
                   3,
@@ -509982,7 +509982,7 @@
                   "bonus": 45,
                   "clean_sheets": 48,
                   "ga": 7,
-                  "defcon": 36
+                  "defcon": 37
                 },
                 "form": [
                   9,
@@ -511631,7 +511631,7 @@
                   "bonus": 74,
                   "clean_sheets": 42,
                   "ga": 75,
-                  "defcon": 61
+                  "defcon": 62
                 },
                 "form": [
                   2,
@@ -524285,7 +524285,7 @@
                   "bonus": 3,
                   "clean_sheets": 2,
                   "ga": 1,
-                  "defcon": 36
+                  "defcon": 37
                 },
                 "form": [
                   2,
@@ -525933,7 +525933,7 @@
                   "bonus": 74,
                   "clean_sheets": 42,
                   "ga": 75,
-                  "defcon": 61
+                  "defcon": 62
                 },
                 "form": [
                   2,
@@ -534376,7 +534376,7 @@
                   "bonus": 104,
                   "clean_sheets": 11,
                   "ga": 96,
-                  "defcon": 53
+                  "defcon": 54
                 },
                 "form": [
                   3,
@@ -534510,7 +534510,7 @@
                   "bonus": 45,
                   "clean_sheets": 48,
                   "ga": 7,
-                  "defcon": 36
+                  "defcon": 37
                 },
                 "form": [
                   9,
@@ -538624,7 +538624,7 @@
                   "bonus": 3,
                   "clean_sheets": 2,
                   "ga": 1,
-                  "defcon": 36
+                  "defcon": 37
                 },
                 "form": [
                   2,
@@ -540519,7 +540519,7 @@
                   "bonus": 104,
                   "clean_sheets": 11,
                   "ga": 96,
-                  "defcon": 53
+                  "defcon": 54
                 },
                 "form": [
                   3,
@@ -540653,7 +540653,7 @@
                   "bonus": 45,
                   "clean_sheets": 48,
                   "ga": 7,
-                  "defcon": 36
+                  "defcon": 37
                 },
                 "form": [
                   9,
@@ -548447,7 +548447,7 @@
                   "bonus": 74,
                   "clean_sheets": 42,
                   "ga": 75,
-                  "defcon": 61
+                  "defcon": 62
                 },
                 "form": [
                   2,
@@ -557027,7 +557027,7 @@
                   "bonus": 3,
                   "clean_sheets": 2,
                   "ga": 1,
-                  "defcon": 36
+                  "defcon": 37
                 },
                 "form": [
                   2,
@@ -560972,7 +560972,7 @@
                   "bonus": 104,
                   "clean_sheets": 11,
                   "ga": 96,
-                  "defcon": 53
+                  "defcon": 54
                 },
                 "form": [
                   3,
@@ -561106,7 +561106,7 @@
                   "bonus": 45,
                   "clean_sheets": 48,
                   "ga": 7,
-                  "defcon": 36
+                  "defcon": 37
                 },
                 "form": [
                   9,
@@ -568885,7 +568885,7 @@
                   "bonus": 74,
                   "clean_sheets": 42,
                   "ga": 75,
-                  "defcon": 61
+                  "defcon": 62
                 },
                 "form": [
                   2,
@@ -573379,7 +573379,7 @@
                   "bonus": 3,
                   "clean_sheets": 2,
                   "ga": 1,
-                  "defcon": 36
+                  "defcon": 37
                 },
                 "form": [
                   2,
@@ -581410,7 +581410,7 @@
                   "bonus": 104,
                   "clean_sheets": 11,
                   "ga": 96,
-                  "defcon": 53
+                  "defcon": 54
                 },
                 "form": [
                   3,
@@ -581544,7 +581544,7 @@
                   "bonus": 45,
                   "clean_sheets": 48,
                   "ga": 7,
-                  "defcon": 36
+                  "defcon": 37
                 },
                 "form": [
                   9,
@@ -583214,7 +583214,7 @@
                   "bonus": 74,
                   "clean_sheets": 42,
                   "ga": 75,
-                  "defcon": 61
+                  "defcon": 62
                 },
                 "form": [
                   2,
@@ -587713,7 +587713,7 @@
                   "bonus": 3,
                   "clean_sheets": 2,
                   "ga": 1,
-                  "defcon": 36
+                  "defcon": 37
                 },
                 "form": [
                   2,
@@ -589340,7 +589340,7 @@
                   "bonus": 74,
                   "clean_sheets": 42,
                   "ga": 75,
-                  "defcon": 61
+                  "defcon": 62
                 },
                 "form": [
                   2,
@@ -595748,7 +595748,7 @@
                   "bonus": 104,
                   "clean_sheets": 11,
                   "ga": 96,
-                  "defcon": 53
+                  "defcon": 54
                 },
                 "form": [
                   3,
@@ -595882,7 +595882,7 @@
                   "bonus": 45,
                   "clean_sheets": 48,
                   "ga": 7,
-                  "defcon": 36
+                  "defcon": 37
                 },
                 "form": [
                   9,
@@ -606106,7 +606106,7 @@
                   "bonus": 3,
                   "clean_sheets": 2,
                   "ga": 1,
-                  "defcon": 36
+                  "defcon": 37
                 },
                 "form": [
                   2,
@@ -611828,7 +611828,7 @@
                   "bonus": 74,
                   "clean_sheets": 42,
                   "ga": 75,
-                  "defcon": 61
+                  "defcon": 62
                 },
                 "form": [
                   2,
@@ -618231,7 +618231,7 @@
                   "bonus": 104,
                   "clean_sheets": 11,
                   "ga": 96,
-                  "defcon": 53
+                  "defcon": 54
                 },
                 "form": [
                   3,
@@ -618365,7 +618365,7 @@
                   "bonus": 45,
                   "clean_sheets": 48,
                   "ga": 7,
-                  "defcon": 36
+                  "defcon": 37
                 },
                 "form": [
                   9,
@@ -635269,9 +635269,9 @@
             }
           ],
           "form": 2.0,
-          "season_xg": 0.74,
+          "season_xg": 0.75,
           "season_xa": 0.27,
-          "season_xgi": 1.01,
+          "season_xgi": 1.02,
           "season_minutes": 1006,
           "api_rank": null,
           "is_captain": false,
@@ -646134,9 +646134,9 @@
             }
           ],
           "form": 2.8,
-          "season_xg": 0.63,
-          "season_xa": 2.72,
-          "season_xgi": 3.35,
+          "season_xg": 0.61,
+          "season_xa": 2.71,
+          "season_xgi": 3.32,
           "season_minutes": 1031,
           "api_rank": null,
           "is_captain": false,
@@ -649119,9 +649119,9 @@
             }
           ],
           "form": 3.8,
-          "season_xg": 1.21,
+          "season_xg": 1.13,
           "season_xa": 0.54,
-          "season_xgi": 1.75,
+          "season_xgi": 1.67,
           "season_minutes": 269,
           "api_rank": null,
           "is_captain": false,
@@ -650316,8 +650316,8 @@
           ],
           "form": 4.0,
           "season_xg": 0.27,
-          "season_xa": 2.23,
-          "season_xgi": 2.5,
+          "season_xa": 2.3,
+          "season_xgi": 2.57,
           "season_minutes": 872,
           "api_rank": null,
           "is_captain": false,
@@ -650553,9 +650553,9 @@
             }
           ],
           "form": 4.0,
-          "season_xg": 1.58,
-          "season_xa": 0.34,
-          "season_xgi": 1.92,
+          "season_xg": 1.44,
+          "season_xa": 0.36,
+          "season_xgi": 1.8,
           "season_minutes": 396,
           "api_rank": null,
           "is_captain": false,
@@ -678101,9 +678101,9 @@
           }
         ],
         "form": 2.8,
-        "season_xg": 0.63,
-        "season_xa": 2.72,
-        "season_xgi": 3.35,
+        "season_xg": 0.61,
+        "season_xa": 2.71,
+        "season_xgi": 3.32,
         "season_minutes": 1031,
         "api_rank": null,
         "is_captain": false,
@@ -678136,9 +678136,9 @@
         "own_goals": 0,
         "goals_conceded": 1,
         "saves": 0,
-        "xg": 0.04,
-        "xa": 0.2,
-        "xgi": 0.24,
+        "xg": 0.02,
+        "xa": 0.19,
+        "xgi": 0.21,
         "rank": 38,
         "owner_team_name": "Clean Machine FC"
       },
@@ -679782,8 +679782,8 @@
         ],
         "form": 4.0,
         "season_xg": 0.27,
-        "season_xa": 2.23,
-        "season_xgi": 2.5,
+        "season_xa": 2.3,
+        "season_xgi": 2.57,
         "season_minutes": 872,
         "api_rank": null,
         "is_captain": false,
@@ -679817,8 +679817,8 @@
         "goals_conceded": 1,
         "saves": 0,
         "xg": 0.0,
-        "xa": 0.26,
-        "xgi": 0.26,
+        "xa": 0.33,
+        "xgi": 0.33,
         "rank": 52,
         "owner_team_name": "PFC"
       },
@@ -686278,7 +686278,7 @@
         "match_finished": true,
         "clean_sheet": false,
         "defensive_contribution": false,
-        "defensive_contribution_count": 8,
+        "defensive_contribution_count": 9,
         "opponents": [
           {
             "opponent": "ARS",
@@ -687101,9 +687101,9 @@
           }
         ],
         "form": 1.8,
-        "season_xg": 1.47,
-        "season_xa": 1.54,
-        "season_xgi": 3.01,
+        "season_xg": 1.38,
+        "season_xa": 1.55,
+        "season_xgi": 2.92,
         "season_minutes": 1147,
         "api_rank": null,
         "is_captain": false,
@@ -687136,9 +687136,9 @@
         "own_goals": 0,
         "goals_conceded": 1,
         "saves": 0,
-        "xg": 0.31,
-        "xa": 0.01,
-        "xgi": 0.32,
+        "xg": 0.22,
+        "xa": 0.02,
+        "xgi": 0.23,
         "rank": 113,
         "owner_team_name": null
       },
@@ -689021,9 +689021,9 @@
           }
         ],
         "form": 2.0,
-        "season_xg": 0.74,
+        "season_xg": 0.75,
         "season_xa": 0.27,
-        "season_xgi": 1.01,
+        "season_xgi": 1.02,
         "season_minutes": 1006,
         "api_rank": null,
         "is_captain": false,
@@ -689038,7 +689038,7 @@
         "match_finished": true,
         "clean_sheet": false,
         "defensive_contribution": false,
-        "defensive_contribution_count": 6,
+        "defensive_contribution_count": 7,
         "opponents": [
           {
             "opponent": "ARS",
@@ -689056,9 +689056,9 @@
         "own_goals": 0,
         "goals_conceded": 1,
         "saves": 0,
-        "xg": 0.04,
+        "xg": 0.05,
         "xa": 0.01,
-        "xgi": 0.05,
+        "xgi": 0.06,
         "rank": 129,
         "owner_team_name": null
       },
@@ -690822,8 +690822,8 @@
         ],
         "form": 4.6,
         "season_xg": 1.52,
-        "season_xa": 2.08,
-        "season_xgi": 3.6,
+        "season_xa": 2.05,
+        "season_xgi": 3.57,
         "season_minutes": 744,
         "api_rank": null,
         "is_captain": false,
@@ -690857,8 +690857,8 @@
         "goals_conceded": 1,
         "saves": 0,
         "xg": 0.06,
-        "xa": 0.08,
-        "xgi": 0.14,
+        "xa": 0.05,
+        "xgi": 0.11,
         "rank": 144,
         "owner_team_name": "Eki-Tiki"
       },
@@ -691301,9 +691301,9 @@
           }
         ],
         "form": 2.4,
-        "season_xg": 1.16,
+        "season_xg": 1.15,
         "season_xa": 0.67,
-        "season_xgi": 1.83,
+        "season_xgi": 1.82,
         "season_minutes": 685,
         "api_rank": null,
         "is_captain": false,
@@ -691336,9 +691336,9 @@
         "own_goals": 0,
         "goals_conceded": 1,
         "saves": 0,
-        "xg": 0.3,
+        "xg": 0.29,
         "xa": 0.09,
-        "xgi": 0.39,
+        "xgi": 0.38,
         "rank": 148,
         "owner_team_name": "H\u00f6chengladbach"
       },
@@ -694181,9 +694181,9 @@
           }
         ],
         "form": 4.0,
-        "season_xg": 1.58,
-        "season_xa": 0.34,
-        "season_xgi": 1.92,
+        "season_xg": 1.44,
+        "season_xa": 0.36,
+        "season_xgi": 1.8,
         "season_minutes": 396,
         "api_rank": null,
         "is_captain": false,
@@ -694216,9 +694216,9 @@
         "own_goals": 0,
         "goals_conceded": 0,
         "saves": 0,
-        "xg": 0.59,
-        "xa": 0.11,
-        "xgi": 0.7,
+        "xg": 0.45,
+        "xa": 0.13,
+        "xgi": 0.58,
         "rank": 172,
         "owner_team_name": null
       },
@@ -694421,9 +694421,9 @@
           }
         ],
         "form": 5.0,
-        "season_xg": 1.63,
-        "season_xa": 0.58,
-        "season_xgi": 2.21,
+        "season_xg": 1.64,
+        "season_xa": 0.61,
+        "season_xgi": 2.25,
         "season_minutes": 511,
         "api_rank": null,
         "is_captain": false,
@@ -694456,9 +694456,9 @@
         "own_goals": 0,
         "goals_conceded": 1,
         "saves": 0,
-        "xg": 0.04,
-        "xa": 0.17,
-        "xgi": 0.21,
+        "xg": 0.05,
+        "xa": 0.2,
+        "xgi": 0.25,
         "rank": 174,
         "owner_team_name": ":)"
       },
@@ -695022,8 +695022,8 @@
         ],
         "form": 2.4,
         "season_xg": 3.32,
-        "season_xa": 0.19,
-        "season_xgi": 3.51,
+        "season_xa": 0.21,
+        "season_xgi": 3.53,
         "season_minutes": 730,
         "api_rank": null,
         "is_captain": false,
@@ -695057,8 +695057,8 @@
         "goals_conceded": 1,
         "saves": 0,
         "xg": 0.03,
-        "xa": 0.03,
-        "xgi": 0.06,
+        "xa": 0.05,
+        "xgi": 0.08,
         "rank": 179,
         "owner_team_name": "Clean Machine FC"
       },
@@ -700781,9 +700781,9 @@
           }
         ],
         "form": 3.2,
-        "season_xg": 0.7,
+        "season_xg": 0.67,
         "season_xa": 0.73,
-        "season_xgi": 1.43,
+        "season_xgi": 1.4,
         "season_minutes": 634,
         "api_rank": null,
         "is_captain": false,
@@ -700816,9 +700816,9 @@
         "own_goals": 0,
         "goals_conceded": 1,
         "saves": 0,
-        "xg": 0.14,
+        "xg": 0.11,
         "xa": 0.11,
-        "xgi": 0.25,
+        "xgi": 0.22,
         "rank": 227,
         "owner_team_name": "FC Strup"
       },
@@ -705838,7 +705838,7 @@
         "match_finished": true,
         "clean_sheet": false,
         "defensive_contribution": true,
-        "defensive_contribution_count": 14,
+        "defensive_contribution_count": 15,
         "opponents": [
           {
             "opponent": "ARS",
@@ -706061,9 +706061,9 @@
           }
         ],
         "form": 3.8,
-        "season_xg": 1.21,
+        "season_xg": 1.13,
         "season_xa": 0.54,
-        "season_xgi": 1.75,
+        "season_xgi": 1.67,
         "season_minutes": 269,
         "api_rank": null,
         "is_captain": false,
@@ -706096,9 +706096,9 @@
         "own_goals": 0,
         "goals_conceded": 1,
         "saves": 0,
-        "xg": 0.37,
+        "xg": 0.29,
         "xa": 0.06,
-        "xgi": 0.43,
+        "xgi": 0.35,
         "rank": 271,
         "owner_team_name": null
       },
@@ -709901,9 +709901,9 @@
           }
         ],
         "form": 1.0,
-        "season_xg": 1.37,
+        "season_xg": 1.39,
         "season_xa": 1.14,
-        "season_xgi": 2.51,
+        "season_xgi": 2.53,
         "season_minutes": 326,
         "api_rank": null,
         "is_captain": false,
@@ -709936,9 +709936,9 @@
         "own_goals": 0,
         "goals_conceded": 0,
         "saves": 0,
-        "xg": 0.22,
+        "xg": 0.24,
         "xa": 0.0,
-        "xgi": 0.22,
+        "xgi": 0.24,
         "rank": 303,
         "owner_team_name": "H\u00f6chengladbach"
       },
@@ -715918,7 +715918,7 @@
         "match_finished": true,
         "clean_sheet": false,
         "defensive_contribution": false,
-        "defensive_contribution_count": 4,
+        "defensive_contribution_count": 5,
         "opponents": [
           {
             "opponent": "TOT",
@@ -766546,8 +766546,8 @@
         ],
         "form": 4.0,
         "season_xg": 0.27,
-        "season_xa": 2.23,
-        "season_xgi": 2.5,
+        "season_xa": 2.3,
+        "season_xgi": 2.57,
         "season_minutes": 872,
         "api_rank": null,
         "is_captain": false,
@@ -766581,8 +766581,8 @@
         "goals_conceded": 1,
         "saves": 0,
         "xg": 0.0,
-        "xa": 0.26,
-        "xgi": 0.26,
+        "xa": 0.33,
+        "xgi": 0.33,
         "rank": 19,
         "owner_team_name": "PFC"
       },
@@ -769785,9 +769785,9 @@
           }
         ],
         "form": 2.0,
-        "season_xg": 0.74,
+        "season_xg": 0.75,
         "season_xa": 0.27,
-        "season_xgi": 1.01,
+        "season_xgi": 1.02,
         "season_minutes": 1006,
         "api_rank": null,
         "is_captain": false,
@@ -769802,7 +769802,7 @@
         "match_finished": true,
         "clean_sheet": false,
         "defensive_contribution": false,
-        "defensive_contribution_count": 6,
+        "defensive_contribution_count": 7,
         "opponents": [
           {
             "opponent": "ARS",
@@ -769820,9 +769820,9 @@
         "own_goals": 0,
         "goals_conceded": 1,
         "saves": 0,
-        "xg": 0.04,
+        "xg": 0.05,
         "xa": 0.01,
-        "xgi": 0.05,
+        "xgi": 0.06,
         "rank": 46,
         "owner_team_name": null
       },
@@ -773745,9 +773745,9 @@
           }
         ],
         "form": 3.2,
-        "season_xg": 0.7,
+        "season_xg": 0.67,
         "season_xa": 0.73,
-        "season_xgi": 1.43,
+        "season_xgi": 1.4,
         "season_minutes": 634,
         "api_rank": null,
         "is_captain": false,
@@ -773780,9 +773780,9 @@
         "own_goals": 0,
         "goals_conceded": 1,
         "saves": 0,
-        "xg": 0.14,
+        "xg": 0.11,
         "xa": 0.11,
-        "xgi": 0.25,
+        "xgi": 0.22,
         "rank": 79,
         "owner_team_name": "FC Strup"
       },
@@ -779042,7 +779042,7 @@
         "match_finished": true,
         "clean_sheet": false,
         "defensive_contribution": false,
-        "defensive_contribution_count": 4,
+        "defensive_contribution_count": 5,
         "opponents": [
           {
             "opponent": "TOT",
@@ -792587,9 +792587,9 @@
           }
         ],
         "form": 2.8,
-        "season_xg": 0.63,
-        "season_xa": 2.72,
-        "season_xgi": 3.35,
+        "season_xg": 0.61,
+        "season_xa": 2.71,
+        "season_xgi": 3.32,
         "season_minutes": 1031,
         "api_rank": null,
         "is_captain": false,
@@ -792622,9 +792622,9 @@
         "own_goals": 0,
         "goals_conceded": 1,
         "saves": 0,
-        "xg": 0.04,
-        "xa": 0.2,
-        "xgi": 0.24,
+        "xg": 0.02,
+        "xa": 0.19,
+        "xgi": 0.21,
         "rank": 15,
         "owner_team_name": "Clean Machine FC"
       },
@@ -796204,7 +796204,7 @@
         "match_finished": true,
         "clean_sheet": false,
         "defensive_contribution": false,
-        "defensive_contribution_count": 8,
+        "defensive_contribution_count": 9,
         "opponents": [
           {
             "opponent": "ARS",
@@ -796427,9 +796427,9 @@
           }
         ],
         "form": 1.8,
-        "season_xg": 1.47,
-        "season_xa": 1.54,
-        "season_xgi": 3.01,
+        "season_xg": 1.38,
+        "season_xa": 1.55,
+        "season_xgi": 2.92,
         "season_minutes": 1147,
         "api_rank": null,
         "is_captain": false,
@@ -796462,9 +796462,9 @@
         "own_goals": 0,
         "goals_conceded": 1,
         "saves": 0,
-        "xg": 0.31,
-        "xa": 0.01,
-        "xgi": 0.32,
+        "xg": 0.22,
+        "xa": 0.02,
+        "xgi": 0.23,
         "rank": 47,
         "owner_team_name": null
       },
@@ -798348,8 +798348,8 @@
         ],
         "form": 4.6,
         "season_xg": 1.52,
-        "season_xa": 2.08,
-        "season_xgi": 3.6,
+        "season_xa": 2.05,
+        "season_xgi": 3.57,
         "season_minutes": 744,
         "api_rank": null,
         "is_captain": false,
@@ -798383,8 +798383,8 @@
         "goals_conceded": 1,
         "saves": 0,
         "xg": 0.06,
-        "xa": 0.08,
-        "xgi": 0.14,
+        "xa": 0.05,
+        "xgi": 0.11,
         "rank": 63,
         "owner_team_name": "Eki-Tiki"
       },
@@ -798827,9 +798827,9 @@
           }
         ],
         "form": 2.4,
-        "season_xg": 1.16,
+        "season_xg": 1.15,
         "season_xa": 0.67,
-        "season_xgi": 1.83,
+        "season_xgi": 1.82,
         "season_minutes": 685,
         "api_rank": null,
         "is_captain": false,
@@ -798862,9 +798862,9 @@
         "own_goals": 0,
         "goals_conceded": 1,
         "saves": 0,
-        "xg": 0.3,
+        "xg": 0.29,
         "xa": 0.09,
-        "xgi": 0.39,
+        "xgi": 0.38,
         "rank": 67,
         "owner_team_name": "H\u00f6chengladbach"
       },
@@ -800027,9 +800027,9 @@
           }
         ],
         "form": 4.0,
-        "season_xg": 1.58,
-        "season_xa": 0.34,
-        "season_xgi": 1.92,
+        "season_xg": 1.44,
+        "season_xa": 0.36,
+        "season_xgi": 1.8,
         "season_minutes": 396,
         "api_rank": null,
         "is_captain": false,
@@ -800062,9 +800062,9 @@
         "own_goals": 0,
         "goals_conceded": 0,
         "saves": 0,
-        "xg": 0.59,
-        "xa": 0.11,
-        "xgi": 0.7,
+        "xg": 0.45,
+        "xa": 0.13,
+        "xgi": 0.58,
         "rank": 77,
         "owner_team_name": null
       },
@@ -800267,9 +800267,9 @@
           }
         ],
         "form": 5.0,
-        "season_xg": 1.63,
-        "season_xa": 0.58,
-        "season_xgi": 2.21,
+        "season_xg": 1.64,
+        "season_xa": 0.61,
+        "season_xgi": 2.25,
         "season_minutes": 511,
         "api_rank": null,
         "is_captain": false,
@@ -800302,9 +800302,9 @@
         "own_goals": 0,
         "goals_conceded": 1,
         "saves": 0,
-        "xg": 0.04,
-        "xa": 0.17,
-        "xgi": 0.21,
+        "xg": 0.05,
+        "xa": 0.2,
+        "xgi": 0.25,
         "rank": 79,
         "owner_team_name": ":)"
       },
@@ -805804,7 +805804,7 @@
         "match_finished": true,
         "clean_sheet": false,
         "defensive_contribution": true,
-        "defensive_contribution_count": 14,
+        "defensive_contribution_count": 15,
         "opponents": [
           {
             "opponent": "ARS",
@@ -806027,9 +806027,9 @@
           }
         ],
         "form": 3.8,
-        "season_xg": 1.21,
+        "season_xg": 1.13,
         "season_xa": 0.54,
-        "season_xgi": 1.75,
+        "season_xgi": 1.67,
         "season_minutes": 269,
         "api_rank": null,
         "is_captain": false,
@@ -806062,9 +806062,9 @@
         "own_goals": 0,
         "goals_conceded": 1,
         "saves": 0,
-        "xg": 0.37,
+        "xg": 0.29,
         "xa": 0.06,
-        "xgi": 0.43,
+        "xgi": 0.35,
         "rank": 127,
         "owner_team_name": null
       },
@@ -829310,8 +829310,8 @@
         ],
         "form": 2.4,
         "season_xg": 3.32,
-        "season_xa": 0.19,
-        "season_xgi": 3.51,
+        "season_xa": 0.21,
+        "season_xgi": 3.53,
         "season_minutes": 730,
         "api_rank": null,
         "is_captain": false,
@@ -829345,8 +829345,8 @@
         "goals_conceded": 1,
         "saves": 0,
         "xg": 0.03,
-        "xa": 0.03,
-        "xgi": 0.06,
+        "xa": 0.05,
+        "xgi": 0.08,
         "rank": 19,
         "owner_team_name": "Clean Machine FC"
       },
@@ -831229,9 +831229,9 @@
           }
         ],
         "form": 1.0,
-        "season_xg": 1.37,
+        "season_xg": 1.39,
         "season_xa": 1.14,
-        "season_xgi": 2.51,
+        "season_xgi": 2.53,
         "season_minutes": 326,
         "api_rank": null,
         "is_captain": false,
@@ -831264,9 +831264,9 @@
         "own_goals": 0,
         "goals_conceded": 0,
         "saves": 0,
-        "xg": 0.22,
+        "xg": 0.24,
         "xa": 0.0,
-        "xgi": 0.22,
+        "xgi": 0.24,
         "rank": 35,
         "owner_team_name": "H\u00f6chengladbach"
       },
@@ -837623,9 +837623,9 @@
           "own_goals": 0,
           "goals_conceded": 1,
           "saves": 0,
-          "xg": 0.04,
-          "xa": 0.17,
-          "xgi": 0.21,
+          "xg": 0.05,
+          "xa": 0.2,
+          "xgi": 0.25,
           "subbed_out": false,
           "multiplier": 1,
           "points": 2
@@ -839105,9 +839105,9 @@
           "own_goals": 0,
           "goals_conceded": 1,
           "saves": 0,
-          "xg": 0.14,
+          "xg": 0.11,
           "xa": 0.11,
-          "xgi": 0.25,
+          "xgi": 0.22,
           "subbed_out": false,
           "multiplier": 1,
           "points": 2
@@ -839612,7 +839612,7 @@
             "bonus": 3,
             "clean_sheets": 2,
             "ga": 1,
-            "defcon": 36
+            "defcon": 37
           },
           "form": [
             2,
@@ -843145,8 +843145,8 @@
           "goals_conceded": 1,
           "saves": 0,
           "xg": 0.06,
-          "xa": 0.08,
-          "xgi": 0.14,
+          "xa": 0.05,
+          "xgi": 0.11,
           "subbed_out": false,
           "multiplier": 1,
           "points": 2
@@ -843507,7 +843507,7 @@
             "bonus": 104,
             "clean_sheets": 11,
             "ga": 96,
-            "defcon": 53
+            "defcon": 54
           },
           "form": [
             3,
@@ -843640,7 +843640,7 @@
             "bonus": 45,
             "clean_sheets": 48,
             "ga": 7,
-            "defcon": 36
+            "defcon": 37
           },
           "form": [
             9,
@@ -845574,9 +845574,9 @@
           "own_goals": 0,
           "goals_conceded": 1,
           "saves": 0,
-          "xg": 0.04,
-          "xa": 0.2,
-          "xgi": 0.24,
+          "xg": 0.02,
+          "xa": 0.19,
+          "xgi": 0.21,
           "subbed_out": false,
           "multiplier": 1,
           "points": 7
@@ -846381,8 +846381,8 @@
           "goals_conceded": 1,
           "saves": 0,
           "xg": 0.03,
-          "xa": 0.03,
-          "xgi": 0.06,
+          "xa": 0.05,
+          "xgi": 0.08,
           "subbed_in": false,
           "multiplier": 1,
           "points": 2
@@ -848938,8 +848938,8 @@
           "goals_conceded": 1,
           "saves": 0,
           "xg": 0.0,
-          "xa": 0.26,
-          "xgi": 0.26,
+          "xa": 0.33,
+          "xgi": 0.33,
           "subbed_out": false,
           "multiplier": 1,
           "points": 5
@@ -851320,7 +851320,7 @@
             "bonus": 74,
             "clean_sheets": 42,
             "ga": 75,
-            "defcon": 61
+            "defcon": 62
           },
           "form": [
             2,
@@ -851622,9 +851622,9 @@
           "own_goals": 0,
           "goals_conceded": 1,
           "saves": 0,
-          "xg": 0.3,
+          "xg": 0.29,
           "xa": 0.09,
-          "xgi": 0.39,
+          "xgi": 0.38,
           "subbed_out": false,
           "multiplier": 1,
           "points": 2
@@ -852433,9 +852433,9 @@
           "own_goals": 0,
           "goals_conceded": 0,
           "saves": 0,
-          "xg": 0.22,
+          "xg": 0.24,
           "xa": 0.0,
-          "xgi": 0.22,
+          "xgi": 0.24,
           "subbed_in": false,
           "multiplier": 1,
           "points": 1
