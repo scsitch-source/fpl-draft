@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:59:53.503931+00:00",
+  "generated_at": "2026-12-08T01:24:42.877721+00:00",
   "league": {
     "id": 6038,
     "name": "FPL Draft 26/7",
@@ -19,6 +19,7 @@
       "team_name": ":)",
       "manager_name": "Charlie Spring",
       "score": 43,
+      "computed_score": 43,
       "api_score": 43
     },
     "away": {
@@ -26,6 +27,7 @@
       "team_name": "FC Strup",
       "manager_name": "Sam Sitch",
       "score": 27,
+      "computed_score": 27,
       "api_score": 27
     },
     "finished": true,
@@ -210427,6 +210429,7 @@
           "team_name": ":)",
           "manager_name": "Charlie Spring",
           "score": 43,
+          "computed_score": 43,
           "api_score": 43
         },
         "away": {
@@ -210434,6 +210437,7 @@
           "team_name": "FC Strup",
           "manager_name": "Sam Sitch",
           "score": 27,
+          "computed_score": 27,
           "api_score": 27
         },
         "finished": true,
@@ -214488,6 +214492,7 @@
           "team_name": "I am chucky kirkez",
           "manager_name": "Eamon Lye",
           "score": 50,
+          "computed_score": 50,
           "api_score": 50
         },
         "away": {
@@ -214495,6 +214500,7 @@
           "team_name": "Eki-Tiki",
           "manager_name": "Hugh Chalmers",
           "score": 40,
+          "computed_score": 40,
           "api_score": 40
         },
         "finished": true,
@@ -218560,6 +218566,7 @@
           "team_name": "Clean Machine FC",
           "manager_name": "Nick Poole",
           "score": 34,
+          "computed_score": 34,
           "api_score": 34
         },
         "away": {
@@ -218567,6 +218574,7 @@
           "team_name": "Hakuna Mateta",
           "manager_name": "Ben Scotti",
           "score": 55,
+          "computed_score": 55,
           "api_score": 55
         },
         "finished": true,
@@ -222616,6 +222624,7 @@
           "team_name": "PFC",
           "manager_name": "Archie Ross",
           "score": 23,
+          "computed_score": 23,
           "api_score": 23
         },
         "away": {
@@ -222623,6 +222632,7 @@
           "team_name": "H\u00f6chengladbach",
           "manager_name": "Will Hocking",
           "score": 58,
+          "computed_score": 58,
           "api_score": 58
         },
         "finished": true,
