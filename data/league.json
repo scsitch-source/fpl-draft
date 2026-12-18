@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T13:53:31.469149+00:00",
+  "generated_at": "2026-12-18T18:29:02.333059+00:00",
   "league": {
     "id": 6038,
     "name": "FPL Draft 26/7",
@@ -243210,107 +243210,95 @@
                 "subbed_in": false
               },
               {
-                "name": "Lindel\u00f6f",
+                "name": "Hume",
                 "position": "DEF",
-                "club": "AVL",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/184667.png",
-                "shirt_color": "#670E36",
-                "initials": "LI",
-                "season_points": 32,
+                "club": "SUN",
+                "club_id": 20,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/487676.png",
+                "shirt_color": "#EB172B",
+                "initials": "HU",
+                "season_points": 54,
                 "next_fixtures": [
                   {
                     "event": 16,
-                    "opponent": "CHE",
-                    "is_home": false,
+                    "opponent": "CRY",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-21T20:00:00Z"
+                    "difficulty": 2,
+                    "kickoff_time": "2026-12-20T14:00:00Z"
                   },
                   {
                     "event": 17,
-                    "opponent": "LEE",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2026-12-26T12:30:00Z"
-                  },
-                  {
-                    "event": 18,
-                    "opponent": "LIV",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-30T20:15:00Z"
-                  },
-                  {
-                    "event": 19,
-                    "opponent": "BOU",
-                    "is_home": false,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2027-01-02T17:30:00Z"
-                  },
-                  {
-                    "event": 20,
                     "opponent": "EVE",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-01-05T19:30:00Z"
+                    "kickoff_time": "2026-12-26T15:00:00Z"
+                  },
+                  {
+                    "event": 18,
+                    "opponent": "MUN",
+                    "is_home": false,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 3,
+                    "kickoff_time": "2026-12-30T19:30:00Z"
+                  },
+                  {
+                    "event": 19,
+                    "opponent": "HUL",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 3,
+                    "kickoff_time": "2027-01-02T15:00:00Z"
+                  },
+                  {
+                    "event": 20,
+                    "opponent": "LIV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 4,
+                    "kickoff_time": "2027-01-05T20:15:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 13,
-                    "points": 2,
-                    "opponent_label": "EVE"
+                    "points": 4,
+                    "opponent_label": "liv"
                   },
                   {
                     "event": 14,
-                    "points": 1,
-                    "opponent_label": "CRY"
+                    "points": 14,
+                    "opponent_label": "new"
                   },
                   {
                     "event": 15,
-                    "points": 0,
-                    "opponent_label": "cov"
+                    "points": 4,
+                    "opponent_label": "NFO"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 0,
-                "season_assists": 0,
-                "season_clean_sheets": 2,
-                "season_bonus": 1,
-                "season_defcon": 100,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 42,
-                  "assists": 55,
-                  "bonus": 53,
-                  "clean_sheets": 61,
-                  "ga": 76,
-                  "defcon": 35
-                },
-                "form": [
-                  0,
-                  3,
-                  2,
-                  1,
-                  0
-                ],
+                "form": 5.4,
+                "season_xg": 1.44,
+                "season_xa": 1.17,
+                "season_xgi": 2.61,
+                "season_minutes": 1090,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -243320,13 +243308,13 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "CHE",
-                    "is_home": false,
+                    "opponent": "CRY",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-21T20:00:00Z"
+                    "difficulty": 2,
+                    "kickoff_time": "2026-12-20T14:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -243337,11 +243325,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_out": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_in": false
+                "xgi": 0.0
               },
               {
                 "name": "Muharemovi\u0107",
@@ -261537,107 +261521,95 @@
                 "subbed_in": false
               },
               {
-                "name": "Lindel\u00f6f",
+                "name": "Hume",
                 "position": "DEF",
-                "club": "AVL",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/184667.png",
-                "shirt_color": "#670E36",
-                "initials": "LI",
-                "season_points": 32,
+                "club": "SUN",
+                "club_id": 20,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/487676.png",
+                "shirt_color": "#EB172B",
+                "initials": "HU",
+                "season_points": 54,
                 "next_fixtures": [
                   {
                     "event": 16,
-                    "opponent": "CHE",
-                    "is_home": false,
+                    "opponent": "CRY",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-21T20:00:00Z"
+                    "difficulty": 2,
+                    "kickoff_time": "2026-12-20T14:00:00Z"
                   },
                   {
                     "event": 17,
-                    "opponent": "LEE",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2026-12-26T12:30:00Z"
-                  },
-                  {
-                    "event": 18,
-                    "opponent": "LIV",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-30T20:15:00Z"
-                  },
-                  {
-                    "event": 19,
-                    "opponent": "BOU",
-                    "is_home": false,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2027-01-02T17:30:00Z"
-                  },
-                  {
-                    "event": 20,
                     "opponent": "EVE",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-01-05T19:30:00Z"
+                    "kickoff_time": "2026-12-26T15:00:00Z"
+                  },
+                  {
+                    "event": 18,
+                    "opponent": "MUN",
+                    "is_home": false,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 3,
+                    "kickoff_time": "2026-12-30T19:30:00Z"
+                  },
+                  {
+                    "event": 19,
+                    "opponent": "HUL",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 3,
+                    "kickoff_time": "2027-01-02T15:00:00Z"
+                  },
+                  {
+                    "event": 20,
+                    "opponent": "LIV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 4,
+                    "kickoff_time": "2027-01-05T20:15:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 13,
-                    "points": 2,
-                    "opponent_label": "EVE"
+                    "points": 4,
+                    "opponent_label": "liv"
                   },
                   {
                     "event": 14,
-                    "points": 1,
-                    "opponent_label": "CRY"
+                    "points": 14,
+                    "opponent_label": "new"
                   },
                   {
                     "event": 15,
-                    "points": 0,
-                    "opponent_label": "cov"
+                    "points": 4,
+                    "opponent_label": "NFO"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 0,
-                "season_assists": 0,
-                "season_clean_sheets": 2,
-                "season_bonus": 1,
-                "season_defcon": 100,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 42,
-                  "assists": 55,
-                  "bonus": 53,
-                  "clean_sheets": 61,
-                  "ga": 76,
-                  "defcon": 35
-                },
-                "form": [
-                  0,
-                  3,
-                  2,
-                  1,
-                  0
-                ],
+                "form": 5.4,
+                "season_xg": 1.44,
+                "season_xa": 1.17,
+                "season_xgi": 2.61,
+                "season_minutes": 1090,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -261647,13 +261619,13 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "LEE",
-                    "is_home": true,
+                    "opponent": "EVE",
+                    "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2026-12-26T12:30:00Z"
+                    "kickoff_time": "2026-12-26T15:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -261664,11 +261636,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_out": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_in": false
+                "xgi": 0.0
               },
               {
                 "name": "Muharemovi\u0107",
@@ -275816,107 +275784,95 @@
                 "subbed_in": false
               },
               {
-                "name": "Lindel\u00f6f",
+                "name": "Hume",
                 "position": "DEF",
-                "club": "AVL",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/184667.png",
-                "shirt_color": "#670E36",
-                "initials": "LI",
-                "season_points": 32,
+                "club": "SUN",
+                "club_id": 20,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/487676.png",
+                "shirt_color": "#EB172B",
+                "initials": "HU",
+                "season_points": 54,
                 "next_fixtures": [
                   {
                     "event": 16,
-                    "opponent": "CHE",
-                    "is_home": false,
+                    "opponent": "CRY",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-21T20:00:00Z"
+                    "difficulty": 2,
+                    "kickoff_time": "2026-12-20T14:00:00Z"
                   },
                   {
                     "event": 17,
-                    "opponent": "LEE",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2026-12-26T12:30:00Z"
-                  },
-                  {
-                    "event": 18,
-                    "opponent": "LIV",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-30T20:15:00Z"
-                  },
-                  {
-                    "event": 19,
-                    "opponent": "BOU",
-                    "is_home": false,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2027-01-02T17:30:00Z"
-                  },
-                  {
-                    "event": 20,
                     "opponent": "EVE",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-01-05T19:30:00Z"
+                    "kickoff_time": "2026-12-26T15:00:00Z"
+                  },
+                  {
+                    "event": 18,
+                    "opponent": "MUN",
+                    "is_home": false,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 3,
+                    "kickoff_time": "2026-12-30T19:30:00Z"
+                  },
+                  {
+                    "event": 19,
+                    "opponent": "HUL",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 3,
+                    "kickoff_time": "2027-01-02T15:00:00Z"
+                  },
+                  {
+                    "event": 20,
+                    "opponent": "LIV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 4,
+                    "kickoff_time": "2027-01-05T20:15:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 13,
-                    "points": 2,
-                    "opponent_label": "EVE"
+                    "points": 4,
+                    "opponent_label": "liv"
                   },
                   {
                     "event": 14,
-                    "points": 1,
-                    "opponent_label": "CRY"
+                    "points": 14,
+                    "opponent_label": "new"
                   },
                   {
                     "event": 15,
-                    "points": 0,
-                    "opponent_label": "cov"
+                    "points": 4,
+                    "opponent_label": "NFO"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 0,
-                "season_assists": 0,
-                "season_clean_sheets": 2,
-                "season_bonus": 1,
-                "season_defcon": 100,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 42,
-                  "assists": 55,
-                  "bonus": 53,
-                  "clean_sheets": 61,
-                  "ga": 76,
-                  "defcon": 35
-                },
-                "form": [
-                  0,
-                  3,
-                  2,
-                  1,
-                  0
-                ],
+                "form": 5.4,
+                "season_xg": 1.44,
+                "season_xa": 1.17,
+                "season_xgi": 2.61,
+                "season_minutes": 1090,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -275926,13 +275882,13 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "LIV",
-                    "is_home": true,
+                    "opponent": "MUN",
+                    "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-30T20:15:00Z"
+                    "difficulty": 3,
+                    "kickoff_time": "2026-12-30T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -275943,11 +275899,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_out": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_in": false
+                "xgi": 0.0
               },
               {
                 "name": "Muharemovi\u0107",
@@ -294137,107 +294089,95 @@
                 "subbed_in": false
               },
               {
-                "name": "Lindel\u00f6f",
+                "name": "Hume",
                 "position": "DEF",
-                "club": "AVL",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/184667.png",
-                "shirt_color": "#670E36",
-                "initials": "LI",
-                "season_points": 32,
+                "club": "SUN",
+                "club_id": 20,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/487676.png",
+                "shirt_color": "#EB172B",
+                "initials": "HU",
+                "season_points": 54,
                 "next_fixtures": [
                   {
                     "event": 16,
-                    "opponent": "CHE",
-                    "is_home": false,
+                    "opponent": "CRY",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-21T20:00:00Z"
+                    "difficulty": 2,
+                    "kickoff_time": "2026-12-20T14:00:00Z"
                   },
                   {
                     "event": 17,
-                    "opponent": "LEE",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2026-12-26T12:30:00Z"
-                  },
-                  {
-                    "event": 18,
-                    "opponent": "LIV",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-30T20:15:00Z"
-                  },
-                  {
-                    "event": 19,
-                    "opponent": "BOU",
-                    "is_home": false,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2027-01-02T17:30:00Z"
-                  },
-                  {
-                    "event": 20,
                     "opponent": "EVE",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-01-05T19:30:00Z"
+                    "kickoff_time": "2026-12-26T15:00:00Z"
+                  },
+                  {
+                    "event": 18,
+                    "opponent": "MUN",
+                    "is_home": false,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 3,
+                    "kickoff_time": "2026-12-30T19:30:00Z"
+                  },
+                  {
+                    "event": 19,
+                    "opponent": "HUL",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 3,
+                    "kickoff_time": "2027-01-02T15:00:00Z"
+                  },
+                  {
+                    "event": 20,
+                    "opponent": "LIV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 4,
+                    "kickoff_time": "2027-01-05T20:15:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 13,
-                    "points": 2,
-                    "opponent_label": "EVE"
+                    "points": 4,
+                    "opponent_label": "liv"
                   },
                   {
                     "event": 14,
-                    "points": 1,
-                    "opponent_label": "CRY"
+                    "points": 14,
+                    "opponent_label": "new"
                   },
                   {
                     "event": 15,
-                    "points": 0,
-                    "opponent_label": "cov"
+                    "points": 4,
+                    "opponent_label": "NFO"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 0,
-                "season_assists": 0,
-                "season_clean_sheets": 2,
-                "season_bonus": 1,
-                "season_defcon": 100,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 42,
-                  "assists": 55,
-                  "bonus": 53,
-                  "clean_sheets": 61,
-                  "ga": 76,
-                  "defcon": 35
-                },
-                "form": [
-                  0,
-                  3,
-                  2,
-                  1,
-                  0
-                ],
+                "form": 5.4,
+                "season_xg": 1.44,
+                "season_xa": 1.17,
+                "season_xgi": 2.61,
+                "season_minutes": 1090,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -294247,13 +294187,13 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "BOU",
-                    "is_home": false,
+                    "opponent": "HUL",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-01-02T17:30:00Z"
+                    "kickoff_time": "2027-01-02T15:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -294264,11 +294204,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_out": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_in": false
+                "xgi": 0.0
               },
               {
                 "name": "Muharemovi\u0107",
@@ -308422,107 +308358,95 @@
                 "subbed_in": false
               },
               {
-                "name": "Lindel\u00f6f",
+                "name": "Hume",
                 "position": "DEF",
-                "club": "AVL",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/184667.png",
-                "shirt_color": "#670E36",
-                "initials": "LI",
-                "season_points": 32,
+                "club": "SUN",
+                "club_id": 20,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/487676.png",
+                "shirt_color": "#EB172B",
+                "initials": "HU",
+                "season_points": 54,
                 "next_fixtures": [
                   {
                     "event": 16,
-                    "opponent": "CHE",
-                    "is_home": false,
+                    "opponent": "CRY",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-21T20:00:00Z"
+                    "difficulty": 2,
+                    "kickoff_time": "2026-12-20T14:00:00Z"
                   },
                   {
                     "event": 17,
-                    "opponent": "LEE",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2026-12-26T12:30:00Z"
-                  },
-                  {
-                    "event": 18,
-                    "opponent": "LIV",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-30T20:15:00Z"
-                  },
-                  {
-                    "event": 19,
-                    "opponent": "BOU",
-                    "is_home": false,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2027-01-02T17:30:00Z"
-                  },
-                  {
-                    "event": 20,
                     "opponent": "EVE",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-01-05T19:30:00Z"
+                    "kickoff_time": "2026-12-26T15:00:00Z"
+                  },
+                  {
+                    "event": 18,
+                    "opponent": "MUN",
+                    "is_home": false,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 3,
+                    "kickoff_time": "2026-12-30T19:30:00Z"
+                  },
+                  {
+                    "event": 19,
+                    "opponent": "HUL",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 3,
+                    "kickoff_time": "2027-01-02T15:00:00Z"
+                  },
+                  {
+                    "event": 20,
+                    "opponent": "LIV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 4,
+                    "kickoff_time": "2027-01-05T20:15:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 13,
-                    "points": 2,
-                    "opponent_label": "EVE"
+                    "points": 4,
+                    "opponent_label": "liv"
                   },
                   {
                     "event": 14,
-                    "points": 1,
-                    "opponent_label": "CRY"
+                    "points": 14,
+                    "opponent_label": "new"
                   },
                   {
                     "event": 15,
-                    "points": 0,
-                    "opponent_label": "cov"
+                    "points": 4,
+                    "opponent_label": "NFO"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 0,
-                "season_assists": 0,
-                "season_clean_sheets": 2,
-                "season_bonus": 1,
-                "season_defcon": 100,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 42,
-                  "assists": 55,
-                  "bonus": 53,
-                  "clean_sheets": 61,
-                  "ga": 76,
-                  "defcon": 35
-                },
-                "form": [
-                  0,
-                  3,
-                  2,
-                  1,
-                  0
-                ],
+                "form": 5.4,
+                "season_xg": 1.44,
+                "season_xa": 1.17,
+                "season_xgi": 2.61,
+                "season_minutes": 1090,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -308532,13 +308456,13 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "EVE",
-                    "is_home": false,
+                    "opponent": "LIV",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2027-01-05T19:30:00Z"
+                    "difficulty": 4,
+                    "kickoff_time": "2027-01-05T20:15:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -308549,11 +308473,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_out": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_in": false
+                "xgi": 0.0
               },
               {
                 "name": "Muharemovi\u0107",
@@ -326712,107 +326632,95 @@
                 "subbed_in": false
               },
               {
-                "name": "Lindel\u00f6f",
+                "name": "Hume",
                 "position": "DEF",
-                "club": "AVL",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/184667.png",
-                "shirt_color": "#670E36",
-                "initials": "LI",
-                "season_points": 32,
+                "club": "SUN",
+                "club_id": 20,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/487676.png",
+                "shirt_color": "#EB172B",
+                "initials": "HU",
+                "season_points": 54,
                 "next_fixtures": [
                   {
                     "event": 16,
-                    "opponent": "CHE",
-                    "is_home": false,
+                    "opponent": "CRY",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-21T20:00:00Z"
+                    "difficulty": 2,
+                    "kickoff_time": "2026-12-20T14:00:00Z"
                   },
                   {
                     "event": 17,
-                    "opponent": "LEE",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2026-12-26T12:30:00Z"
-                  },
-                  {
-                    "event": 18,
-                    "opponent": "LIV",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-30T20:15:00Z"
-                  },
-                  {
-                    "event": 19,
-                    "opponent": "BOU",
-                    "is_home": false,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2027-01-02T17:30:00Z"
-                  },
-                  {
-                    "event": 20,
                     "opponent": "EVE",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-01-05T19:30:00Z"
+                    "kickoff_time": "2026-12-26T15:00:00Z"
+                  },
+                  {
+                    "event": 18,
+                    "opponent": "MUN",
+                    "is_home": false,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 3,
+                    "kickoff_time": "2026-12-30T19:30:00Z"
+                  },
+                  {
+                    "event": 19,
+                    "opponent": "HUL",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 3,
+                    "kickoff_time": "2027-01-02T15:00:00Z"
+                  },
+                  {
+                    "event": 20,
+                    "opponent": "LIV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 4,
+                    "kickoff_time": "2027-01-05T20:15:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 13,
-                    "points": 2,
-                    "opponent_label": "EVE"
+                    "points": 4,
+                    "opponent_label": "liv"
                   },
                   {
                     "event": 14,
-                    "points": 1,
-                    "opponent_label": "CRY"
+                    "points": 14,
+                    "opponent_label": "new"
                   },
                   {
                     "event": 15,
-                    "points": 0,
-                    "opponent_label": "cov"
+                    "points": 4,
+                    "opponent_label": "NFO"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 0,
-                "season_assists": 0,
-                "season_clean_sheets": 2,
-                "season_bonus": 1,
-                "season_defcon": 100,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 42,
-                  "assists": 55,
-                  "bonus": 53,
-                  "clean_sheets": 61,
-                  "ga": 76,
-                  "defcon": 35
-                },
-                "form": [
-                  0,
-                  3,
-                  2,
-                  1,
-                  0
-                ],
+                "form": 5.4,
+                "season_xg": 1.44,
+                "season_xa": 1.17,
+                "season_xgi": 2.61,
+                "season_minutes": 1090,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -326822,13 +326730,13 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "MUN",
-                    "is_home": true,
+                    "opponent": "CHE",
+                    "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 2,
-                    "kickoff_time": "2027-01-16T17:30:00Z"
+                    "difficulty": 4,
+                    "kickoff_time": "2027-01-16T15:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -326839,11 +326747,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_out": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_in": false
+                "xgi": 0.0
               },
               {
                 "name": "Muharemovi\u0107",
@@ -343057,107 +342961,95 @@
                 "subbed_in": false
               },
               {
-                "name": "Lindel\u00f6f",
+                "name": "Hume",
                 "position": "DEF",
-                "club": "AVL",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/184667.png",
-                "shirt_color": "#670E36",
-                "initials": "LI",
-                "season_points": 32,
+                "club": "SUN",
+                "club_id": 20,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/487676.png",
+                "shirt_color": "#EB172B",
+                "initials": "HU",
+                "season_points": 54,
                 "next_fixtures": [
                   {
                     "event": 16,
-                    "opponent": "CHE",
-                    "is_home": false,
+                    "opponent": "CRY",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-21T20:00:00Z"
+                    "difficulty": 2,
+                    "kickoff_time": "2026-12-20T14:00:00Z"
                   },
                   {
                     "event": 17,
-                    "opponent": "LEE",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2026-12-26T12:30:00Z"
-                  },
-                  {
-                    "event": 18,
-                    "opponent": "LIV",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-30T20:15:00Z"
-                  },
-                  {
-                    "event": 19,
-                    "opponent": "BOU",
-                    "is_home": false,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2027-01-02T17:30:00Z"
-                  },
-                  {
-                    "event": 20,
                     "opponent": "EVE",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-01-05T19:30:00Z"
+                    "kickoff_time": "2026-12-26T15:00:00Z"
+                  },
+                  {
+                    "event": 18,
+                    "opponent": "MUN",
+                    "is_home": false,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 3,
+                    "kickoff_time": "2026-12-30T19:30:00Z"
+                  },
+                  {
+                    "event": 19,
+                    "opponent": "HUL",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 3,
+                    "kickoff_time": "2027-01-02T15:00:00Z"
+                  },
+                  {
+                    "event": 20,
+                    "opponent": "LIV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 4,
+                    "kickoff_time": "2027-01-05T20:15:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 13,
-                    "points": 2,
-                    "opponent_label": "EVE"
+                    "points": 4,
+                    "opponent_label": "liv"
                   },
                   {
                     "event": 14,
-                    "points": 1,
-                    "opponent_label": "CRY"
+                    "points": 14,
+                    "opponent_label": "new"
                   },
                   {
                     "event": 15,
-                    "points": 0,
-                    "opponent_label": "cov"
+                    "points": 4,
+                    "opponent_label": "NFO"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 0,
-                "season_assists": 0,
-                "season_clean_sheets": 2,
-                "season_bonus": 1,
-                "season_defcon": 100,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 42,
-                  "assists": 55,
-                  "bonus": 53,
-                  "clean_sheets": 61,
-                  "ga": 76,
-                  "defcon": 35
-                },
-                "form": [
-                  0,
-                  3,
-                  2,
-                  1,
-                  0
-                ],
+                "form": 5.4,
+                "season_xg": 1.44,
+                "season_xa": 1.17,
+                "season_xgi": 2.61,
+                "season_minutes": 1090,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -343167,13 +343059,13 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "FUL",
-                    "is_home": false,
+                    "opponent": "COV",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-01-23T15:00:00Z"
+                    "kickoff_time": "2027-01-24T14:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -343184,11 +343076,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_out": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_in": false
+                "xgi": 0.0
               },
               {
                 "name": "Muharemovi\u0107",
@@ -357331,107 +357219,95 @@
                 "subbed_in": false
               },
               {
-                "name": "Lindel\u00f6f",
+                "name": "Hume",
                 "position": "DEF",
-                "club": "AVL",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/184667.png",
-                "shirt_color": "#670E36",
-                "initials": "LI",
-                "season_points": 32,
+                "club": "SUN",
+                "club_id": 20,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/487676.png",
+                "shirt_color": "#EB172B",
+                "initials": "HU",
+                "season_points": 54,
                 "next_fixtures": [
                   {
                     "event": 16,
-                    "opponent": "CHE",
-                    "is_home": false,
+                    "opponent": "CRY",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-21T20:00:00Z"
+                    "difficulty": 2,
+                    "kickoff_time": "2026-12-20T14:00:00Z"
                   },
                   {
                     "event": 17,
-                    "opponent": "LEE",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2026-12-26T12:30:00Z"
-                  },
-                  {
-                    "event": 18,
-                    "opponent": "LIV",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-30T20:15:00Z"
-                  },
-                  {
-                    "event": 19,
-                    "opponent": "BOU",
-                    "is_home": false,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2027-01-02T17:30:00Z"
-                  },
-                  {
-                    "event": 20,
                     "opponent": "EVE",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-01-05T19:30:00Z"
+                    "kickoff_time": "2026-12-26T15:00:00Z"
+                  },
+                  {
+                    "event": 18,
+                    "opponent": "MUN",
+                    "is_home": false,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 3,
+                    "kickoff_time": "2026-12-30T19:30:00Z"
+                  },
+                  {
+                    "event": 19,
+                    "opponent": "HUL",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 3,
+                    "kickoff_time": "2027-01-02T15:00:00Z"
+                  },
+                  {
+                    "event": 20,
+                    "opponent": "LIV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 4,
+                    "kickoff_time": "2027-01-05T20:15:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 13,
-                    "points": 2,
-                    "opponent_label": "EVE"
+                    "points": 4,
+                    "opponent_label": "liv"
                   },
                   {
                     "event": 14,
-                    "points": 1,
-                    "opponent_label": "CRY"
+                    "points": 14,
+                    "opponent_label": "new"
                   },
                   {
                     "event": 15,
-                    "points": 0,
-                    "opponent_label": "cov"
+                    "points": 4,
+                    "opponent_label": "NFO"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 0,
-                "season_assists": 0,
-                "season_clean_sheets": 2,
-                "season_bonus": 1,
-                "season_defcon": 100,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 42,
-                  "assists": 55,
-                  "bonus": 53,
-                  "clean_sheets": 61,
-                  "ga": 76,
-                  "defcon": 35
-                },
-                "form": [
-                  0,
-                  3,
-                  2,
-                  1,
-                  0
-                ],
+                "form": 5.4,
+                "season_xg": 1.44,
+                "season_xa": 1.17,
+                "season_xgi": 2.61,
+                "season_minutes": 1090,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -357441,13 +357317,13 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "IPS",
-                    "is_home": true,
+                    "opponent": "TOT",
+                    "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 2,
-                    "kickoff_time": "2027-01-30T15:00:00Z"
+                    "difficulty": 3,
+                    "kickoff_time": "2027-01-31T14:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -357458,11 +357334,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_out": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_in": false
+                "xgi": 0.0
               },
               {
                 "name": "Muharemovi\u0107",
@@ -375658,107 +375530,95 @@
                 "subbed_in": false
               },
               {
-                "name": "Lindel\u00f6f",
+                "name": "Hume",
                 "position": "DEF",
-                "club": "AVL",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/184667.png",
-                "shirt_color": "#670E36",
-                "initials": "LI",
-                "season_points": 32,
+                "club": "SUN",
+                "club_id": 20,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/487676.png",
+                "shirt_color": "#EB172B",
+                "initials": "HU",
+                "season_points": 54,
                 "next_fixtures": [
                   {
                     "event": 16,
-                    "opponent": "CHE",
-                    "is_home": false,
+                    "opponent": "CRY",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-21T20:00:00Z"
+                    "difficulty": 2,
+                    "kickoff_time": "2026-12-20T14:00:00Z"
                   },
                   {
                     "event": 17,
-                    "opponent": "LEE",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2026-12-26T12:30:00Z"
-                  },
-                  {
-                    "event": 18,
-                    "opponent": "LIV",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-30T20:15:00Z"
-                  },
-                  {
-                    "event": 19,
-                    "opponent": "BOU",
-                    "is_home": false,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2027-01-02T17:30:00Z"
-                  },
-                  {
-                    "event": 20,
                     "opponent": "EVE",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-01-05T19:30:00Z"
+                    "kickoff_time": "2026-12-26T15:00:00Z"
+                  },
+                  {
+                    "event": 18,
+                    "opponent": "MUN",
+                    "is_home": false,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 3,
+                    "kickoff_time": "2026-12-30T19:30:00Z"
+                  },
+                  {
+                    "event": 19,
+                    "opponent": "HUL",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 3,
+                    "kickoff_time": "2027-01-02T15:00:00Z"
+                  },
+                  {
+                    "event": 20,
+                    "opponent": "LIV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 4,
+                    "kickoff_time": "2027-01-05T20:15:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 13,
-                    "points": 2,
-                    "opponent_label": "EVE"
+                    "points": 4,
+                    "opponent_label": "liv"
                   },
                   {
                     "event": 14,
-                    "points": 1,
-                    "opponent_label": "CRY"
+                    "points": 14,
+                    "opponent_label": "new"
                   },
                   {
                     "event": 15,
-                    "points": 0,
-                    "opponent_label": "cov"
+                    "points": 4,
+                    "opponent_label": "NFO"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 0,
-                "season_assists": 0,
-                "season_clean_sheets": 2,
-                "season_bonus": 1,
-                "season_defcon": 100,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 42,
-                  "assists": 55,
-                  "bonus": 53,
-                  "clean_sheets": 61,
-                  "ga": 76,
-                  "defcon": 35
-                },
-                "form": [
-                  0,
-                  3,
-                  2,
-                  1,
-                  0
-                ],
+                "form": 5.4,
+                "season_xg": 1.44,
+                "season_xa": 1.17,
+                "season_xgi": 2.61,
+                "season_minutes": 1090,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -375768,8 +375628,8 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "SUN",
-                    "is_home": false,
+                    "opponent": "AVL",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
@@ -375785,11 +375645,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_out": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_in": false
+                "xgi": 0.0
               },
               {
                 "name": "Muharemovi\u0107",
@@ -389937,107 +389793,95 @@
                 "subbed_in": false
               },
               {
-                "name": "Lindel\u00f6f",
+                "name": "Hume",
                 "position": "DEF",
-                "club": "AVL",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/184667.png",
-                "shirt_color": "#670E36",
-                "initials": "LI",
-                "season_points": 32,
+                "club": "SUN",
+                "club_id": 20,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/487676.png",
+                "shirt_color": "#EB172B",
+                "initials": "HU",
+                "season_points": 54,
                 "next_fixtures": [
                   {
                     "event": 16,
-                    "opponent": "CHE",
-                    "is_home": false,
+                    "opponent": "CRY",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-21T20:00:00Z"
+                    "difficulty": 2,
+                    "kickoff_time": "2026-12-20T14:00:00Z"
                   },
                   {
                     "event": 17,
-                    "opponent": "LEE",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2026-12-26T12:30:00Z"
-                  },
-                  {
-                    "event": 18,
-                    "opponent": "LIV",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-30T20:15:00Z"
-                  },
-                  {
-                    "event": 19,
-                    "opponent": "BOU",
-                    "is_home": false,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2027-01-02T17:30:00Z"
-                  },
-                  {
-                    "event": 20,
                     "opponent": "EVE",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-01-05T19:30:00Z"
+                    "kickoff_time": "2026-12-26T15:00:00Z"
+                  },
+                  {
+                    "event": 18,
+                    "opponent": "MUN",
+                    "is_home": false,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 3,
+                    "kickoff_time": "2026-12-30T19:30:00Z"
+                  },
+                  {
+                    "event": 19,
+                    "opponent": "HUL",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 3,
+                    "kickoff_time": "2027-01-02T15:00:00Z"
+                  },
+                  {
+                    "event": 20,
+                    "opponent": "LIV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 4,
+                    "kickoff_time": "2027-01-05T20:15:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 13,
-                    "points": 2,
-                    "opponent_label": "EVE"
+                    "points": 4,
+                    "opponent_label": "liv"
                   },
                   {
                     "event": 14,
-                    "points": 1,
-                    "opponent_label": "CRY"
+                    "points": 14,
+                    "opponent_label": "new"
                   },
                   {
                     "event": 15,
-                    "points": 0,
-                    "opponent_label": "cov"
+                    "points": 4,
+                    "opponent_label": "NFO"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 0,
-                "season_assists": 0,
-                "season_clean_sheets": 2,
-                "season_bonus": 1,
-                "season_defcon": 100,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 42,
-                  "assists": 55,
-                  "bonus": 53,
-                  "clean_sheets": 61,
-                  "ga": 76,
-                  "defcon": 35
-                },
-                "form": [
-                  0,
-                  3,
-                  2,
-                  1,
-                  0
-                ],
+                "form": 5.4,
+                "season_xg": 1.44,
+                "season_xa": 1.17,
+                "season_xgi": 2.61,
+                "season_minutes": 1090,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -390047,8 +389891,8 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "BOU",
-                    "is_home": true,
+                    "opponent": "HUL",
+                    "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
@@ -390064,11 +389908,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_out": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_in": false
+                "xgi": 0.0
               },
               {
                 "name": "Muharemovi\u0107",
@@ -408258,107 +408098,95 @@
                 "subbed_in": false
               },
               {
-                "name": "Lindel\u00f6f",
+                "name": "Hume",
                 "position": "DEF",
-                "club": "AVL",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/184667.png",
-                "shirt_color": "#670E36",
-                "initials": "LI",
-                "season_points": 32,
+                "club": "SUN",
+                "club_id": 20,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/487676.png",
+                "shirt_color": "#EB172B",
+                "initials": "HU",
+                "season_points": 54,
                 "next_fixtures": [
                   {
                     "event": 16,
-                    "opponent": "CHE",
-                    "is_home": false,
+                    "opponent": "CRY",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-21T20:00:00Z"
+                    "difficulty": 2,
+                    "kickoff_time": "2026-12-20T14:00:00Z"
                   },
                   {
                     "event": 17,
-                    "opponent": "LEE",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2026-12-26T12:30:00Z"
-                  },
-                  {
-                    "event": 18,
-                    "opponent": "LIV",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-30T20:15:00Z"
-                  },
-                  {
-                    "event": 19,
-                    "opponent": "BOU",
-                    "is_home": false,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2027-01-02T17:30:00Z"
-                  },
-                  {
-                    "event": 20,
                     "opponent": "EVE",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-01-05T19:30:00Z"
+                    "kickoff_time": "2026-12-26T15:00:00Z"
+                  },
+                  {
+                    "event": 18,
+                    "opponent": "MUN",
+                    "is_home": false,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 3,
+                    "kickoff_time": "2026-12-30T19:30:00Z"
+                  },
+                  {
+                    "event": 19,
+                    "opponent": "HUL",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 3,
+                    "kickoff_time": "2027-01-02T15:00:00Z"
+                  },
+                  {
+                    "event": 20,
+                    "opponent": "LIV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 4,
+                    "kickoff_time": "2027-01-05T20:15:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 13,
-                    "points": 2,
-                    "opponent_label": "EVE"
+                    "points": 4,
+                    "opponent_label": "liv"
                   },
                   {
                     "event": 14,
-                    "points": 1,
-                    "opponent_label": "CRY"
+                    "points": 14,
+                    "opponent_label": "new"
                   },
                   {
                     "event": 15,
-                    "points": 0,
-                    "opponent_label": "cov"
+                    "points": 4,
+                    "opponent_label": "NFO"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 0,
-                "season_assists": 0,
-                "season_clean_sheets": 2,
-                "season_bonus": 1,
-                "season_defcon": 100,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 42,
-                  "assists": 55,
-                  "bonus": 53,
-                  "clean_sheets": 61,
-                  "ga": 76,
-                  "defcon": 35
-                },
-                "form": [
-                  0,
-                  3,
-                  2,
-                  1,
-                  0
-                ],
+                "form": 5.4,
+                "season_xg": 1.44,
+                "season_xa": 1.17,
+                "season_xgi": 2.61,
+                "season_minutes": 1090,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -408368,12 +408196,12 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "LEE",
-                    "is_home": false,
+                    "opponent": "EVE",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
+                    "difficulty": 3,
                     "kickoff_time": "2027-02-20T15:00:00Z"
                   }
                 ],
@@ -408385,11 +408213,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_out": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_in": false
+                "xgi": 0.0
               },
               {
                 "name": "Muharemovi\u0107",
@@ -422543,107 +422367,95 @@
                 "subbed_in": false
               },
               {
-                "name": "Lindel\u00f6f",
+                "name": "Hume",
                 "position": "DEF",
-                "club": "AVL",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/184667.png",
-                "shirt_color": "#670E36",
-                "initials": "LI",
-                "season_points": 32,
+                "club": "SUN",
+                "club_id": 20,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/487676.png",
+                "shirt_color": "#EB172B",
+                "initials": "HU",
+                "season_points": 54,
                 "next_fixtures": [
                   {
                     "event": 16,
-                    "opponent": "CHE",
-                    "is_home": false,
+                    "opponent": "CRY",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-21T20:00:00Z"
+                    "difficulty": 2,
+                    "kickoff_time": "2026-12-20T14:00:00Z"
                   },
                   {
                     "event": 17,
-                    "opponent": "LEE",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2026-12-26T12:30:00Z"
-                  },
-                  {
-                    "event": 18,
-                    "opponent": "LIV",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-30T20:15:00Z"
-                  },
-                  {
-                    "event": 19,
-                    "opponent": "BOU",
-                    "is_home": false,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2027-01-02T17:30:00Z"
-                  },
-                  {
-                    "event": 20,
                     "opponent": "EVE",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-01-05T19:30:00Z"
+                    "kickoff_time": "2026-12-26T15:00:00Z"
+                  },
+                  {
+                    "event": 18,
+                    "opponent": "MUN",
+                    "is_home": false,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 3,
+                    "kickoff_time": "2026-12-30T19:30:00Z"
+                  },
+                  {
+                    "event": 19,
+                    "opponent": "HUL",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 3,
+                    "kickoff_time": "2027-01-02T15:00:00Z"
+                  },
+                  {
+                    "event": 20,
+                    "opponent": "LIV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 4,
+                    "kickoff_time": "2027-01-05T20:15:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 13,
-                    "points": 2,
-                    "opponent_label": "EVE"
+                    "points": 4,
+                    "opponent_label": "liv"
                   },
                   {
                     "event": 14,
-                    "points": 1,
-                    "opponent_label": "CRY"
+                    "points": 14,
+                    "opponent_label": "new"
                   },
                   {
                     "event": 15,
-                    "points": 0,
-                    "opponent_label": "cov"
+                    "points": 4,
+                    "opponent_label": "NFO"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 0,
-                "season_assists": 0,
-                "season_clean_sheets": 2,
-                "season_bonus": 1,
-                "season_defcon": 100,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 42,
-                  "assists": 55,
-                  "bonus": 53,
-                  "clean_sheets": 61,
-                  "ga": 76,
-                  "defcon": 35
-                },
-                "form": [
-                  0,
-                  3,
-                  2,
-                  1,
-                  0
-                ],
+                "form": 5.4,
+                "season_xg": 1.44,
+                "season_xa": 1.17,
+                "season_xgi": 2.61,
+                "season_minutes": 1090,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -422653,12 +422465,12 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "CHE",
-                    "is_home": true,
+                    "opponent": "CRY",
+                    "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 3,
+                    "difficulty": 2,
                     "kickoff_time": "2027-02-27T15:00:00Z"
                   }
                 ],
@@ -422670,11 +422482,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_out": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_in": false
+                "xgi": 0.0
               },
               {
                 "name": "Muharemovi\u0107",
@@ -440833,107 +440641,95 @@
                 "subbed_in": false
               },
               {
-                "name": "Lindel\u00f6f",
+                "name": "Hume",
                 "position": "DEF",
-                "club": "AVL",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/184667.png",
-                "shirt_color": "#670E36",
-                "initials": "LI",
-                "season_points": 32,
+                "club": "SUN",
+                "club_id": 20,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/487676.png",
+                "shirt_color": "#EB172B",
+                "initials": "HU",
+                "season_points": 54,
                 "next_fixtures": [
                   {
                     "event": 16,
-                    "opponent": "CHE",
-                    "is_home": false,
+                    "opponent": "CRY",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-21T20:00:00Z"
+                    "difficulty": 2,
+                    "kickoff_time": "2026-12-20T14:00:00Z"
                   },
                   {
                     "event": 17,
-                    "opponent": "LEE",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2026-12-26T12:30:00Z"
-                  },
-                  {
-                    "event": 18,
-                    "opponent": "LIV",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-30T20:15:00Z"
-                  },
-                  {
-                    "event": 19,
-                    "opponent": "BOU",
-                    "is_home": false,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2027-01-02T17:30:00Z"
-                  },
-                  {
-                    "event": 20,
                     "opponent": "EVE",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-01-05T19:30:00Z"
+                    "kickoff_time": "2026-12-26T15:00:00Z"
+                  },
+                  {
+                    "event": 18,
+                    "opponent": "MUN",
+                    "is_home": false,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 3,
+                    "kickoff_time": "2026-12-30T19:30:00Z"
+                  },
+                  {
+                    "event": 19,
+                    "opponent": "HUL",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 3,
+                    "kickoff_time": "2027-01-02T15:00:00Z"
+                  },
+                  {
+                    "event": 20,
+                    "opponent": "LIV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 4,
+                    "kickoff_time": "2027-01-05T20:15:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 13,
-                    "points": 2,
-                    "opponent_label": "EVE"
+                    "points": 4,
+                    "opponent_label": "liv"
                   },
                   {
                     "event": 14,
-                    "points": 1,
-                    "opponent_label": "CRY"
+                    "points": 14,
+                    "opponent_label": "new"
                   },
                   {
                     "event": 15,
-                    "points": 0,
-                    "opponent_label": "cov"
+                    "points": 4,
+                    "opponent_label": "NFO"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 0,
-                "season_assists": 0,
-                "season_clean_sheets": 2,
-                "season_bonus": 1,
-                "season_defcon": 100,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 42,
-                  "assists": 55,
-                  "bonus": 53,
-                  "clean_sheets": 61,
-                  "ga": 76,
-                  "defcon": 35
-                },
-                "form": [
-                  0,
-                  3,
-                  2,
-                  1,
-                  0
-                ],
+                "form": 5.4,
+                "season_xg": 1.44,
+                "season_xa": 1.17,
+                "season_xgi": 2.61,
+                "season_minutes": 1090,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -440943,12 +440739,12 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "LIV",
-                    "is_home": false,
+                    "opponent": "MUN",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
+                    "difficulty": 2,
                     "kickoff_time": "2027-03-03T20:00:00Z"
                   }
                 ],
@@ -440960,11 +440756,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_out": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_in": false
+                "xgi": 0.0
               },
               {
                 "name": "Muharemovi\u0107",
@@ -457178,107 +456970,95 @@
                 "subbed_in": false
               },
               {
-                "name": "Lindel\u00f6f",
+                "name": "Hume",
                 "position": "DEF",
-                "club": "AVL",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/184667.png",
-                "shirt_color": "#670E36",
-                "initials": "LI",
-                "season_points": 32,
+                "club": "SUN",
+                "club_id": 20,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/487676.png",
+                "shirt_color": "#EB172B",
+                "initials": "HU",
+                "season_points": 54,
                 "next_fixtures": [
                   {
                     "event": 16,
-                    "opponent": "CHE",
-                    "is_home": false,
+                    "opponent": "CRY",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-21T20:00:00Z"
+                    "difficulty": 2,
+                    "kickoff_time": "2026-12-20T14:00:00Z"
                   },
                   {
                     "event": 17,
-                    "opponent": "LEE",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2026-12-26T12:30:00Z"
-                  },
-                  {
-                    "event": 18,
-                    "opponent": "LIV",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-30T20:15:00Z"
-                  },
-                  {
-                    "event": 19,
-                    "opponent": "BOU",
-                    "is_home": false,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2027-01-02T17:30:00Z"
-                  },
-                  {
-                    "event": 20,
                     "opponent": "EVE",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-01-05T19:30:00Z"
+                    "kickoff_time": "2026-12-26T15:00:00Z"
+                  },
+                  {
+                    "event": 18,
+                    "opponent": "MUN",
+                    "is_home": false,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 3,
+                    "kickoff_time": "2026-12-30T19:30:00Z"
+                  },
+                  {
+                    "event": 19,
+                    "opponent": "HUL",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 3,
+                    "kickoff_time": "2027-01-02T15:00:00Z"
+                  },
+                  {
+                    "event": 20,
+                    "opponent": "LIV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 4,
+                    "kickoff_time": "2027-01-05T20:15:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 13,
-                    "points": 2,
-                    "opponent_label": "EVE"
+                    "points": 4,
+                    "opponent_label": "liv"
                   },
                   {
                     "event": 14,
-                    "points": 1,
-                    "opponent_label": "CRY"
+                    "points": 14,
+                    "opponent_label": "new"
                   },
                   {
                     "event": 15,
-                    "points": 0,
-                    "opponent_label": "cov"
+                    "points": 4,
+                    "opponent_label": "NFO"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 0,
-                "season_assists": 0,
-                "season_clean_sheets": 2,
-                "season_bonus": 1,
-                "season_defcon": 100,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 42,
-                  "assists": 55,
-                  "bonus": 53,
-                  "clean_sheets": 61,
-                  "ga": 76,
-                  "defcon": 35
-                },
-                "form": [
-                  0,
-                  3,
-                  2,
-                  1,
-                  0
-                ],
+                "form": 5.4,
+                "season_xg": 1.44,
+                "season_xa": 1.17,
+                "season_xgi": 2.61,
+                "season_minutes": 1090,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -457288,7 +457068,7 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "HUL",
+                    "opponent": "BRE",
                     "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
@@ -457305,11 +457085,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_out": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_in": false
+                "xgi": 0.0
               },
               {
                 "name": "Muharemovi\u0107",
@@ -471452,107 +471228,95 @@
                 "subbed_in": false
               },
               {
-                "name": "Lindel\u00f6f",
+                "name": "Hume",
                 "position": "DEF",
-                "club": "AVL",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/184667.png",
-                "shirt_color": "#670E36",
-                "initials": "LI",
-                "season_points": 32,
+                "club": "SUN",
+                "club_id": 20,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/487676.png",
+                "shirt_color": "#EB172B",
+                "initials": "HU",
+                "season_points": 54,
                 "next_fixtures": [
                   {
                     "event": 16,
-                    "opponent": "CHE",
-                    "is_home": false,
+                    "opponent": "CRY",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-21T20:00:00Z"
+                    "difficulty": 2,
+                    "kickoff_time": "2026-12-20T14:00:00Z"
                   },
                   {
                     "event": 17,
-                    "opponent": "LEE",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2026-12-26T12:30:00Z"
-                  },
-                  {
-                    "event": 18,
-                    "opponent": "LIV",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-30T20:15:00Z"
-                  },
-                  {
-                    "event": 19,
-                    "opponent": "BOU",
-                    "is_home": false,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2027-01-02T17:30:00Z"
-                  },
-                  {
-                    "event": 20,
                     "opponent": "EVE",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-01-05T19:30:00Z"
+                    "kickoff_time": "2026-12-26T15:00:00Z"
+                  },
+                  {
+                    "event": 18,
+                    "opponent": "MUN",
+                    "is_home": false,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 3,
+                    "kickoff_time": "2026-12-30T19:30:00Z"
+                  },
+                  {
+                    "event": 19,
+                    "opponent": "HUL",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 3,
+                    "kickoff_time": "2027-01-02T15:00:00Z"
+                  },
+                  {
+                    "event": 20,
+                    "opponent": "LIV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 4,
+                    "kickoff_time": "2027-01-05T20:15:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 13,
-                    "points": 2,
-                    "opponent_label": "EVE"
+                    "points": 4,
+                    "opponent_label": "liv"
                   },
                   {
                     "event": 14,
-                    "points": 1,
-                    "opponent_label": "CRY"
+                    "points": 14,
+                    "opponent_label": "new"
                   },
                   {
                     "event": 15,
-                    "points": 0,
-                    "opponent_label": "cov"
+                    "points": 4,
+                    "opponent_label": "NFO"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 0,
-                "season_assists": 0,
-                "season_clean_sheets": 2,
-                "season_bonus": 1,
-                "season_defcon": 100,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 42,
-                  "assists": 55,
-                  "bonus": 53,
-                  "clean_sheets": 61,
-                  "ga": 76,
-                  "defcon": 35
-                },
-                "form": [
-                  0,
-                  3,
-                  2,
-                  1,
-                  0
-                ],
+                "form": 5.4,
+                "season_xg": 1.44,
+                "season_xa": 1.17,
+                "season_xgi": 2.61,
+                "season_minutes": 1090,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -471562,12 +471326,12 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "NFO",
+                    "opponent": "ARS",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 3,
+                    "difficulty": 5,
                     "kickoff_time": "2027-03-20T15:00:00Z"
                   }
                 ],
@@ -471579,11 +471343,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_out": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_in": false
+                "xgi": 0.0
               },
               {
                 "name": "Muharemovi\u0107",
@@ -489779,107 +489539,95 @@
                 "subbed_in": false
               },
               {
-                "name": "Lindel\u00f6f",
+                "name": "Hume",
                 "position": "DEF",
-                "club": "AVL",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/184667.png",
-                "shirt_color": "#670E36",
-                "initials": "LI",
-                "season_points": 32,
+                "club": "SUN",
+                "club_id": 20,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/487676.png",
+                "shirt_color": "#EB172B",
+                "initials": "HU",
+                "season_points": 54,
                 "next_fixtures": [
                   {
                     "event": 16,
-                    "opponent": "CHE",
-                    "is_home": false,
+                    "opponent": "CRY",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-21T20:00:00Z"
+                    "difficulty": 2,
+                    "kickoff_time": "2026-12-20T14:00:00Z"
                   },
                   {
                     "event": 17,
-                    "opponent": "LEE",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2026-12-26T12:30:00Z"
-                  },
-                  {
-                    "event": 18,
-                    "opponent": "LIV",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-30T20:15:00Z"
-                  },
-                  {
-                    "event": 19,
-                    "opponent": "BOU",
-                    "is_home": false,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2027-01-02T17:30:00Z"
-                  },
-                  {
-                    "event": 20,
                     "opponent": "EVE",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-01-05T19:30:00Z"
+                    "kickoff_time": "2026-12-26T15:00:00Z"
+                  },
+                  {
+                    "event": 18,
+                    "opponent": "MUN",
+                    "is_home": false,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 3,
+                    "kickoff_time": "2026-12-30T19:30:00Z"
+                  },
+                  {
+                    "event": 19,
+                    "opponent": "HUL",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 3,
+                    "kickoff_time": "2027-01-02T15:00:00Z"
+                  },
+                  {
+                    "event": 20,
+                    "opponent": "LIV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 4,
+                    "kickoff_time": "2027-01-05T20:15:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 13,
-                    "points": 2,
-                    "opponent_label": "EVE"
+                    "points": 4,
+                    "opponent_label": "liv"
                   },
                   {
                     "event": 14,
-                    "points": 1,
-                    "opponent_label": "CRY"
+                    "points": 14,
+                    "opponent_label": "new"
                   },
                   {
                     "event": 15,
-                    "points": 0,
-                    "opponent_label": "cov"
+                    "points": 4,
+                    "opponent_label": "NFO"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 0,
-                "season_assists": 0,
-                "season_clean_sheets": 2,
-                "season_bonus": 1,
-                "season_defcon": 100,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 42,
-                  "assists": 55,
-                  "bonus": 53,
-                  "clean_sheets": 61,
-                  "ga": 76,
-                  "defcon": 35
-                },
-                "form": [
-                  0,
-                  3,
-                  2,
-                  1,
-                  0
-                ],
+                "form": 5.4,
+                "season_xg": 1.44,
+                "season_xa": 1.17,
+                "season_xgi": 2.61,
+                "season_minutes": 1090,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -489889,12 +489637,12 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "BHA",
+                    "opponent": "IPS",
                     "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
+                    "difficulty": 2,
                     "kickoff_time": "2027-04-10T14:00:00Z"
                   }
                 ],
@@ -489906,11 +489654,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_out": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_in": false
+                "xgi": 0.0
               },
               {
                 "name": "Muharemovi\u0107",
@@ -504058,107 +503802,95 @@
                 "subbed_in": false
               },
               {
-                "name": "Lindel\u00f6f",
+                "name": "Hume",
                 "position": "DEF",
-                "club": "AVL",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/184667.png",
-                "shirt_color": "#670E36",
-                "initials": "LI",
-                "season_points": 32,
+                "club": "SUN",
+                "club_id": 20,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/487676.png",
+                "shirt_color": "#EB172B",
+                "initials": "HU",
+                "season_points": 54,
                 "next_fixtures": [
                   {
                     "event": 16,
-                    "opponent": "CHE",
-                    "is_home": false,
+                    "opponent": "CRY",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-21T20:00:00Z"
+                    "difficulty": 2,
+                    "kickoff_time": "2026-12-20T14:00:00Z"
                   },
                   {
                     "event": 17,
-                    "opponent": "LEE",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2026-12-26T12:30:00Z"
-                  },
-                  {
-                    "event": 18,
-                    "opponent": "LIV",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-30T20:15:00Z"
-                  },
-                  {
-                    "event": 19,
-                    "opponent": "BOU",
-                    "is_home": false,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2027-01-02T17:30:00Z"
-                  },
-                  {
-                    "event": 20,
                     "opponent": "EVE",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-01-05T19:30:00Z"
+                    "kickoff_time": "2026-12-26T15:00:00Z"
+                  },
+                  {
+                    "event": 18,
+                    "opponent": "MUN",
+                    "is_home": false,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 3,
+                    "kickoff_time": "2026-12-30T19:30:00Z"
+                  },
+                  {
+                    "event": 19,
+                    "opponent": "HUL",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 3,
+                    "kickoff_time": "2027-01-02T15:00:00Z"
+                  },
+                  {
+                    "event": 20,
+                    "opponent": "LIV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 4,
+                    "kickoff_time": "2027-01-05T20:15:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 13,
-                    "points": 2,
-                    "opponent_label": "EVE"
+                    "points": 4,
+                    "opponent_label": "liv"
                   },
                   {
                     "event": 14,
-                    "points": 1,
-                    "opponent_label": "CRY"
+                    "points": 14,
+                    "opponent_label": "new"
                   },
                   {
                     "event": 15,
-                    "points": 0,
-                    "opponent_label": "cov"
+                    "points": 4,
+                    "opponent_label": "NFO"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 0,
-                "season_assists": 0,
-                "season_clean_sheets": 2,
-                "season_bonus": 1,
-                "season_defcon": 100,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 42,
-                  "assists": 55,
-                  "bonus": 53,
-                  "clean_sheets": 61,
-                  "ga": 76,
-                  "defcon": 35
-                },
-                "form": [
-                  0,
-                  3,
-                  2,
-                  1,
-                  0
-                ],
+                "form": 5.4,
+                "season_xg": 1.44,
+                "season_xa": 1.17,
+                "season_xgi": 2.61,
+                "season_minutes": 1090,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -504168,12 +503900,12 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "ARS",
+                    "opponent": "FUL",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 5,
+                    "difficulty": 2,
                     "kickoff_time": "2027-04-17T14:00:00Z"
                   }
                 ],
@@ -504185,11 +503917,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_out": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_in": false
+                "xgi": 0.0
               },
               {
                 "name": "Muharemovi\u0107",
@@ -522379,107 +522107,95 @@
                 "subbed_in": false
               },
               {
-                "name": "Lindel\u00f6f",
+                "name": "Hume",
                 "position": "DEF",
-                "club": "AVL",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/184667.png",
-                "shirt_color": "#670E36",
-                "initials": "LI",
-                "season_points": 32,
+                "club": "SUN",
+                "club_id": 20,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/487676.png",
+                "shirt_color": "#EB172B",
+                "initials": "HU",
+                "season_points": 54,
                 "next_fixtures": [
                   {
                     "event": 16,
-                    "opponent": "CHE",
-                    "is_home": false,
+                    "opponent": "CRY",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-21T20:00:00Z"
+                    "difficulty": 2,
+                    "kickoff_time": "2026-12-20T14:00:00Z"
                   },
                   {
                     "event": 17,
-                    "opponent": "LEE",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2026-12-26T12:30:00Z"
-                  },
-                  {
-                    "event": 18,
-                    "opponent": "LIV",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-30T20:15:00Z"
-                  },
-                  {
-                    "event": 19,
-                    "opponent": "BOU",
-                    "is_home": false,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2027-01-02T17:30:00Z"
-                  },
-                  {
-                    "event": 20,
                     "opponent": "EVE",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-01-05T19:30:00Z"
+                    "kickoff_time": "2026-12-26T15:00:00Z"
+                  },
+                  {
+                    "event": 18,
+                    "opponent": "MUN",
+                    "is_home": false,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 3,
+                    "kickoff_time": "2026-12-30T19:30:00Z"
+                  },
+                  {
+                    "event": 19,
+                    "opponent": "HUL",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 3,
+                    "kickoff_time": "2027-01-02T15:00:00Z"
+                  },
+                  {
+                    "event": 20,
+                    "opponent": "LIV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 4,
+                    "kickoff_time": "2027-01-05T20:15:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 13,
-                    "points": 2,
-                    "opponent_label": "EVE"
+                    "points": 4,
+                    "opponent_label": "liv"
                   },
                   {
                     "event": 14,
-                    "points": 1,
-                    "opponent_label": "CRY"
+                    "points": 14,
+                    "opponent_label": "new"
                   },
                   {
                     "event": 15,
-                    "points": 0,
-                    "opponent_label": "cov"
+                    "points": 4,
+                    "opponent_label": "NFO"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 0,
-                "season_assists": 0,
-                "season_clean_sheets": 2,
-                "season_bonus": 1,
-                "season_defcon": 100,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 42,
-                  "assists": 55,
-                  "bonus": 53,
-                  "clean_sheets": 61,
-                  "ga": 76,
-                  "defcon": 35
-                },
-                "form": [
-                  0,
-                  3,
-                  2,
-                  1,
-                  0
-                ],
+                "form": 5.4,
+                "season_xg": 1.44,
+                "season_xa": 1.17,
+                "season_xgi": 2.61,
+                "season_minutes": 1090,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -522489,12 +522205,12 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "COV",
-                    "is_home": true,
+                    "opponent": "NFO",
+                    "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 2,
+                    "difficulty": 3,
                     "kickoff_time": "2027-04-24T14:00:00Z"
                   }
                 ],
@@ -522506,11 +522222,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_out": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_in": false
+                "xgi": 0.0
               },
               {
                 "name": "Muharemovi\u0107",
@@ -536664,107 +536376,95 @@
                 "subbed_in": false
               },
               {
-                "name": "Lindel\u00f6f",
+                "name": "Hume",
                 "position": "DEF",
-                "club": "AVL",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/184667.png",
-                "shirt_color": "#670E36",
-                "initials": "LI",
-                "season_points": 32,
+                "club": "SUN",
+                "club_id": 20,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/487676.png",
+                "shirt_color": "#EB172B",
+                "initials": "HU",
+                "season_points": 54,
                 "next_fixtures": [
                   {
                     "event": 16,
-                    "opponent": "CHE",
-                    "is_home": false,
+                    "opponent": "CRY",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-21T20:00:00Z"
+                    "difficulty": 2,
+                    "kickoff_time": "2026-12-20T14:00:00Z"
                   },
                   {
                     "event": 17,
-                    "opponent": "LEE",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2026-12-26T12:30:00Z"
-                  },
-                  {
-                    "event": 18,
-                    "opponent": "LIV",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-30T20:15:00Z"
-                  },
-                  {
-                    "event": 19,
-                    "opponent": "BOU",
-                    "is_home": false,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2027-01-02T17:30:00Z"
-                  },
-                  {
-                    "event": 20,
                     "opponent": "EVE",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-01-05T19:30:00Z"
+                    "kickoff_time": "2026-12-26T15:00:00Z"
+                  },
+                  {
+                    "event": 18,
+                    "opponent": "MUN",
+                    "is_home": false,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 3,
+                    "kickoff_time": "2026-12-30T19:30:00Z"
+                  },
+                  {
+                    "event": 19,
+                    "opponent": "HUL",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 3,
+                    "kickoff_time": "2027-01-02T15:00:00Z"
+                  },
+                  {
+                    "event": 20,
+                    "opponent": "LIV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 4,
+                    "kickoff_time": "2027-01-05T20:15:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 13,
-                    "points": 2,
-                    "opponent_label": "EVE"
+                    "points": 4,
+                    "opponent_label": "liv"
                   },
                   {
                     "event": 14,
-                    "points": 1,
-                    "opponent_label": "CRY"
+                    "points": 14,
+                    "opponent_label": "new"
                   },
                   {
                     "event": 15,
-                    "points": 0,
-                    "opponent_label": "cov"
+                    "points": 4,
+                    "opponent_label": "NFO"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 0,
-                "season_assists": 0,
-                "season_clean_sheets": 2,
-                "season_bonus": 1,
-                "season_defcon": 100,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 42,
-                  "assists": 55,
-                  "bonus": 53,
-                  "clean_sheets": 61,
-                  "ga": 76,
-                  "defcon": 35
-                },
-                "form": [
-                  0,
-                  3,
-                  2,
-                  1,
-                  0
-                ],
+                "form": 5.4,
+                "season_xg": 1.44,
+                "season_xa": 1.17,
+                "season_xgi": 2.61,
+                "season_minutes": 1090,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -536774,12 +536474,12 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "CRY",
-                    "is_home": false,
+                    "opponent": "NEW",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 2,
+                    "difficulty": 3,
                     "kickoff_time": "2027-05-01T14:00:00Z"
                   }
                 ],
@@ -536791,11 +536491,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_out": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_in": false
+                "xgi": 0.0
               },
               {
                 "name": "Muharemovi\u0107",
@@ -554954,107 +554650,95 @@
                 "subbed_in": false
               },
               {
-                "name": "Lindel\u00f6f",
+                "name": "Hume",
                 "position": "DEF",
-                "club": "AVL",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/184667.png",
-                "shirt_color": "#670E36",
-                "initials": "LI",
-                "season_points": 32,
+                "club": "SUN",
+                "club_id": 20,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/487676.png",
+                "shirt_color": "#EB172B",
+                "initials": "HU",
+                "season_points": 54,
                 "next_fixtures": [
                   {
                     "event": 16,
-                    "opponent": "CHE",
-                    "is_home": false,
+                    "opponent": "CRY",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-21T20:00:00Z"
+                    "difficulty": 2,
+                    "kickoff_time": "2026-12-20T14:00:00Z"
                   },
                   {
                     "event": 17,
-                    "opponent": "LEE",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2026-12-26T12:30:00Z"
-                  },
-                  {
-                    "event": 18,
-                    "opponent": "LIV",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-30T20:15:00Z"
-                  },
-                  {
-                    "event": 19,
-                    "opponent": "BOU",
-                    "is_home": false,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2027-01-02T17:30:00Z"
-                  },
-                  {
-                    "event": 20,
                     "opponent": "EVE",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-01-05T19:30:00Z"
+                    "kickoff_time": "2026-12-26T15:00:00Z"
+                  },
+                  {
+                    "event": 18,
+                    "opponent": "MUN",
+                    "is_home": false,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 3,
+                    "kickoff_time": "2026-12-30T19:30:00Z"
+                  },
+                  {
+                    "event": 19,
+                    "opponent": "HUL",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 3,
+                    "kickoff_time": "2027-01-02T15:00:00Z"
+                  },
+                  {
+                    "event": 20,
+                    "opponent": "LIV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 4,
+                    "kickoff_time": "2027-01-05T20:15:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 13,
-                    "points": 2,
-                    "opponent_label": "EVE"
+                    "points": 4,
+                    "opponent_label": "liv"
                   },
                   {
                     "event": 14,
-                    "points": 1,
-                    "opponent_label": "CRY"
+                    "points": 14,
+                    "opponent_label": "new"
                   },
                   {
                     "event": 15,
-                    "points": 0,
-                    "opponent_label": "cov"
+                    "points": 4,
+                    "opponent_label": "NFO"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 0,
-                "season_assists": 0,
-                "season_clean_sheets": 2,
-                "season_bonus": 1,
-                "season_defcon": 100,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 42,
-                  "assists": 55,
-                  "bonus": 53,
-                  "clean_sheets": 61,
-                  "ga": 76,
-                  "defcon": 35
-                },
-                "form": [
-                  0,
-                  3,
-                  2,
-                  1,
-                  0
-                ],
+                "form": 5.4,
+                "season_xg": 1.44,
+                "season_xa": 1.17,
+                "season_xgi": 2.61,
+                "season_minutes": 1090,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -555064,7 +554748,7 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "BRE",
+                    "opponent": "BHA",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
@@ -555081,11 +554765,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_out": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_in": false
+                "xgi": 0.0
               },
               {
                 "name": "Muharemovi\u0107",
@@ -571299,107 +570979,95 @@
                 "subbed_in": false
               },
               {
-                "name": "Lindel\u00f6f",
+                "name": "Hume",
                 "position": "DEF",
-                "club": "AVL",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/184667.png",
-                "shirt_color": "#670E36",
-                "initials": "LI",
-                "season_points": 32,
+                "club": "SUN",
+                "club_id": 20,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/487676.png",
+                "shirt_color": "#EB172B",
+                "initials": "HU",
+                "season_points": 54,
                 "next_fixtures": [
                   {
                     "event": 16,
-                    "opponent": "CHE",
-                    "is_home": false,
+                    "opponent": "CRY",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-21T20:00:00Z"
+                    "difficulty": 2,
+                    "kickoff_time": "2026-12-20T14:00:00Z"
                   },
                   {
                     "event": 17,
-                    "opponent": "LEE",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2026-12-26T12:30:00Z"
-                  },
-                  {
-                    "event": 18,
-                    "opponent": "LIV",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-30T20:15:00Z"
-                  },
-                  {
-                    "event": 19,
-                    "opponent": "BOU",
-                    "is_home": false,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2027-01-02T17:30:00Z"
-                  },
-                  {
-                    "event": 20,
                     "opponent": "EVE",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-01-05T19:30:00Z"
+                    "kickoff_time": "2026-12-26T15:00:00Z"
+                  },
+                  {
+                    "event": 18,
+                    "opponent": "MUN",
+                    "is_home": false,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 3,
+                    "kickoff_time": "2026-12-30T19:30:00Z"
+                  },
+                  {
+                    "event": 19,
+                    "opponent": "HUL",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 3,
+                    "kickoff_time": "2027-01-02T15:00:00Z"
+                  },
+                  {
+                    "event": 20,
+                    "opponent": "LIV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 4,
+                    "kickoff_time": "2027-01-05T20:15:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 13,
-                    "points": 2,
-                    "opponent_label": "EVE"
+                    "points": 4,
+                    "opponent_label": "liv"
                   },
                   {
                     "event": 14,
-                    "points": 1,
-                    "opponent_label": "CRY"
+                    "points": 14,
+                    "opponent_label": "new"
                   },
                   {
                     "event": 15,
-                    "points": 0,
-                    "opponent_label": "cov"
+                    "points": 4,
+                    "opponent_label": "NFO"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 0,
-                "season_assists": 0,
-                "season_clean_sheets": 2,
-                "season_bonus": 1,
-                "season_defcon": 100,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 42,
-                  "assists": 55,
-                  "bonus": 53,
-                  "clean_sheets": 61,
-                  "ga": 76,
-                  "defcon": 35
-                },
-                "form": [
-                  0,
-                  3,
-                  2,
-                  1,
-                  0
-                ],
+                "form": 5.4,
+                "season_xg": 1.44,
+                "season_xa": 1.17,
+                "season_xgi": 2.61,
+                "season_minutes": 1090,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -571409,7 +571077,7 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "NEW",
+                    "opponent": "BOU",
                     "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
@@ -571426,11 +571094,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_out": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_in": false
+                "xgi": 0.0
               },
               {
                 "name": "Muharemovi\u0107",
@@ -585573,107 +585237,95 @@
                 "subbed_in": false
               },
               {
-                "name": "Lindel\u00f6f",
+                "name": "Hume",
                 "position": "DEF",
-                "club": "AVL",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/184667.png",
-                "shirt_color": "#670E36",
-                "initials": "LI",
-                "season_points": 32,
+                "club": "SUN",
+                "club_id": 20,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/487676.png",
+                "shirt_color": "#EB172B",
+                "initials": "HU",
+                "season_points": 54,
                 "next_fixtures": [
                   {
                     "event": 16,
-                    "opponent": "CHE",
-                    "is_home": false,
+                    "opponent": "CRY",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-21T20:00:00Z"
+                    "difficulty": 2,
+                    "kickoff_time": "2026-12-20T14:00:00Z"
                   },
                   {
                     "event": 17,
-                    "opponent": "LEE",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2026-12-26T12:30:00Z"
-                  },
-                  {
-                    "event": 18,
-                    "opponent": "LIV",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-30T20:15:00Z"
-                  },
-                  {
-                    "event": 19,
-                    "opponent": "BOU",
-                    "is_home": false,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2027-01-02T17:30:00Z"
-                  },
-                  {
-                    "event": 20,
                     "opponent": "EVE",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-01-05T19:30:00Z"
+                    "kickoff_time": "2026-12-26T15:00:00Z"
+                  },
+                  {
+                    "event": 18,
+                    "opponent": "MUN",
+                    "is_home": false,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 3,
+                    "kickoff_time": "2026-12-30T19:30:00Z"
+                  },
+                  {
+                    "event": 19,
+                    "opponent": "HUL",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 3,
+                    "kickoff_time": "2027-01-02T15:00:00Z"
+                  },
+                  {
+                    "event": 20,
+                    "opponent": "LIV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 4,
+                    "kickoff_time": "2027-01-05T20:15:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 13,
-                    "points": 2,
-                    "opponent_label": "EVE"
+                    "points": 4,
+                    "opponent_label": "liv"
                   },
                   {
                     "event": 14,
-                    "points": 1,
-                    "opponent_label": "CRY"
+                    "points": 14,
+                    "opponent_label": "new"
                   },
                   {
                     "event": 15,
-                    "points": 0,
-                    "opponent_label": "cov"
+                    "points": 4,
+                    "opponent_label": "NFO"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 0,
-                "season_assists": 0,
-                "season_clean_sheets": 2,
-                "season_bonus": 1,
-                "season_defcon": 100,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 42,
-                  "assists": 55,
-                  "bonus": 53,
-                  "clean_sheets": 61,
-                  "ga": 76,
-                  "defcon": 35
-                },
-                "form": [
-                  0,
-                  3,
-                  2,
-                  1,
-                  0
-                ],
+                "form": 5.4,
+                "season_xg": 1.44,
+                "season_xa": 1.17,
+                "season_xgi": 2.61,
+                "season_minutes": 1090,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -585683,12 +585335,12 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "MCI",
+                    "opponent": "LEE",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 5,
+                    "difficulty": 4,
                     "kickoff_time": "2027-05-23T14:00:00Z"
                   }
                 ],
@@ -585700,11 +585352,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_out": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_in": false
+                "xgi": 0.0
               },
               {
                 "name": "Muharemovi\u0107",
@@ -603900,107 +603548,95 @@
                 "subbed_in": false
               },
               {
-                "name": "Lindel\u00f6f",
+                "name": "Hume",
                 "position": "DEF",
-                "club": "AVL",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/184667.png",
-                "shirt_color": "#670E36",
-                "initials": "LI",
-                "season_points": 32,
+                "club": "SUN",
+                "club_id": 20,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/487676.png",
+                "shirt_color": "#EB172B",
+                "initials": "HU",
+                "season_points": 54,
                 "next_fixtures": [
                   {
                     "event": 16,
-                    "opponent": "CHE",
-                    "is_home": false,
+                    "opponent": "CRY",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-21T20:00:00Z"
+                    "difficulty": 2,
+                    "kickoff_time": "2026-12-20T14:00:00Z"
                   },
                   {
                     "event": 17,
-                    "opponent": "LEE",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2026-12-26T12:30:00Z"
-                  },
-                  {
-                    "event": 18,
-                    "opponent": "LIV",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2026-12-30T20:15:00Z"
-                  },
-                  {
-                    "event": 19,
-                    "opponent": "BOU",
-                    "is_home": false,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2027-01-02T17:30:00Z"
-                  },
-                  {
-                    "event": 20,
                     "opponent": "EVE",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-01-05T19:30:00Z"
+                    "kickoff_time": "2026-12-26T15:00:00Z"
+                  },
+                  {
+                    "event": 18,
+                    "opponent": "MUN",
+                    "is_home": false,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 3,
+                    "kickoff_time": "2026-12-30T19:30:00Z"
+                  },
+                  {
+                    "event": 19,
+                    "opponent": "HUL",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 3,
+                    "kickoff_time": "2027-01-02T15:00:00Z"
+                  },
+                  {
+                    "event": 20,
+                    "opponent": "LIV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 4,
+                    "kickoff_time": "2027-01-05T20:15:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 13,
-                    "points": 2,
-                    "opponent_label": "EVE"
+                    "points": 4,
+                    "opponent_label": "liv"
                   },
                   {
                     "event": 14,
-                    "points": 1,
-                    "opponent_label": "CRY"
+                    "points": 14,
+                    "opponent_label": "new"
                   },
                   {
                     "event": 15,
-                    "points": 0,
-                    "opponent_label": "cov"
+                    "points": 4,
+                    "opponent_label": "NFO"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 0,
-                "season_assists": 0,
-                "season_clean_sheets": 2,
-                "season_bonus": 1,
-                "season_defcon": 100,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 42,
-                  "assists": 55,
-                  "bonus": 53,
-                  "clean_sheets": 61,
-                  "ga": 76,
-                  "defcon": 35
-                },
-                "form": [
-                  0,
-                  3,
-                  2,
-                  1,
-                  0
-                ],
+                "form": 5.4,
+                "season_xg": 1.44,
+                "season_xa": 1.17,
+                "season_xgi": 2.61,
+                "season_minutes": 1090,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -604010,12 +603646,12 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "TOT",
+                    "opponent": "MCI",
                     "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 3,
+                    "difficulty": 4,
                     "kickoff_time": "2027-05-30T15:00:00Z"
                   }
                 ],
@@ -604027,11 +603663,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_out": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_in": false
+                "xgi": 0.0
               },
               {
                 "name": "Muharemovi\u0107",
@@ -620949,6 +620581,15 @@
       "player_in": "Tzolakis",
       "player_out": "Arrizabalaga",
       "kind": "Waiver"
+    },
+    {
+      "event": 16,
+      "team_name": "FC Strup",
+      "manager_name": "Sam Sitch",
+      "league_entry_id": 27139,
+      "player_in": "Hume",
+      "player_out": "Lindel\u00f6f",
+      "kind": "Free Agent"
     }
   ],
   "best_signings": [
@@ -624648,8 +624289,8 @@
       "league_entry_id": 27139,
       "kind": "Waiver",
       "signed_event": 11,
-      "dropped_event": null,
-      "still_owned": true,
+      "dropped_event": 16,
+      "still_owned": false,
       "gameweeks_owned": 5,
       "total_points": 6,
       "team_points": 5,
