@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T20:46:28.757539+00:00",
+  "generated_at": "2026-12-20T23:53:18.316641+00:00",
   "league": {
     "id": 6038,
     "name": "FPL Draft 26/7",
@@ -244020,8 +244020,8 @@
                 "own_goals": 0,
                 "goals_conceded": 0,
                 "saves": 0,
-                "xg": 0.05,
-                "xa": 0.66,
+                "xg": 0.06,
+                "xa": 0.65,
                 "xgi": 0.71,
                 "subbed_out": false,
                 "multiplier": 1,
@@ -248210,8 +248210,8 @@
                 "goals_conceded": 0,
                 "saves": 0,
                 "xg": 0.09,
-                "xa": 0.01,
-                "xgi": 0.1,
+                "xa": 0.0,
+                "xgi": 0.09,
                 "subbed_out": false,
                 "multiplier": 1,
                 "points": 1
@@ -248342,9 +248342,9 @@
                 "own_goals": 0,
                 "goals_conceded": 0,
                 "saves": 0,
-                "xg": 0.25,
+                "xg": 0.23,
                 "xa": 0.13,
-                "xgi": 0.38,
+                "xgi": 0.36,
                 "subbed_out": false,
                 "multiplier": 1,
                 "points": 2
@@ -249414,8 +249414,8 @@
                 "own_goals": 0,
                 "goals_conceded": 0,
                 "saves": 0,
-                "xg": 0.02,
-                "xa": 0.09,
+                "xg": 0.01,
+                "xa": 0.1,
                 "xgi": 0.11,
                 "subbed_out": false,
                 "multiplier": 1,
@@ -250187,7 +250187,7 @@
                   "bonus": 6,
                   "clean_sheets": 35,
                   "ga": 1,
-                  "defcon": 48
+                  "defcon": 49
                 },
                 "form": [
                   7,
@@ -252004,9 +252004,9 @@
                 "own_goals": 0,
                 "goals_conceded": 0,
                 "saves": 0,
-                "xg": 0.58,
-                "xa": 0.32,
-                "xgi": 0.9,
+                "xg": 0.49,
+                "xa": 0.33,
+                "xgi": 0.82,
                 "subbed_out": false,
                 "multiplier": 1,
                 "points": 16
@@ -257559,9 +257559,9 @@
                 "own_goals": 0,
                 "goals_conceded": 0,
                 "saves": 0,
-                "xg": 0.53,
+                "xg": 0.55,
                 "xa": 0.28,
-                "xgi": 0.81,
+                "xgi": 0.83,
                 "subbed_out": false,
                 "multiplier": 1,
                 "points": 14
@@ -264456,7 +264456,7 @@
                   "bonus": 6,
                   "clean_sheets": 35,
                   "ga": 1,
-                  "defcon": 48
+                  "defcon": 49
                 },
                 "form": [
                   7,
@@ -286989,7 +286989,7 @@
                   "bonus": 6,
                   "clean_sheets": 35,
                   "ga": 1,
-                  "defcon": 48
+                  "defcon": 49
                 },
                 "form": [
                   7,
@@ -293121,7 +293121,7 @@
                   "bonus": 6,
                   "clean_sheets": 35,
                   "ga": 1,
-                  "defcon": 48
+                  "defcon": 49
                 },
                 "form": [
                   7,
@@ -323819,7 +323819,7 @@
                   "bonus": 6,
                   "clean_sheets": 35,
                   "ga": 1,
-                  "defcon": 48
+                  "defcon": 49
                 },
                 "form": [
                   7,
@@ -338165,7 +338165,7 @@
                   "bonus": 6,
                   "clean_sheets": 35,
                   "ga": 1,
-                  "defcon": 48
+                  "defcon": 49
                 },
                 "form": [
                   7,
@@ -350428,7 +350428,7 @@
                   "bonus": 6,
                   "clean_sheets": 35,
                   "ga": 1,
-                  "defcon": 48
+                  "defcon": 49
                 },
                 "form": [
                   7,
@@ -364746,7 +364746,7 @@
                   "bonus": 6,
                   "clean_sheets": 35,
                   "ga": 1,
-                  "defcon": 48
+                  "defcon": 49
                 },
                 "form": [
                   7,
@@ -379081,7 +379081,7 @@
                   "bonus": 6,
                   "clean_sheets": 35,
                   "ga": 1,
-                  "defcon": 48
+                  "defcon": 49
                 },
                 "form": [
                   7,
@@ -401614,7 +401614,7 @@
                   "bonus": 6,
                   "clean_sheets": 35,
                   "ga": 1,
-                  "defcon": 48
+                  "defcon": 49
                 },
                 "form": [
                   7,
@@ -407746,7 +407746,7 @@
                   "bonus": 6,
                   "clean_sheets": 35,
                   "ga": 1,
-                  "defcon": 48
+                  "defcon": 49
                 },
                 "form": [
                   7,
@@ -438444,7 +438444,7 @@
                   "bonus": 6,
                   "clean_sheets": 35,
                   "ga": 1,
-                  "defcon": 48
+                  "defcon": 49
                 },
                 "form": [
                   7,
@@ -452790,7 +452790,7 @@
                   "bonus": 6,
                   "clean_sheets": 35,
                   "ga": 1,
-                  "defcon": 48
+                  "defcon": 49
                 },
                 "form": [
                   7,
@@ -465053,7 +465053,7 @@
                   "bonus": 6,
                   "clean_sheets": 35,
                   "ga": 1,
-                  "defcon": 48
+                  "defcon": 49
                 },
                 "form": [
                   7,
@@ -479371,7 +479371,7 @@
                   "bonus": 6,
                   "clean_sheets": 35,
                   "ga": 1,
-                  "defcon": 48
+                  "defcon": 49
                 },
                 "form": [
                   7,
@@ -493706,7 +493706,7 @@
                   "bonus": 6,
                   "clean_sheets": 35,
                   "ga": 1,
-                  "defcon": 48
+                  "defcon": 49
                 },
                 "form": [
                   7,
@@ -516239,7 +516239,7 @@
                   "bonus": 6,
                   "clean_sheets": 35,
                   "ga": 1,
-                  "defcon": 48
+                  "defcon": 49
                 },
                 "form": [
                   7,
@@ -522371,7 +522371,7 @@
                   "bonus": 6,
                   "clean_sheets": 35,
                   "ga": 1,
-                  "defcon": 48
+                  "defcon": 49
                 },
                 "form": [
                   7,
@@ -553069,7 +553069,7 @@
                   "bonus": 6,
                   "clean_sheets": 35,
                   "ga": 1,
-                  "defcon": 48
+                  "defcon": 49
                 },
                 "form": [
                   7,
@@ -567415,7 +567415,7 @@
                   "bonus": 6,
                   "clean_sheets": 35,
                   "ga": 1,
-                  "defcon": 48
+                  "defcon": 49
                 },
                 "form": [
                   7,
@@ -579678,7 +579678,7 @@
                   "bonus": 6,
                   "clean_sheets": 35,
                   "ga": 1,
-                  "defcon": 48
+                  "defcon": 49
                 },
                 "form": [
                   7,
@@ -593996,7 +593996,7 @@
                   "bonus": 6,
                   "clean_sheets": 35,
                   "ga": 1,
-                  "defcon": 48
+                  "defcon": 49
                 },
                 "form": [
                   7,
@@ -608331,7 +608331,7 @@
                   "bonus": 6,
                   "clean_sheets": 35,
                   "ga": 1,
-                  "defcon": 48
+                  "defcon": 49
                 },
                 "form": [
                   7,
@@ -627219,9 +627219,9 @@
           }
         ],
         "form": 3.2,
-        "season_xg": 4.02,
+        "season_xg": 4.04,
         "season_xa": 3.15,
-        "season_xgi": 7.17,
+        "season_xgi": 7.19,
         "season_minutes": 1314,
         "api_rank": null,
         "is_captain": false,
@@ -627254,9 +627254,9 @@
         "own_goals": 0,
         "goals_conceded": 0,
         "saves": 0,
-        "xg": 0.53,
+        "xg": 0.55,
         "xa": 0.28,
-        "xgi": 0.81,
+        "xgi": 0.83,
         "owner_team_name": "I am chucky kirkez"
       },
       {
@@ -627695,8 +627695,8 @@
           }
         ],
         "form": 4.4,
-        "season_xg": 4.56,
-        "season_xa": 4.3,
+        "season_xg": 4.57,
+        "season_xa": 4.29,
         "season_xgi": 8.86,
         "season_minutes": 1420,
         "api_rank": null,
@@ -627730,8 +627730,8 @@
         "own_goals": 0,
         "goals_conceded": 0,
         "saves": 0,
-        "xg": 0.05,
-        "xa": 0.66,
+        "xg": 0.06,
+        "xa": 0.65,
         "xgi": 0.71,
         "owner_team_name": "FC Strup"
       },
@@ -627933,9 +627933,9 @@
           }
         ],
         "form": 4.4,
-        "season_xg": 3.45,
-        "season_xa": 2.44,
-        "season_xgi": 5.89,
+        "season_xg": 3.36,
+        "season_xa": 2.45,
+        "season_xgi": 5.81,
         "season_minutes": 1344,
         "api_rank": null,
         "is_captain": false,
@@ -627968,9 +627968,9 @@
         "own_goals": 0,
         "goals_conceded": 0,
         "saves": 0,
-        "xg": 0.58,
-        "xa": 0.32,
-        "xgi": 0.9,
+        "xg": 0.49,
+        "xa": 0.33,
+        "xgi": 0.82,
         "owner_team_name": "Eki-Tiki"
       },
       {
@@ -629010,9 +629010,9 @@
           }
         ],
         "form": 3.2,
-        "season_xg": 4.02,
+        "season_xg": 4.04,
         "season_xa": 3.15,
-        "season_xgi": 7.17,
+        "season_xgi": 7.19,
         "season_minutes": 1314,
         "api_rank": null,
         "is_captain": false,
@@ -629045,9 +629045,9 @@
         "own_goals": 0,
         "goals_conceded": 0,
         "saves": 0,
-        "xg": 0.53,
+        "xg": 0.55,
         "xa": 0.28,
-        "xgi": 0.81,
+        "xgi": 0.83,
         "owner_team_name": "I am chucky kirkez"
       },
       {
@@ -629486,9 +629486,9 @@
           }
         ],
         "form": 4.4,
-        "season_xg": 3.45,
-        "season_xa": 2.44,
-        "season_xgi": 5.89,
+        "season_xg": 3.36,
+        "season_xa": 2.45,
+        "season_xgi": 5.81,
         "season_minutes": 1344,
         "api_rank": null,
         "is_captain": false,
@@ -629521,9 +629521,9 @@
         "own_goals": 0,
         "goals_conceded": 0,
         "saves": 0,
-        "xg": 0.58,
-        "xa": 0.32,
-        "xgi": 0.9,
+        "xg": 0.49,
+        "xa": 0.33,
+        "xgi": 0.82,
         "owner_team_name": "Eki-Tiki"
       },
       {
@@ -630321,8 +630321,8 @@
           }
         ],
         "form": 1.8,
-        "season_xg": 0.19,
-        "season_xa": 1.63,
+        "season_xg": 0.18,
+        "season_xa": 1.64,
         "season_xgi": 1.82,
         "season_minutes": 1063,
         "api_rank": null,
@@ -630356,8 +630356,8 @@
         "own_goals": 0,
         "goals_conceded": 0,
         "saves": 0,
-        "xg": 0.02,
-        "xa": 0.09,
+        "xg": 0.01,
+        "xa": 0.1,
         "xgi": 0.11,
         "owner_team_name": "PFC"
       },
@@ -630802,9 +630802,9 @@
             }
           ],
           "form": 3.2,
-          "season_xg": 4.02,
+          "season_xg": 4.04,
           "season_xa": 3.15,
-          "season_xgi": 7.17,
+          "season_xgi": 7.19,
           "season_minutes": 1314,
           "api_rank": null,
           "is_captain": true,
@@ -631278,8 +631278,8 @@
             }
           ],
           "form": 1.4,
-          "season_xg": 3.94,
-          "season_xa": 0.37,
+          "season_xg": 3.93,
+          "season_xa": 0.38,
           "season_xgi": 4.31,
           "season_minutes": 415,
           "api_rank": null,
@@ -633307,8 +633307,8 @@
             }
           ],
           "form": 4.4,
-          "season_xg": 4.56,
-          "season_xa": 4.3,
+          "season_xg": 4.57,
+          "season_xa": 4.29,
           "season_xgi": 8.86,
           "season_minutes": 1420,
           "api_rank": null,
@@ -636532,9 +636532,9 @@
             }
           ],
           "form": 3.2,
-          "season_xg": 4.02,
+          "season_xg": 4.04,
           "season_xa": 3.15,
-          "season_xgi": 7.17,
+          "season_xgi": 7.19,
           "season_minutes": 1314,
           "api_rank": null,
           "is_captain": false,
@@ -636770,8 +636770,8 @@
             }
           ],
           "form": 4.4,
-          "season_xg": 4.56,
-          "season_xa": 4.3,
+          "season_xg": 4.57,
+          "season_xa": 4.29,
           "season_xgi": 8.86,
           "season_minutes": 1420,
           "api_rank": null,
@@ -637724,9 +637724,9 @@
             }
           ],
           "form": 2.4,
-          "season_xg": 3.83,
+          "season_xg": 3.81,
           "season_xa": 0.41,
-          "season_xgi": 4.24,
+          "season_xgi": 4.22,
           "season_minutes": 994,
           "api_rank": null,
           "is_captain": false,
@@ -638561,8 +638561,8 @@
             }
           ],
           "form": 4.4,
-          "season_xg": 4.56,
-          "season_xa": 4.3,
+          "season_xg": 4.57,
+          "season_xa": 4.29,
           "season_xgi": 8.86,
           "season_minutes": 1420,
           "api_rank": null,
@@ -639037,9 +639037,9 @@
             }
           ],
           "form": 2.4,
-          "season_xg": 3.83,
+          "season_xg": 3.81,
           "season_xa": 0.41,
-          "season_xgi": 4.24,
+          "season_xgi": 4.22,
           "season_minutes": 994,
           "api_rank": null,
           "is_captain": false,
@@ -639757,9 +639757,9 @@
             }
           ],
           "form": 3.2,
-          "season_xg": 4.02,
+          "season_xg": 4.04,
           "season_xa": 3.15,
-          "season_xgi": 7.17,
+          "season_xgi": 7.19,
           "season_minutes": 1314,
           "api_rank": null,
           "is_captain": false,
@@ -641786,8 +641786,8 @@
             }
           ],
           "form": 1.8,
-          "season_xg": 0.19,
-          "season_xa": 1.63,
+          "season_xg": 0.18,
+          "season_xa": 1.64,
           "season_xgi": 1.82,
           "season_minutes": 1063,
           "api_rank": null,
@@ -642025,8 +642025,8 @@
           ],
           "form": 2.0,
           "season_xg": 2.96,
-          "season_xa": 0.76,
-          "season_xgi": 3.72,
+          "season_xa": 0.75,
+          "season_xgi": 3.71,
           "season_minutes": 1030,
           "api_rank": null,
           "is_captain": false,
@@ -642619,9 +642619,9 @@
             }
           ],
           "form": 2.4,
-          "season_xg": 3.83,
+          "season_xg": 3.81,
           "season_xa": 0.41,
-          "season_xgi": 4.24,
+          "season_xgi": 4.22,
           "season_minutes": 994,
           "api_rank": null,
           "is_captain": false,
@@ -645607,8 +645607,8 @@
           ],
           "form": 2.0,
           "season_xg": 2.96,
-          "season_xa": 0.76,
-          "season_xgi": 3.72,
+          "season_xa": 0.75,
+          "season_xgi": 3.71,
           "season_minutes": 1030,
           "api_rank": null,
           "is_captain": false,
@@ -646441,9 +646441,9 @@
             }
           ],
           "form": 3.2,
-          "season_xg": 4.02,
+          "season_xg": 4.04,
           "season_xa": 3.15,
-          "season_xgi": 7.17,
+          "season_xgi": 7.19,
           "season_minutes": 1314,
           "api_rank": null,
           "is_captain": false,
@@ -656590,9 +656590,9 @@
             }
           ],
           "form": 4.4,
-          "season_xg": 3.45,
-          "season_xa": 2.44,
-          "season_xgi": 5.89,
+          "season_xg": 3.36,
+          "season_xa": 2.45,
+          "season_xgi": 5.81,
           "season_minutes": 1344,
           "api_rank": null,
           "is_captain": false,
@@ -657667,9 +657667,9 @@
             }
           ],
           "form": 3.2,
-          "season_xg": 4.02,
+          "season_xg": 4.04,
           "season_xa": 3.15,
-          "season_xgi": 7.17,
+          "season_xgi": 7.19,
           "season_minutes": 1314,
           "api_rank": null,
           "is_captain": false,
@@ -657702,9 +657702,9 @@
           "own_goals": 0,
           "goals_conceded": 0,
           "saves": 0,
-          "xg": 0.53,
+          "xg": 0.55,
           "xa": 0.28,
-          "xgi": 0.81,
+          "xgi": 0.83,
           "owner_team_name": "I am chucky kirkez"
         },
         {
@@ -658143,9 +658143,9 @@
             }
           ],
           "form": 4.4,
-          "season_xg": 3.45,
-          "season_xa": 2.44,
-          "season_xgi": 5.89,
+          "season_xg": 3.36,
+          "season_xa": 2.45,
+          "season_xgi": 5.81,
           "season_minutes": 1344,
           "api_rank": null,
           "is_captain": false,
@@ -658178,9 +658178,9 @@
           "own_goals": 0,
           "goals_conceded": 0,
           "saves": 0,
-          "xg": 0.58,
-          "xa": 0.32,
-          "xgi": 0.9,
+          "xg": 0.49,
+          "xa": 0.33,
+          "xgi": 0.82,
           "owner_team_name": "Eki-Tiki"
         },
         {
@@ -658978,8 +658978,8 @@
             }
           ],
           "form": 1.8,
-          "season_xg": 0.19,
-          "season_xa": 1.63,
+          "season_xg": 0.18,
+          "season_xa": 1.64,
           "season_xgi": 1.82,
           "season_minutes": 1063,
           "api_rank": null,
@@ -659013,8 +659013,8 @@
           "own_goals": 0,
           "goals_conceded": 0,
           "saves": 0,
-          "xg": 0.02,
-          "xa": 0.09,
+          "xg": 0.01,
+          "xa": 0.1,
           "xgi": 0.11,
           "owner_team_name": "PFC"
         },
@@ -671777,9 +671777,9 @@
           }
         ],
         "form": 3.2,
-        "season_xg": 4.02,
+        "season_xg": 4.04,
         "season_xa": 3.15,
-        "season_xgi": 7.17,
+        "season_xgi": 7.19,
         "season_minutes": 1314,
         "api_rank": null,
         "is_captain": false,
@@ -671812,9 +671812,9 @@
         "own_goals": 0,
         "goals_conceded": 0,
         "saves": 0,
-        "xg": 0.53,
+        "xg": 0.55,
         "xa": 0.28,
-        "xgi": 0.81,
+        "xgi": 0.83,
         "rank": 2,
         "owner_team_name": "I am chucky kirkez"
       },
@@ -671897,8 +671897,8 @@
           }
         ],
         "form": 4.4,
-        "season_xg": 4.56,
-        "season_xa": 4.3,
+        "season_xg": 4.57,
+        "season_xa": 4.29,
         "season_xgi": 8.86,
         "season_minutes": 1420,
         "api_rank": null,
@@ -671932,8 +671932,8 @@
         "own_goals": 0,
         "goals_conceded": 0,
         "saves": 0,
-        "xg": 0.05,
-        "xa": 0.66,
+        "xg": 0.06,
+        "xa": 0.65,
         "xgi": 0.71,
         "rank": 3,
         "owner_team_name": "FC Strup"
@@ -672377,9 +672377,9 @@
           }
         ],
         "form": 4.4,
-        "season_xg": 3.45,
-        "season_xa": 2.44,
-        "season_xgi": 5.89,
+        "season_xg": 3.36,
+        "season_xa": 2.45,
+        "season_xgi": 5.81,
         "season_minutes": 1344,
         "api_rank": null,
         "is_captain": false,
@@ -672412,9 +672412,9 @@
         "own_goals": 0,
         "goals_conceded": 0,
         "saves": 0,
-        "xg": 0.58,
-        "xa": 0.32,
-        "xgi": 0.9,
+        "xg": 0.49,
+        "xa": 0.33,
+        "xgi": 0.82,
         "rank": 7,
         "owner_team_name": "Eki-Tiki"
       },
@@ -674061,9 +674061,9 @@
           }
         ],
         "form": 3.2,
-        "season_xg": 4.02,
+        "season_xg": 4.04,
         "season_xa": 3.15,
-        "season_xgi": 7.17,
+        "season_xgi": 7.19,
         "season_minutes": 1314,
         "api_rank": null,
         "is_captain": false,
@@ -674096,9 +674096,9 @@
         "own_goals": 0,
         "goals_conceded": 0,
         "saves": 0,
-        "xg": 0.53,
+        "xg": 0.55,
         "xa": 0.28,
-        "xgi": 0.81,
+        "xgi": 0.83,
         "rank": 1,
         "owner_team_name": "I am chucky kirkez"
       },
@@ -675263,8 +675263,8 @@
           }
         ],
         "form": 4.4,
-        "season_xg": 4.56,
-        "season_xa": 4.3,
+        "season_xg": 4.57,
+        "season_xa": 4.29,
         "season_xgi": 8.86,
         "season_minutes": 1420,
         "api_rank": null,
@@ -675298,8 +675298,8 @@
         "own_goals": 0,
         "goals_conceded": 0,
         "saves": 0,
-        "xg": 0.05,
-        "xa": 0.66,
+        "xg": 0.06,
+        "xa": 0.65,
         "xgi": 0.71,
         "rank": 1,
         "owner_team_name": "FC Strup"
@@ -675503,9 +675503,9 @@
           }
         ],
         "form": 4.4,
-        "season_xg": 3.45,
-        "season_xa": 2.44,
-        "season_xgi": 5.89,
+        "season_xg": 3.36,
+        "season_xa": 2.45,
+        "season_xgi": 5.81,
         "season_minutes": 1344,
         "api_rank": null,
         "is_captain": false,
@@ -675538,9 +675538,9 @@
         "own_goals": 0,
         "goals_conceded": 0,
         "saves": 0,
-        "xg": 0.58,
-        "xa": 0.32,
-        "xgi": 0.9,
+        "xg": 0.49,
+        "xa": 0.33,
+        "xgi": 0.82,
         "rank": 3,
         "owner_team_name": "Eki-Tiki"
       },
@@ -677425,9 +677425,9 @@
           }
         ],
         "form": 2.4,
-        "season_xg": 3.83,
+        "season_xg": 3.81,
         "season_xa": 0.41,
-        "season_xgi": 4.24,
+        "season_xgi": 4.22,
         "season_minutes": 994,
         "api_rank": null,
         "is_captain": false,
@@ -677460,9 +677460,9 @@
         "own_goals": 0,
         "goals_conceded": 0,
         "saves": 0,
-        "xg": 0.25,
+        "xg": 0.23,
         "xa": 0.13,
-        "xgi": 0.38,
+        "xgi": 0.36,
         "rank": 9,
         "owner_team_name": "Hakuna Mateta"
       },
@@ -677789,9 +677789,9 @@
           }
         ],
         "form": 3.2,
-        "season_xg": 4.02,
+        "season_xg": 4.04,
         "season_xa": 3.15,
-        "season_xgi": 7.17,
+        "season_xgi": 7.19,
         "season_minutes": 1314,
         "api_rank": null,
         "is_captain": false,
@@ -677824,9 +677824,9 @@
         "own_goals": 0,
         "goals_conceded": 0,
         "saves": 0,
-        "xg": 0.53,
+        "xg": 0.55,
         "xa": 0.28,
-        "xgi": 0.81,
+        "xgi": 0.83,
         "rank": 2,
         "owner_team_name": "I am chucky kirkez"
       },
@@ -677909,8 +677909,8 @@
           }
         ],
         "form": 4.4,
-        "season_xg": 4.56,
-        "season_xa": 4.3,
+        "season_xg": 4.57,
+        "season_xa": 4.29,
         "season_xgi": 8.86,
         "season_minutes": 1420,
         "api_rank": null,
@@ -677944,8 +677944,8 @@
         "own_goals": 0,
         "goals_conceded": 0,
         "saves": 0,
-        "xg": 0.05,
-        "xa": 0.66,
+        "xg": 0.06,
+        "xa": 0.65,
         "xgi": 0.71,
         "rank": 3,
         "owner_team_name": "FC Strup"
@@ -678389,9 +678389,9 @@
           }
         ],
         "form": 4.4,
-        "season_xg": 3.45,
-        "season_xa": 2.44,
-        "season_xgi": 5.89,
+        "season_xg": 3.36,
+        "season_xa": 2.45,
+        "season_xgi": 5.81,
         "season_minutes": 1344,
         "api_rank": null,
         "is_captain": false,
@@ -678424,9 +678424,9 @@
         "own_goals": 0,
         "goals_conceded": 0,
         "saves": 0,
-        "xg": 0.58,
-        "xa": 0.32,
-        "xgi": 0.9,
+        "xg": 0.49,
+        "xa": 0.33,
+        "xgi": 0.82,
         "rank": 7,
         "owner_team_name": "Eki-Tiki"
       },
@@ -684029,8 +684029,8 @@
           }
         ],
         "form": 1.8,
-        "season_xg": 0.19,
-        "season_xa": 1.63,
+        "season_xg": 0.18,
+        "season_xa": 1.64,
         "season_xgi": 1.82,
         "season_minutes": 1063,
         "api_rank": null,
@@ -684064,8 +684064,8 @@
         "own_goals": 0,
         "goals_conceded": 0,
         "saves": 0,
-        "xg": 0.02,
-        "xa": 0.09,
+        "xg": 0.01,
+        "xa": 0.1,
         "xgi": 0.11,
         "rank": 54,
         "owner_team_name": "PFC"
@@ -684389,9 +684389,9 @@
           }
         ],
         "form": 2.4,
-        "season_xg": 3.83,
+        "season_xg": 3.81,
         "season_xa": 0.41,
-        "season_xgi": 4.24,
+        "season_xgi": 4.22,
         "season_minutes": 994,
         "api_rank": null,
         "is_captain": false,
@@ -684424,9 +684424,9 @@
         "own_goals": 0,
         "goals_conceded": 0,
         "saves": 0,
-        "xg": 0.25,
+        "xg": 0.23,
         "xa": 0.13,
-        "xgi": 0.38,
+        "xgi": 0.36,
         "rank": 57,
         "owner_team_name": "Hakuna Mateta"
       },
@@ -686190,8 +686190,8 @@
         ],
         "form": 2.0,
         "season_xg": 2.96,
-        "season_xa": 0.76,
-        "season_xgi": 3.72,
+        "season_xa": 0.75,
+        "season_xgi": 3.71,
         "season_minutes": 1030,
         "api_rank": null,
         "is_captain": false,
@@ -686225,8 +686225,8 @@
         "goals_conceded": 0,
         "saves": 0,
         "xg": 0.09,
-        "xa": 0.01,
-        "xgi": 0.1,
+        "xa": 0.0,
+        "xgi": 0.09,
         "rank": 72,
         "owner_team_name": "Hakuna Mateta"
       },
@@ -695566,7 +695566,7 @@
         "match_finished": true,
         "clean_sheet": false,
         "defensive_contribution": true,
-        "defensive_contribution_count": 12,
+        "defensive_contribution_count": 11,
         "opponents": [
           {
             "opponent": "BHA",
@@ -699406,7 +699406,7 @@
         "match_finished": true,
         "clean_sheet": false,
         "defensive_contribution": false,
-        "defensive_contribution_count": 6,
+        "defensive_contribution_count": 7,
         "opponents": [
           {
             "opponent": "IPS",
@@ -700469,8 +700469,8 @@
           }
         ],
         "form": 1.4,
-        "season_xg": 3.94,
-        "season_xa": 0.37,
+        "season_xg": 3.93,
+        "season_xa": 0.38,
         "season_xgi": 4.31,
         "season_minutes": 415,
         "api_rank": null,
@@ -700504,8 +700504,8 @@
         "own_goals": 0,
         "goals_conceded": 0,
         "saves": 0,
-        "xg": 0.66,
-        "xa": 0.07,
+        "xg": 0.65,
+        "xa": 0.08,
         "xgi": 0.73,
         "rank": 191,
         "owner_team_name": null
@@ -705149,9 +705149,9 @@
           }
         ],
         "form": 1.6,
-        "season_xg": 1.03,
+        "season_xg": 1.05,
         "season_xa": 2.06,
-        "season_xgi": 3.09,
+        "season_xgi": 3.11,
         "season_minutes": 974,
         "api_rank": null,
         "is_captain": false,
@@ -705184,9 +705184,9 @@
         "own_goals": 0,
         "goals_conceded": 4,
         "saves": 0,
-        "xg": 0.09,
+        "xg": 0.11,
         "xa": 0.02,
-        "xgi": 0.11,
+        "xgi": 0.13,
         "rank": 230,
         "owner_team_name": null
       },
@@ -705629,9 +705629,9 @@
           }
         ],
         "form": 3.0,
-        "season_xg": 1.16,
+        "season_xg": 0.98,
         "season_xa": 0.16,
-        "season_xgi": 1.32,
+        "season_xgi": 1.14,
         "season_minutes": 560,
         "api_rank": null,
         "is_captain": false,
@@ -705664,9 +705664,9 @@
         "own_goals": 0,
         "goals_conceded": 0,
         "saves": 0,
-        "xg": 0.52,
+        "xg": 0.34,
         "xa": 0.02,
-        "xgi": 0.54,
+        "xgi": 0.36,
         "rank": 234,
         "owner_team_name": null
       },
@@ -707549,9 +707549,9 @@
           }
         ],
         "form": 0.4,
-        "season_xg": 1.9,
+        "season_xg": 1.82,
         "season_xa": 0.08,
-        "season_xgi": 1.98,
+        "season_xgi": 1.9,
         "season_minutes": 652,
         "api_rank": null,
         "is_captain": false,
@@ -707584,9 +707584,9 @@
         "own_goals": 0,
         "goals_conceded": 2,
         "saves": 0,
-        "xg": 0.66,
+        "xg": 0.58,
         "xa": 0.0,
-        "xgi": 0.66,
+        "xgi": 0.58,
         "rank": 250,
         "owner_team_name": null
       },
@@ -719446,7 +719446,7 @@
         "match_finished": true,
         "clean_sheet": false,
         "defensive_contribution": false,
-        "defensive_contribution_count": 8,
+        "defensive_contribution_count": 9,
         "opponents": [
           {
             "opponent": "BHA",
@@ -725310,8 +725310,8 @@
         ],
         "form": 0.4,
         "season_xg": 0.05,
-        "season_xa": 0.12,
-        "season_xgi": 0.17,
+        "season_xa": 0.13,
+        "season_xgi": 0.18,
         "season_minutes": 56,
         "api_rank": null,
         "is_captain": false,
@@ -725345,8 +725345,8 @@
         "goals_conceded": 0,
         "saves": 0,
         "xg": 0.0,
-        "xa": 0.0,
-        "xgi": 0.0,
+        "xa": 0.01,
+        "xgi": 0.01,
         "rank": 398,
         "owner_team_name": null
       },
@@ -769353,9 +769353,9 @@
           }
         ],
         "form": 3.2,
-        "season_xg": 4.02,
+        "season_xg": 4.04,
         "season_xa": 3.15,
-        "season_xgi": 7.17,
+        "season_xgi": 7.19,
         "season_minutes": 1314,
         "api_rank": null,
         "is_captain": false,
@@ -769388,9 +769388,9 @@
         "own_goals": 0,
         "goals_conceded": 0,
         "saves": 0,
-        "xg": 0.53,
+        "xg": 0.55,
         "xa": 0.28,
-        "xgi": 0.81,
+        "xgi": 0.83,
         "rank": 1,
         "owner_team_name": "I am chucky kirkez"
       },
@@ -771633,8 +771633,8 @@
           }
         ],
         "form": 1.8,
-        "season_xg": 0.19,
-        "season_xa": 1.63,
+        "season_xg": 0.18,
+        "season_xa": 1.64,
         "season_xgi": 1.82,
         "season_minutes": 1063,
         "api_rank": null,
@@ -771668,8 +771668,8 @@
         "own_goals": 0,
         "goals_conceded": 0,
         "saves": 0,
-        "xg": 0.02,
-        "xa": 0.09,
+        "xg": 0.01,
+        "xa": 0.1,
         "xgi": 0.11,
         "rank": 20,
         "owner_team_name": "PFC"
@@ -775610,7 +775610,7 @@
         "match_finished": true,
         "clean_sheet": false,
         "defensive_contribution": true,
-        "defensive_contribution_count": 12,
+        "defensive_contribution_count": 11,
         "opponents": [
           {
             "opponent": "BHA",
@@ -778713,9 +778713,9 @@
           }
         ],
         "form": 3.0,
-        "season_xg": 1.16,
+        "season_xg": 0.98,
         "season_xa": 0.16,
-        "season_xgi": 1.32,
+        "season_xgi": 1.14,
         "season_minutes": 560,
         "api_rank": null,
         "is_captain": false,
@@ -778748,9 +778748,9 @@
         "own_goals": 0,
         "goals_conceded": 0,
         "saves": 0,
-        "xg": 0.52,
+        "xg": 0.34,
         "xa": 0.02,
-        "xgi": 0.54,
+        "xgi": 0.36,
         "rank": 79,
         "owner_team_name": null
       },
@@ -796235,8 +796235,8 @@
           }
         ],
         "form": 4.4,
-        "season_xg": 4.56,
-        "season_xa": 4.3,
+        "season_xg": 4.57,
+        "season_xa": 4.29,
         "season_xgi": 8.86,
         "season_minutes": 1420,
         "api_rank": null,
@@ -796270,8 +796270,8 @@
         "own_goals": 0,
         "goals_conceded": 0,
         "saves": 0,
-        "xg": 0.05,
-        "xa": 0.66,
+        "xg": 0.06,
+        "xa": 0.65,
         "xgi": 0.71,
         "rank": 1,
         "owner_team_name": "FC Strup"
@@ -796475,9 +796475,9 @@
           }
         ],
         "form": 4.4,
-        "season_xg": 3.45,
-        "season_xa": 2.44,
-        "season_xgi": 5.89,
+        "season_xg": 3.36,
+        "season_xa": 2.45,
+        "season_xgi": 5.81,
         "season_minutes": 1344,
         "api_rank": null,
         "is_captain": false,
@@ -796510,9 +796510,9 @@
         "own_goals": 0,
         "goals_conceded": 0,
         "saves": 0,
-        "xg": 0.58,
-        "xa": 0.32,
-        "xgi": 0.9,
+        "xg": 0.49,
+        "xa": 0.33,
+        "xgi": 0.82,
         "rank": 3,
         "owner_team_name": "Eki-Tiki"
       },
@@ -799476,8 +799476,8 @@
         ],
         "form": 2.0,
         "season_xg": 2.96,
-        "season_xa": 0.76,
-        "season_xgi": 3.72,
+        "season_xa": 0.75,
+        "season_xgi": 3.71,
         "season_minutes": 1030,
         "api_rank": null,
         "is_captain": false,
@@ -799511,8 +799511,8 @@
         "goals_conceded": 0,
         "saves": 0,
         "xg": 0.09,
-        "xa": 0.01,
-        "xgi": 0.1,
+        "xa": 0.0,
+        "xgi": 0.09,
         "rank": 28,
         "owner_team_name": "Hakuna Mateta"
       },
@@ -806212,7 +806212,7 @@
         "match_finished": true,
         "clean_sheet": false,
         "defensive_contribution": false,
-        "defensive_contribution_count": 6,
+        "defensive_contribution_count": 7,
         "opponents": [
           {
             "opponent": "IPS",
@@ -806915,8 +806915,8 @@
           }
         ],
         "form": 1.4,
-        "season_xg": 3.94,
-        "season_xa": 0.37,
+        "season_xg": 3.93,
+        "season_xa": 0.38,
         "season_xgi": 4.31,
         "season_minutes": 415,
         "api_rank": null,
@@ -806950,8 +806950,8 @@
         "own_goals": 0,
         "goals_conceded": 0,
         "saves": 0,
-        "xg": 0.66,
-        "xa": 0.07,
+        "xg": 0.65,
+        "xa": 0.08,
         "xgi": 0.73,
         "rank": 90,
         "owner_team_name": null
@@ -809195,9 +809195,9 @@
           }
         ],
         "form": 1.6,
-        "season_xg": 1.03,
+        "season_xg": 1.05,
         "season_xa": 2.06,
-        "season_xgi": 3.09,
+        "season_xgi": 3.11,
         "season_minutes": 974,
         "api_rank": null,
         "is_captain": false,
@@ -809230,9 +809230,9 @@
         "own_goals": 0,
         "goals_conceded": 4,
         "saves": 0,
-        "xg": 0.09,
+        "xg": 0.11,
         "xa": 0.02,
-        "xgi": 0.11,
+        "xgi": 0.13,
         "rank": 109,
         "owner_team_name": null
       },
@@ -810395,9 +810395,9 @@
           }
         ],
         "form": 0.4,
-        "season_xg": 1.9,
+        "season_xg": 1.82,
         "season_xa": 0.08,
-        "season_xgi": 1.98,
+        "season_xgi": 1.9,
         "season_minutes": 652,
         "api_rank": null,
         "is_captain": false,
@@ -810430,9 +810430,9 @@
         "own_goals": 0,
         "goals_conceded": 2,
         "saves": 0,
-        "xg": 0.66,
+        "xg": 0.58,
         "xa": 0.0,
-        "xgi": 0.66,
+        "xgi": 0.58,
         "rank": 119,
         "owner_team_name": null
       },
@@ -816172,7 +816172,7 @@
         "match_finished": true,
         "clean_sheet": false,
         "defensive_contribution": false,
-        "defensive_contribution_count": 8,
+        "defensive_contribution_count": 9,
         "opponents": [
           {
             "opponent": "BHA",
@@ -819276,8 +819276,8 @@
         ],
         "form": 0.4,
         "season_xg": 0.05,
-        "season_xa": 0.12,
-        "season_xgi": 0.17,
+        "season_xa": 0.13,
+        "season_xgi": 0.18,
         "season_minutes": 56,
         "api_rank": null,
         "is_captain": false,
@@ -819311,8 +819311,8 @@
         "goals_conceded": 0,
         "saves": 0,
         "xg": 0.0,
-        "xa": 0.0,
-        "xgi": 0.0,
+        "xa": 0.01,
+        "xgi": 0.01,
         "rank": 193,
         "owner_team_name": null
       },
@@ -833677,9 +833677,9 @@
           }
         ],
         "form": 2.4,
-        "season_xg": 3.83,
+        "season_xg": 3.81,
         "season_xa": 0.41,
-        "season_xgi": 4.24,
+        "season_xgi": 4.22,
         "season_minutes": 994,
         "api_rank": null,
         "is_captain": false,
@@ -833712,9 +833712,9 @@
         "own_goals": 0,
         "goals_conceded": 0,
         "saves": 0,
-        "xg": 0.25,
+        "xg": 0.23,
         "xa": 0.13,
-        "xgi": 0.38,
+        "xgi": 0.36,
         "rank": 9,
         "owner_team_name": "Hakuna Mateta"
       },
@@ -843322,8 +843322,8 @@
           "own_goals": 0,
           "goals_conceded": 0,
           "saves": 0,
-          "xg": 0.05,
-          "xa": 0.66,
+          "xg": 0.06,
+          "xa": 0.65,
           "xgi": 0.71,
           "subbed_out": false,
           "multiplier": 1,
@@ -847490,8 +847490,8 @@
           "goals_conceded": 0,
           "saves": 0,
           "xg": 0.09,
-          "xa": 0.01,
-          "xgi": 0.1,
+          "xa": 0.0,
+          "xgi": 0.09,
           "subbed_out": false,
           "multiplier": 1,
           "points": 1
@@ -847622,9 +847622,9 @@
           "own_goals": 0,
           "goals_conceded": 0,
           "saves": 0,
-          "xg": 0.25,
+          "xg": 0.23,
           "xa": 0.13,
-          "xgi": 0.38,
+          "xgi": 0.36,
           "subbed_out": false,
           "multiplier": 1,
           "points": 2
@@ -848694,8 +848694,8 @@
           "own_goals": 0,
           "goals_conceded": 0,
           "saves": 0,
-          "xg": 0.02,
-          "xa": 0.09,
+          "xg": 0.01,
+          "xa": 0.1,
           "xgi": 0.11,
           "subbed_out": false,
           "multiplier": 1,
@@ -849467,7 +849467,7 @@
             "bonus": 6,
             "clean_sheets": 35,
             "ga": 1,
-            "defcon": 48
+            "defcon": 49
           },
           "form": [
             7,
@@ -851262,9 +851262,9 @@
           "own_goals": 0,
           "goals_conceded": 0,
           "saves": 0,
-          "xg": 0.58,
-          "xa": 0.32,
-          "xgi": 0.9,
+          "xg": 0.49,
+          "xa": 0.33,
+          "xgi": 0.82,
           "subbed_out": false,
           "multiplier": 1,
           "points": 16
@@ -856795,9 +856795,9 @@
           "own_goals": 0,
           "goals_conceded": 0,
           "saves": 0,
-          "xg": 0.53,
+          "xg": 0.55,
           "xa": 0.28,
-          "xgi": 0.81,
+          "xgi": 0.83,
           "subbed_out": false,
           "multiplier": 1,
           "points": 14
