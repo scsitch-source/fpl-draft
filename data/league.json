@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T07:08:53.221179+00:00",
+  "generated_at": "2026-12-20T13:12:54.646669+00:00",
   "league": {
     "id": 6038,
     "name": "FPL Draft 26/7",
@@ -251954,7 +251954,7 @@
                 "position_ranks": {
                   "goals": 38,
                   "assists": 5,
-                  "bonus": 75,
+                  "bonus": 74,
                   "clean_sheets": 1,
                   "ga": 12,
                   "defcon": 12
@@ -254411,9 +254411,9 @@
                 "own_goals": 0,
                 "goals_conceded": 1,
                 "saves": 0,
-                "xg": 0.56,
+                "xg": 0.51,
                 "xa": 0.01,
-                "xgi": 0.57,
+                "xgi": 0.52,
                 "subbed_out": false,
                 "multiplier": 1,
                 "points": 2
@@ -254544,9 +254544,9 @@
                 "own_goals": 0,
                 "goals_conceded": 2,
                 "saves": 0,
-                "xg": 0.66,
+                "xg": 0.65,
                 "xa": 0.0,
-                "xgi": 0.66,
+                "xgi": 0.65,
                 "subbed_in": true,
                 "multiplier": 1,
                 "points": 2
@@ -259117,7 +259117,7 @@
                 "position_ranks": {
                   "goals": 38,
                   "assists": 25,
-                  "bonus": 75,
+                  "bonus": 74,
                   "clean_sheets": 35,
                   "ga": 31,
                   "defcon": 137
@@ -267297,7 +267297,7 @@
                 "position_ranks": {
                   "goals": 38,
                   "assists": 25,
-                  "bonus": 75,
+                  "bonus": 74,
                   "clean_sheets": 35,
                   "ga": 31,
                   "defcon": 137
@@ -274393,7 +274393,7 @@
                 "position_ranks": {
                   "goals": 38,
                   "assists": 5,
-                  "bonus": 75,
+                  "bonus": 74,
                   "clean_sheets": 1,
                   "ga": 12,
                   "defcon": 12
@@ -280551,7 +280551,7 @@
                 "position_ranks": {
                   "goals": 38,
                   "assists": 5,
-                  "bonus": 75,
+                  "bonus": 74,
                   "clean_sheets": 1,
                   "ga": 12,
                   "defcon": 12
@@ -289822,7 +289822,7 @@
                 "position_ranks": {
                   "goals": 38,
                   "assists": 25,
-                  "bonus": 75,
+                  "bonus": 74,
                   "clean_sheets": 35,
                   "ga": 31,
                   "defcon": 137
@@ -304123,7 +304123,7 @@
                 "position_ranks": {
                   "goals": 38,
                   "assists": 25,
-                  "bonus": 75,
+                  "bonus": 74,
                   "clean_sheets": 35,
                   "ga": 31,
                   "defcon": 137
@@ -305094,7 +305094,7 @@
                 "position_ranks": {
                   "goals": 38,
                   "assists": 5,
-                  "bonus": 75,
+                  "bonus": 74,
                   "clean_sheets": 1,
                   "ga": 12,
                   "defcon": 12
@@ -311232,7 +311232,7 @@
                 "position_ranks": {
                   "goals": 38,
                   "assists": 5,
-                  "bonus": 75,
+                  "bonus": 74,
                   "clean_sheets": 1,
                   "ga": 12,
                   "defcon": 12
@@ -318473,7 +318473,7 @@
                 "position_ranks": {
                   "goals": 38,
                   "assists": 25,
-                  "bonus": 75,
+                  "bonus": 74,
                   "clean_sheets": 35,
                   "ga": 31,
                   "defcon": 137
@@ -330746,7 +330746,7 @@
                 "position_ranks": {
                   "goals": 38,
                   "assists": 25,
-                  "bonus": 75,
+                  "bonus": 74,
                   "clean_sheets": 35,
                   "ga": 31,
                   "defcon": 137
@@ -331696,7 +331696,7 @@
                 "position_ranks": {
                   "goals": 38,
                   "assists": 5,
-                  "bonus": 75,
+                  "bonus": 74,
                   "clean_sheets": 1,
                   "ga": 12,
                   "defcon": 12
@@ -343018,7 +343018,7 @@
                 "position_ranks": {
                   "goals": 38,
                   "assists": 25,
-                  "bonus": 75,
+                  "bonus": 74,
                   "clean_sheets": 35,
                   "ga": 31,
                   "defcon": 137
@@ -352143,7 +352143,7 @@
                 "position_ranks": {
                   "goals": 38,
                   "assists": 5,
-                  "bonus": 75,
+                  "bonus": 74,
                   "clean_sheets": 1,
                   "ga": 12,
                   "defcon": 12
@@ -366476,7 +366476,7 @@
                 "position_ranks": {
                   "goals": 38,
                   "assists": 5,
-                  "bonus": 75,
+                  "bonus": 74,
                   "clean_sheets": 1,
                   "ga": 12,
                   "defcon": 12
@@ -373691,7 +373691,7 @@
                 "position_ranks": {
                   "goals": 38,
                   "assists": 25,
-                  "bonus": 75,
+                  "bonus": 74,
                   "clean_sheets": 35,
                   "ga": 31,
                   "defcon": 137
@@ -381873,7 +381873,7 @@
                 "position_ranks": {
                   "goals": 38,
                   "assists": 25,
-                  "bonus": 75,
+                  "bonus": 74,
                   "clean_sheets": 35,
                   "ga": 31,
                   "defcon": 137
@@ -388969,7 +388969,7 @@
                 "position_ranks": {
                   "goals": 38,
                   "assists": 5,
-                  "bonus": 75,
+                  "bonus": 74,
                   "clean_sheets": 1,
                   "ga": 12,
                   "defcon": 12
@@ -395127,7 +395127,7 @@
                 "position_ranks": {
                   "goals": 38,
                   "assists": 5,
-                  "bonus": 75,
+                  "bonus": 74,
                   "clean_sheets": 1,
                   "ga": 12,
                   "defcon": 12
@@ -404398,7 +404398,7 @@
                 "position_ranks": {
                   "goals": 38,
                   "assists": 25,
-                  "bonus": 75,
+                  "bonus": 74,
                   "clean_sheets": 35,
                   "ga": 31,
                   "defcon": 137
@@ -418699,7 +418699,7 @@
                 "position_ranks": {
                   "goals": 38,
                   "assists": 25,
-                  "bonus": 75,
+                  "bonus": 74,
                   "clean_sheets": 35,
                   "ga": 31,
                   "defcon": 137
@@ -419670,7 +419670,7 @@
                 "position_ranks": {
                   "goals": 38,
                   "assists": 5,
-                  "bonus": 75,
+                  "bonus": 74,
                   "clean_sheets": 1,
                   "ga": 12,
                   "defcon": 12
@@ -425808,7 +425808,7 @@
                 "position_ranks": {
                   "goals": 38,
                   "assists": 5,
-                  "bonus": 75,
+                  "bonus": 74,
                   "clean_sheets": 1,
                   "ga": 12,
                   "defcon": 12
@@ -433049,7 +433049,7 @@
                 "position_ranks": {
                   "goals": 38,
                   "assists": 25,
-                  "bonus": 75,
+                  "bonus": 74,
                   "clean_sheets": 35,
                   "ga": 31,
                   "defcon": 137
@@ -445322,7 +445322,7 @@
                 "position_ranks": {
                   "goals": 38,
                   "assists": 25,
-                  "bonus": 75,
+                  "bonus": 74,
                   "clean_sheets": 35,
                   "ga": 31,
                   "defcon": 137
@@ -446272,7 +446272,7 @@
                 "position_ranks": {
                   "goals": 38,
                   "assists": 5,
-                  "bonus": 75,
+                  "bonus": 74,
                   "clean_sheets": 1,
                   "ga": 12,
                   "defcon": 12
@@ -457594,7 +457594,7 @@
                 "position_ranks": {
                   "goals": 38,
                   "assists": 25,
-                  "bonus": 75,
+                  "bonus": 74,
                   "clean_sheets": 35,
                   "ga": 31,
                   "defcon": 137
@@ -466719,7 +466719,7 @@
                 "position_ranks": {
                   "goals": 38,
                   "assists": 5,
-                  "bonus": 75,
+                  "bonus": 74,
                   "clean_sheets": 1,
                   "ga": 12,
                   "defcon": 12
@@ -481052,7 +481052,7 @@
                 "position_ranks": {
                   "goals": 38,
                   "assists": 5,
-                  "bonus": 75,
+                  "bonus": 74,
                   "clean_sheets": 1,
                   "ga": 12,
                   "defcon": 12
@@ -488267,7 +488267,7 @@
                 "position_ranks": {
                   "goals": 38,
                   "assists": 25,
-                  "bonus": 75,
+                  "bonus": 74,
                   "clean_sheets": 35,
                   "ga": 31,
                   "defcon": 137
@@ -496449,7 +496449,7 @@
                 "position_ranks": {
                   "goals": 38,
                   "assists": 25,
-                  "bonus": 75,
+                  "bonus": 74,
                   "clean_sheets": 35,
                   "ga": 31,
                   "defcon": 137
@@ -503545,7 +503545,7 @@
                 "position_ranks": {
                   "goals": 38,
                   "assists": 5,
-                  "bonus": 75,
+                  "bonus": 74,
                   "clean_sheets": 1,
                   "ga": 12,
                   "defcon": 12
@@ -509703,7 +509703,7 @@
                 "position_ranks": {
                   "goals": 38,
                   "assists": 5,
-                  "bonus": 75,
+                  "bonus": 74,
                   "clean_sheets": 1,
                   "ga": 12,
                   "defcon": 12
@@ -518974,7 +518974,7 @@
                 "position_ranks": {
                   "goals": 38,
                   "assists": 25,
-                  "bonus": 75,
+                  "bonus": 74,
                   "clean_sheets": 35,
                   "ga": 31,
                   "defcon": 137
@@ -533275,7 +533275,7 @@
                 "position_ranks": {
                   "goals": 38,
                   "assists": 25,
-                  "bonus": 75,
+                  "bonus": 74,
                   "clean_sheets": 35,
                   "ga": 31,
                   "defcon": 137
@@ -534246,7 +534246,7 @@
                 "position_ranks": {
                   "goals": 38,
                   "assists": 5,
-                  "bonus": 75,
+                  "bonus": 74,
                   "clean_sheets": 1,
                   "ga": 12,
                   "defcon": 12
@@ -540384,7 +540384,7 @@
                 "position_ranks": {
                   "goals": 38,
                   "assists": 5,
-                  "bonus": 75,
+                  "bonus": 74,
                   "clean_sheets": 1,
                   "ga": 12,
                   "defcon": 12
@@ -547625,7 +547625,7 @@
                 "position_ranks": {
                   "goals": 38,
                   "assists": 25,
-                  "bonus": 75,
+                  "bonus": 74,
                   "clean_sheets": 35,
                   "ga": 31,
                   "defcon": 137
@@ -559898,7 +559898,7 @@
                 "position_ranks": {
                   "goals": 38,
                   "assists": 25,
-                  "bonus": 75,
+                  "bonus": 74,
                   "clean_sheets": 35,
                   "ga": 31,
                   "defcon": 137
@@ -560848,7 +560848,7 @@
                 "position_ranks": {
                   "goals": 38,
                   "assists": 5,
-                  "bonus": 75,
+                  "bonus": 74,
                   "clean_sheets": 1,
                   "ga": 12,
                   "defcon": 12
@@ -572170,7 +572170,7 @@
                 "position_ranks": {
                   "goals": 38,
                   "assists": 25,
-                  "bonus": 75,
+                  "bonus": 74,
                   "clean_sheets": 35,
                   "ga": 31,
                   "defcon": 137
@@ -581295,7 +581295,7 @@
                 "position_ranks": {
                   "goals": 38,
                   "assists": 5,
-                  "bonus": 75,
+                  "bonus": 74,
                   "clean_sheets": 1,
                   "ga": 12,
                   "defcon": 12
@@ -595628,7 +595628,7 @@
                 "position_ranks": {
                   "goals": 38,
                   "assists": 5,
-                  "bonus": 75,
+                  "bonus": 74,
                   "clean_sheets": 1,
                   "ga": 12,
                   "defcon": 12
@@ -602843,7 +602843,7 @@
                 "position_ranks": {
                   "goals": 38,
                   "assists": 25,
-                  "bonus": 75,
+                  "bonus": 74,
                   "clean_sheets": 35,
                   "ga": 31,
                   "defcon": 137
@@ -611025,7 +611025,7 @@
                 "position_ranks": {
                   "goals": 38,
                   "assists": 25,
-                  "bonus": 75,
+                  "bonus": 74,
                   "clean_sheets": 35,
                   "ga": 31,
                   "defcon": 137
@@ -618121,7 +618121,7 @@
                 "position_ranks": {
                   "goals": 38,
                   "assists": 5,
-                  "bonus": 75,
+                  "bonus": 74,
                   "clean_sheets": 1,
                   "ga": 12,
                   "defcon": 12
@@ -629563,9 +629563,9 @@
           }
         ],
         "form": 4.4,
-        "season_xg": 2.08,
+        "season_xg": 1.95,
         "season_xa": 1.1,
-        "season_xgi": 3.18,
+        "season_xgi": 3.05,
         "season_minutes": 565,
         "api_rank": null,
         "is_captain": false,
@@ -629598,9 +629598,9 @@
         "own_goals": 0,
         "goals_conceded": 2,
         "saves": 0,
-        "xg": 0.26,
+        "xg": 0.13,
         "xa": 0.17,
-        "xgi": 0.43,
+        "xgi": 0.3,
         "owner_team_name": null
       },
       {
@@ -635175,9 +635175,9 @@
             }
           ],
           "form": 2.6,
-          "season_xg": 8.21,
+          "season_xg": 8.16,
           "season_xa": 0.65,
-          "season_xgi": 8.86,
+          "season_xgi": 8.81,
           "season_minutes": 1229,
           "api_rank": null,
           "is_captain": false,
@@ -639354,9 +639354,9 @@
             }
           ],
           "form": 2.6,
-          "season_xg": 8.21,
+          "season_xg": 8.16,
           "season_xa": 0.65,
-          "season_xgi": 8.86,
+          "season_xgi": 8.81,
           "season_minutes": 1229,
           "api_rank": null,
           "is_captain": false,
@@ -644608,9 +644608,9 @@
             }
           ],
           "form": 2.6,
-          "season_xg": 8.21,
+          "season_xg": 8.16,
           "season_xa": 0.65,
-          "season_xgi": 8.86,
+          "season_xgi": 8.81,
           "season_minutes": 1229,
           "api_rank": null,
           "is_captain": false,
@@ -650818,9 +650818,9 @@
             }
           ],
           "form": 4.4,
-          "season_xg": 2.08,
+          "season_xg": 1.95,
           "season_xa": 1.1,
-          "season_xgi": 3.18,
+          "season_xgi": 3.05,
           "season_minutes": 565,
           "api_rank": null,
           "is_captain": false,
@@ -658220,9 +658220,9 @@
             }
           ],
           "form": 4.4,
-          "season_xg": 2.08,
+          "season_xg": 1.95,
           "season_xa": 1.1,
-          "season_xgi": 3.18,
+          "season_xgi": 3.05,
           "season_minutes": 565,
           "api_rank": null,
           "is_captain": false,
@@ -658255,9 +658255,9 @@
           "own_goals": 0,
           "goals_conceded": 2,
           "saves": 0,
-          "xg": 0.26,
+          "xg": 0.13,
           "xa": 0.17,
-          "xgi": 0.43,
+          "xgi": 0.3,
           "owner_team_name": null
         },
         {
@@ -676784,9 +676784,9 @@
           }
         ],
         "form": 2.6,
-        "season_xg": 8.21,
+        "season_xg": 8.16,
         "season_xa": 0.65,
-        "season_xgi": 8.86,
+        "season_xgi": 8.81,
         "season_minutes": 1229,
         "api_rank": null,
         "is_captain": false,
@@ -676819,9 +676819,9 @@
         "own_goals": 0,
         "goals_conceded": 1,
         "saves": 0,
-        "xg": 0.56,
+        "xg": 0.51,
         "xa": 0.01,
-        "xgi": 0.57,
+        "xgi": 0.52,
         "rank": 5,
         "owner_team_name": "Clean Machine FC"
       },
@@ -679668,9 +679668,9 @@
           }
         ],
         "form": 2.6,
-        "season_xg": 8.21,
+        "season_xg": 8.16,
         "season_xa": 0.65,
-        "season_xgi": 8.86,
+        "season_xgi": 8.81,
         "season_minutes": 1229,
         "api_rank": null,
         "is_captain": false,
@@ -679703,9 +679703,9 @@
         "own_goals": 0,
         "goals_conceded": 1,
         "saves": 0,
-        "xg": 0.56,
+        "xg": 0.51,
         "xa": 0.01,
-        "xgi": 0.57,
+        "xgi": 0.52,
         "rank": 19,
         "owner_team_name": "Clean Machine FC"
       },
@@ -691950,126 +691950,6 @@
         "owner_team_name": "PFC"
       },
       {
-        "name": "Tonali",
-        "position": "MID",
-        "club": "TOT",
-        "club_id": 19,
-        "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/432422.png",
-        "shirt_color": "#132257",
-        "initials": "TO",
-        "season_points": 45,
-        "next_fixtures": [
-          {
-            "event": 17,
-            "opponent": "BOU",
-            "is_home": true,
-            "team_score": null,
-            "opponent_score": null,
-            "finished": false,
-            "difficulty": 3,
-            "kickoff_time": "2026-12-26T15:00:00Z"
-          },
-          {
-            "event": 18,
-            "opponent": "BHA",
-            "is_home": true,
-            "team_score": null,
-            "opponent_score": null,
-            "finished": false,
-            "difficulty": 4,
-            "kickoff_time": "2026-12-29T19:30:00Z"
-          },
-          {
-            "event": 19,
-            "opponent": "MCI",
-            "is_home": false,
-            "team_score": null,
-            "opponent_score": null,
-            "finished": false,
-            "difficulty": 5,
-            "kickoff_time": "2027-01-03T16:30:00Z"
-          },
-          {
-            "event": 20,
-            "opponent": "FUL",
-            "is_home": false,
-            "team_score": null,
-            "opponent_score": null,
-            "finished": false,
-            "difficulty": 2,
-            "kickoff_time": "2027-01-06T19:30:00Z"
-          },
-          {
-            "event": 21,
-            "opponent": "LEE",
-            "is_home": true,
-            "team_score": null,
-            "opponent_score": null,
-            "finished": false,
-            "difficulty": 3,
-            "kickoff_time": "2027-01-17T16:30:00Z"
-          }
-        ],
-        "recent_scores": [
-          {
-            "event": 13,
-            "points": 4,
-            "opponent_label": "FUL"
-          },
-          {
-            "event": 14,
-            "points": 1,
-            "opponent_label": "ARS"
-          },
-          {
-            "event": 15,
-            "points": 0,
-            "opponent_label": "hul"
-          }
-        ],
-        "form": 1.6,
-        "season_xg": 1.45,
-        "season_xa": 1.97,
-        "season_xgi": 3.41,
-        "season_minutes": 1237,
-        "api_rank": null,
-        "is_captain": false,
-        "is_vice_captain": false,
-        "subbed_in": false,
-        "subbed_out": false,
-        "base_points": 3,
-        "points": 3,
-        "goals": 0,
-        "assists": 0,
-        "minutes": 90,
-        "match_finished": true,
-        "clean_sheet": false,
-        "defensive_contribution": false,
-        "defensive_contribution_count": 3,
-        "opponents": [
-          {
-            "opponent": "LIV",
-            "is_home": false,
-            "team_score": 1,
-            "opponent_score": 2,
-            "finished": true,
-            "difficulty": 4,
-            "kickoff_time": "2026-12-19T17:30:00Z"
-          }
-        ],
-        "bonus": 1,
-        "yellow_card": false,
-        "red_card": false,
-        "own_goals": 0,
-        "goals_conceded": 2,
-        "saves": 0,
-        "xg": 0.07,
-        "xa": 0.42,
-        "xgi": 0.49,
-        "rank": 122,
-        "owner_team_name": null
-      },
-      {
         "name": "N.Williams",
         "position": "DEF",
         "club": "NFO",
@@ -692186,7 +692066,7 @@
         "xg": 0.0,
         "xa": 0.0,
         "xgi": 0.0,
-        "rank": 123,
+        "rank": 122,
         "owner_team_name": null
       },
       {
@@ -692306,7 +692186,7 @@
         "xg": 0.0,
         "xa": 0.0,
         "xgi": 0.0,
-        "rank": 124,
+        "rank": 123,
         "owner_team_name": null
       },
       {
@@ -692388,9 +692268,9 @@
           }
         ],
         "form": 4.4,
-        "season_xg": 2.08,
+        "season_xg": 1.95,
         "season_xa": 1.1,
-        "season_xgi": 3.18,
+        "season_xgi": 3.05,
         "season_minutes": 565,
         "api_rank": null,
         "is_captain": false,
@@ -692423,10 +692303,10 @@
         "own_goals": 0,
         "goals_conceded": 2,
         "saves": 0,
-        "xg": 0.26,
+        "xg": 0.13,
         "xa": 0.17,
-        "xgi": 0.43,
-        "rank": 125,
+        "xgi": 0.3,
+        "rank": 124,
         "owner_team_name": null
       },
       {
@@ -692546,7 +692426,7 @@
         "xg": 0.04,
         "xa": 0.03,
         "xgi": 0.07,
-        "rank": 126,
+        "rank": 125,
         "owner_team_name": null
       },
       {
@@ -692666,7 +692546,7 @@
         "xg": 0.0,
         "xa": 0.03,
         "xgi": 0.03,
-        "rank": 127,
+        "rank": 126,
         "owner_team_name": ":)"
       },
       {
@@ -692786,7 +692666,7 @@
         "xg": 0.0,
         "xa": 0.03,
         "xgi": 0.03,
-        "rank": 128,
+        "rank": 127,
         "owner_team_name": null
       },
       {
@@ -692906,8 +692786,128 @@
         "xg": 0.05,
         "xa": 0.37,
         "xgi": 0.42,
-        "rank": 129,
+        "rank": 128,
         "owner_team_name": "FC Strup"
+      },
+      {
+        "name": "Tonali",
+        "position": "MID",
+        "club": "TOT",
+        "club_id": 19,
+        "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/432422.png",
+        "shirt_color": "#132257",
+        "initials": "TO",
+        "season_points": 44,
+        "next_fixtures": [
+          {
+            "event": 17,
+            "opponent": "BOU",
+            "is_home": true,
+            "team_score": null,
+            "opponent_score": null,
+            "finished": false,
+            "difficulty": 3,
+            "kickoff_time": "2026-12-26T15:00:00Z"
+          },
+          {
+            "event": 18,
+            "opponent": "BHA",
+            "is_home": true,
+            "team_score": null,
+            "opponent_score": null,
+            "finished": false,
+            "difficulty": 4,
+            "kickoff_time": "2026-12-29T19:30:00Z"
+          },
+          {
+            "event": 19,
+            "opponent": "MCI",
+            "is_home": false,
+            "team_score": null,
+            "opponent_score": null,
+            "finished": false,
+            "difficulty": 5,
+            "kickoff_time": "2027-01-03T16:30:00Z"
+          },
+          {
+            "event": 20,
+            "opponent": "FUL",
+            "is_home": false,
+            "team_score": null,
+            "opponent_score": null,
+            "finished": false,
+            "difficulty": 2,
+            "kickoff_time": "2027-01-06T19:30:00Z"
+          },
+          {
+            "event": 21,
+            "opponent": "LEE",
+            "is_home": true,
+            "team_score": null,
+            "opponent_score": null,
+            "finished": false,
+            "difficulty": 3,
+            "kickoff_time": "2027-01-17T16:30:00Z"
+          }
+        ],
+        "recent_scores": [
+          {
+            "event": 13,
+            "points": 4,
+            "opponent_label": "FUL"
+          },
+          {
+            "event": 14,
+            "points": 1,
+            "opponent_label": "ARS"
+          },
+          {
+            "event": 15,
+            "points": 0,
+            "opponent_label": "hul"
+          }
+        ],
+        "form": 1.6,
+        "season_xg": 1.45,
+        "season_xa": 1.97,
+        "season_xgi": 3.41,
+        "season_minutes": 1237,
+        "api_rank": null,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "subbed_in": false,
+        "subbed_out": false,
+        "base_points": 2,
+        "points": 2,
+        "goals": 0,
+        "assists": 0,
+        "minutes": 90,
+        "match_finished": true,
+        "clean_sheet": false,
+        "defensive_contribution": false,
+        "defensive_contribution_count": 3,
+        "opponents": [
+          {
+            "opponent": "LIV",
+            "is_home": false,
+            "team_score": 1,
+            "opponent_score": 2,
+            "finished": true,
+            "difficulty": 4,
+            "kickoff_time": "2026-12-19T17:30:00Z"
+          }
+        ],
+        "bonus": 0,
+        "yellow_card": false,
+        "red_card": false,
+        "own_goals": 0,
+        "goals_conceded": 2,
+        "saves": 0,
+        "xg": 0.07,
+        "xa": 0.42,
+        "xgi": 0.49,
+        "rank": 129,
+        "owner_team_name": null
       },
       {
         "name": "Van de Ven",
@@ -697908,9 +697908,9 @@
           }
         ],
         "form": 2.6,
-        "season_xg": 4.4,
+        "season_xg": 4.39,
         "season_xa": 0.37,
-        "season_xgi": 4.77,
+        "season_xgi": 4.76,
         "season_minutes": 908,
         "api_rank": null,
         "is_captain": false,
@@ -697943,9 +697943,9 @@
         "own_goals": 0,
         "goals_conceded": 2,
         "saves": 0,
-        "xg": 0.66,
+        "xg": 0.65,
         "xa": 0.0,
-        "xgi": 0.66,
+        "xgi": 0.65,
         "rank": 171,
         "owner_team_name": "Clean Machine FC"
       },
@@ -801516,126 +801516,6 @@
         "owner_team_name": null
       },
       {
-        "name": "Tonali",
-        "position": "MID",
-        "club": "TOT",
-        "club_id": 19,
-        "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/432422.png",
-        "shirt_color": "#132257",
-        "initials": "TO",
-        "season_points": 45,
-        "next_fixtures": [
-          {
-            "event": 17,
-            "opponent": "BOU",
-            "is_home": true,
-            "team_score": null,
-            "opponent_score": null,
-            "finished": false,
-            "difficulty": 3,
-            "kickoff_time": "2026-12-26T15:00:00Z"
-          },
-          {
-            "event": 18,
-            "opponent": "BHA",
-            "is_home": true,
-            "team_score": null,
-            "opponent_score": null,
-            "finished": false,
-            "difficulty": 4,
-            "kickoff_time": "2026-12-29T19:30:00Z"
-          },
-          {
-            "event": 19,
-            "opponent": "MCI",
-            "is_home": false,
-            "team_score": null,
-            "opponent_score": null,
-            "finished": false,
-            "difficulty": 5,
-            "kickoff_time": "2027-01-03T16:30:00Z"
-          },
-          {
-            "event": 20,
-            "opponent": "FUL",
-            "is_home": false,
-            "team_score": null,
-            "opponent_score": null,
-            "finished": false,
-            "difficulty": 2,
-            "kickoff_time": "2027-01-06T19:30:00Z"
-          },
-          {
-            "event": 21,
-            "opponent": "LEE",
-            "is_home": true,
-            "team_score": null,
-            "opponent_score": null,
-            "finished": false,
-            "difficulty": 3,
-            "kickoff_time": "2027-01-17T16:30:00Z"
-          }
-        ],
-        "recent_scores": [
-          {
-            "event": 13,
-            "points": 4,
-            "opponent_label": "FUL"
-          },
-          {
-            "event": 14,
-            "points": 1,
-            "opponent_label": "ARS"
-          },
-          {
-            "event": 15,
-            "points": 0,
-            "opponent_label": "hul"
-          }
-        ],
-        "form": 1.6,
-        "season_xg": 1.45,
-        "season_xa": 1.97,
-        "season_xgi": 3.41,
-        "season_minutes": 1237,
-        "api_rank": null,
-        "is_captain": false,
-        "is_vice_captain": false,
-        "subbed_in": false,
-        "subbed_out": false,
-        "base_points": 3,
-        "points": 3,
-        "goals": 0,
-        "assists": 0,
-        "minutes": 90,
-        "match_finished": true,
-        "clean_sheet": false,
-        "defensive_contribution": false,
-        "defensive_contribution_count": 3,
-        "opponents": [
-          {
-            "opponent": "LIV",
-            "is_home": false,
-            "team_score": 1,
-            "opponent_score": 2,
-            "finished": true,
-            "difficulty": 4,
-            "kickoff_time": "2026-12-19T17:30:00Z"
-          }
-        ],
-        "bonus": 1,
-        "yellow_card": false,
-        "red_card": false,
-        "own_goals": 0,
-        "goals_conceded": 2,
-        "saves": 0,
-        "xg": 0.07,
-        "xa": 0.42,
-        "xgi": 0.49,
-        "rank": 52,
-        "owner_team_name": null
-      },
-      {
         "name": "Ndoye",
         "position": "MID",
         "club": "NFO",
@@ -801752,7 +801632,7 @@
         "xg": 0.0,
         "xa": 0.0,
         "xgi": 0.0,
-        "rank": 53,
+        "rank": 52,
         "owner_team_name": null
       },
       {
@@ -801834,9 +801714,9 @@
           }
         ],
         "form": 4.4,
-        "season_xg": 2.08,
+        "season_xg": 1.95,
         "season_xa": 1.1,
-        "season_xgi": 3.18,
+        "season_xgi": 3.05,
         "season_minutes": 565,
         "api_rank": null,
         "is_captain": false,
@@ -801869,10 +801749,10 @@
         "own_goals": 0,
         "goals_conceded": 2,
         "saves": 0,
-        "xg": 0.26,
+        "xg": 0.13,
         "xa": 0.17,
-        "xgi": 0.43,
-        "rank": 54,
+        "xgi": 0.3,
+        "rank": 53,
         "owner_team_name": null
       },
       {
@@ -801992,7 +801872,7 @@
         "xg": 0.0,
         "xa": 0.03,
         "xgi": 0.03,
-        "rank": 55,
+        "rank": 54,
         "owner_team_name": null
       },
       {
@@ -802112,8 +801992,128 @@
         "xg": 0.05,
         "xa": 0.37,
         "xgi": 0.42,
-        "rank": 56,
+        "rank": 55,
         "owner_team_name": "FC Strup"
+      },
+      {
+        "name": "Tonali",
+        "position": "MID",
+        "club": "TOT",
+        "club_id": 19,
+        "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/432422.png",
+        "shirt_color": "#132257",
+        "initials": "TO",
+        "season_points": 44,
+        "next_fixtures": [
+          {
+            "event": 17,
+            "opponent": "BOU",
+            "is_home": true,
+            "team_score": null,
+            "opponent_score": null,
+            "finished": false,
+            "difficulty": 3,
+            "kickoff_time": "2026-12-26T15:00:00Z"
+          },
+          {
+            "event": 18,
+            "opponent": "BHA",
+            "is_home": true,
+            "team_score": null,
+            "opponent_score": null,
+            "finished": false,
+            "difficulty": 4,
+            "kickoff_time": "2026-12-29T19:30:00Z"
+          },
+          {
+            "event": 19,
+            "opponent": "MCI",
+            "is_home": false,
+            "team_score": null,
+            "opponent_score": null,
+            "finished": false,
+            "difficulty": 5,
+            "kickoff_time": "2027-01-03T16:30:00Z"
+          },
+          {
+            "event": 20,
+            "opponent": "FUL",
+            "is_home": false,
+            "team_score": null,
+            "opponent_score": null,
+            "finished": false,
+            "difficulty": 2,
+            "kickoff_time": "2027-01-06T19:30:00Z"
+          },
+          {
+            "event": 21,
+            "opponent": "LEE",
+            "is_home": true,
+            "team_score": null,
+            "opponent_score": null,
+            "finished": false,
+            "difficulty": 3,
+            "kickoff_time": "2027-01-17T16:30:00Z"
+          }
+        ],
+        "recent_scores": [
+          {
+            "event": 13,
+            "points": 4,
+            "opponent_label": "FUL"
+          },
+          {
+            "event": 14,
+            "points": 1,
+            "opponent_label": "ARS"
+          },
+          {
+            "event": 15,
+            "points": 0,
+            "opponent_label": "hul"
+          }
+        ],
+        "form": 1.6,
+        "season_xg": 1.45,
+        "season_xa": 1.97,
+        "season_xgi": 3.41,
+        "season_minutes": 1237,
+        "api_rank": null,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "subbed_in": false,
+        "subbed_out": false,
+        "base_points": 2,
+        "points": 2,
+        "goals": 0,
+        "assists": 0,
+        "minutes": 90,
+        "match_finished": true,
+        "clean_sheet": false,
+        "defensive_contribution": false,
+        "defensive_contribution_count": 3,
+        "opponents": [
+          {
+            "opponent": "LIV",
+            "is_home": false,
+            "team_score": 1,
+            "opponent_score": 2,
+            "finished": true,
+            "difficulty": 4,
+            "kickoff_time": "2026-12-19T17:30:00Z"
+          }
+        ],
+        "bonus": 0,
+        "yellow_card": false,
+        "red_card": false,
+        "own_goals": 0,
+        "goals_conceded": 2,
+        "saves": 0,
+        "xg": 0.07,
+        "xa": 0.42,
+        "xgi": 0.49,
+        "rank": 56,
+        "owner_team_name": null
       },
       {
         "name": "Rayan",
@@ -832316,9 +832316,9 @@
           }
         ],
         "form": 2.6,
-        "season_xg": 8.21,
+        "season_xg": 8.16,
         "season_xa": 0.65,
-        "season_xgi": 8.86,
+        "season_xgi": 8.81,
         "season_minutes": 1229,
         "api_rank": null,
         "is_captain": false,
@@ -832351,9 +832351,9 @@
         "own_goals": 0,
         "goals_conceded": 1,
         "saves": 0,
-        "xg": 0.56,
+        "xg": 0.51,
         "xa": 0.01,
-        "xgi": 0.57,
+        "xgi": 0.52,
         "rank": 5,
         "owner_team_name": "Clean Machine FC"
       },
@@ -833876,9 +833876,9 @@
           }
         ],
         "form": 2.6,
-        "season_xg": 4.4,
+        "season_xg": 4.39,
         "season_xa": 0.37,
-        "season_xgi": 4.77,
+        "season_xgi": 4.76,
         "season_minutes": 908,
         "api_rank": null,
         "is_captain": false,
@@ -833911,9 +833911,9 @@
         "own_goals": 0,
         "goals_conceded": 2,
         "saves": 0,
-        "xg": 0.66,
+        "xg": 0.65,
         "xa": 0.0,
-        "xgi": 0.66,
+        "xgi": 0.65,
         "rank": 18,
         "owner_team_name": "Clean Machine FC"
       },
@@ -850331,7 +850331,7 @@
           "position_ranks": {
             "goals": 38,
             "assists": 5,
-            "bonus": 75,
+            "bonus": 74,
             "clean_sheets": 1,
             "ga": 12,
             "defcon": 12
@@ -852788,9 +852788,9 @@
           "own_goals": 0,
           "goals_conceded": 1,
           "saves": 0,
-          "xg": 0.56,
+          "xg": 0.51,
           "xa": 0.01,
-          "xgi": 0.57,
+          "xgi": 0.52,
           "subbed_out": false,
           "multiplier": 1,
           "points": 2
@@ -852921,9 +852921,9 @@
           "own_goals": 0,
           "goals_conceded": 2,
           "saves": 0,
-          "xg": 0.66,
+          "xg": 0.65,
           "xa": 0.0,
-          "xgi": 0.66,
+          "xgi": 0.65,
           "subbed_in": true,
           "multiplier": 1,
           "points": 2
@@ -857472,7 +857472,7 @@
           "position_ranks": {
             "goals": 38,
             "assists": 25,
-            "bonus": 75,
+            "bonus": 74,
             "clean_sheets": 35,
             "ga": 31,
             "defcon": 137
