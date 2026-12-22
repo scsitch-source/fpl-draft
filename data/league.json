@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T15:35:50.162085+00:00",
+  "generated_at": "2026-12-22T21:00:04.065380+00:00",
   "league": {
     "id": 6038,
     "name": "FPL Draft 26/7",
@@ -19,6 +19,7 @@
       "team_name": "FC Strup",
       "manager_name": "Sam Sitch",
       "score": 63,
+      "computed_score": 63,
       "api_score": 63
     },
     "away": {
@@ -26,6 +27,7 @@
       "team_name": "H\u00f6chengladbach",
       "manager_name": "Will Hocking",
       "score": 33,
+      "computed_score": 33,
       "api_score": 33
     },
     "finished": true,
@@ -242925,6 +242927,7 @@
           "team_name": "FC Strup",
           "manager_name": "Sam Sitch",
           "score": 63,
+          "computed_score": 63,
           "api_score": 63
         },
         "away": {
@@ -242932,6 +242935,7 @@
           "team_name": "H\u00f6chengladbach",
           "manager_name": "Will Hocking",
           "score": 33,
+          "computed_score": 33,
           "api_score": 33
         },
         "finished": true,
@@ -246992,6 +246996,7 @@
           "team_name": "Hakuna Mateta",
           "manager_name": "Ben Scotti",
           "score": 44,
+          "computed_score": 44,
           "api_score": 44
         },
         "away": {
@@ -246999,6 +247004,7 @@
           "team_name": "PFC",
           "manager_name": "Archie Ross",
           "score": 64,
+          "computed_score": 64,
           "api_score": 64
         },
         "finished": true,
@@ -251048,6 +251054,7 @@
           "team_name": "Eki-Tiki",
           "manager_name": "Hugh Chalmers",
           "score": 54,
+          "computed_score": 54,
           "api_score": 54
         },
         "away": {
@@ -251055,6 +251062,7 @@
           "team_name": "Clean Machine FC",
           "manager_name": "Nick Poole",
           "score": 28,
+          "computed_score": 28,
           "api_score": 28
         },
         "finished": true,
@@ -255120,6 +255128,7 @@
           "team_name": ":)",
           "manager_name": "Charlie Spring",
           "score": 36,
+          "computed_score": 36,
           "api_score": 36
         },
         "away": {
@@ -255127,6 +255136,7 @@
           "team_name": "I am chucky kirkez",
           "manager_name": "Eamon Lye",
           "score": 41,
+          "computed_score": 41,
           "api_score": 41
         },
         "finished": true,
@@ -373940,7 +373950,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-07T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -374074,7 +374084,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-06T12:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -374342,7 +374352,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-07T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -374476,7 +374486,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-07T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -374610,7 +374620,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 5,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-07T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -374744,7 +374754,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-07T14:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -374878,7 +374888,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-07T14:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -375146,7 +375156,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-06T12:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -375280,7 +375290,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 5,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-07T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -375422,7 +375432,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-05T20:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -375556,7 +375566,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 5,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-07T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -375824,7 +375834,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-06T17:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -375964,7 +375974,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 5,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-07T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -376109,7 +376119,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-05T20:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -376243,7 +376253,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-07T14:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -376377,7 +376387,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-05T20:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -377058,7 +377068,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-07T14:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -377736,7 +377746,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-06T17:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -377870,7 +377880,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-07T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -378031,7 +378041,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-07T14:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -378165,7 +378175,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-06T12:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -378433,7 +378443,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-07T14:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -378567,7 +378577,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 5,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-07T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -378701,7 +378711,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-06T17:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -378835,7 +378845,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-07T14:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -378969,7 +378979,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-07T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -379114,7 +379124,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-07T14:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -379248,7 +379258,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 5,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-07T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -379518,7 +379528,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-05T20:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -379786,7 +379796,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-07T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -379920,7 +379930,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-06T12:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -380060,7 +380070,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-06T12:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -380194,7 +380204,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-05T20:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -380607,7 +380617,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-06T17:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -380741,7 +380751,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 5,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-07T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -380875,7 +380885,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-07T14:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -381143,7 +381153,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-07T14:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -381283,7 +381293,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-05T20:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -381553,7 +381563,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-07T14:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -381687,7 +381697,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-06T17:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -381821,7 +381831,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-07T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -382395,7 +382405,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-07T14:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -382663,7 +382673,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-07T14:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -382931,7 +382941,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-07T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -383065,7 +383075,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-06T12:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -383199,7 +383209,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-05T20:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -383333,7 +383343,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-06T17:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -383737,7 +383747,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-07T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -384290,7 +384300,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-07T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -384558,7 +384568,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 5,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-07T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -384826,7 +384836,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-07T14:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -384960,7 +384970,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-06T17:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -385094,7 +385104,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-06T17:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -385228,7 +385238,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-07T14:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -385362,7 +385372,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-07T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -385496,7 +385506,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-05T20:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -385772,7 +385782,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-06T17:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -385906,7 +385916,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-07T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -386040,7 +386050,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-07T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -386335,7 +386345,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-07T14:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -386469,7 +386479,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-06T17:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -386603,7 +386613,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-07T14:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -386743,7 +386753,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-06T17:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -386888,7 +386898,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 5,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-07T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -387022,7 +387032,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-07T14:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -387694,7 +387704,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-07T14:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -387828,7 +387838,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-05T20:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -387962,7 +387972,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-05T20:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -388096,7 +388106,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 5,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-07T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -388381,7 +388391,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 5,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-07T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -388515,7 +388525,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-07T14:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -388649,7 +388659,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-07T14:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -388783,7 +388793,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-07T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -388917,7 +388927,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 5,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-07T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -389062,7 +389072,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 5,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-07T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -389196,7 +389206,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-05T20:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -389330,7 +389340,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-06T17:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -389464,7 +389474,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-07T14:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -389614,7 +389624,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-07T14:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -389750,7 +389760,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-06T17:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -389884,7 +389894,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-06T12:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -390152,7 +390162,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-06T15:00:00Z"
+                    "kickoff_time": "2027-02-07T14:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -390315,7 +390325,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -390460,7 +390470,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -390594,7 +390604,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T20:15:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -390728,7 +390738,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-09T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -390862,7 +390872,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-09T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -390996,7 +391006,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-09T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -391130,7 +391140,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -391275,7 +391285,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-09T20:15:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -391409,7 +391419,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T20:15:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -391543,7 +391553,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-09T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -391683,7 +391693,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-09T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -391819,7 +391829,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-09T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -391953,7 +391963,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -392087,7 +392097,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -392221,7 +392231,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-11T20:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -392361,7 +392371,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-09T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -392495,7 +392505,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T20:15:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -392629,7 +392639,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-09T20:15:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -392763,7 +392773,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -392903,7 +392913,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-09T20:15:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -393048,7 +393058,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -393182,7 +393192,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -393316,7 +393326,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-09T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -393450,7 +393460,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-09T20:15:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -393584,7 +393594,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-09T20:15:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -393718,7 +393728,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-09T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -393854,7 +393864,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -393988,7 +393998,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -394122,7 +394132,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -394256,7 +394266,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -394428,7 +394438,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-09T20:15:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -394562,7 +394572,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -394696,7 +394706,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -394830,7 +394840,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T20:15:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -394964,7 +394974,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-11T20:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -395098,7 +395108,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -395243,7 +395253,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -395377,7 +395387,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-09T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -395511,7 +395521,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -395645,7 +395655,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -395795,7 +395805,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T20:15:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -395931,7 +395941,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-09T20:15:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -396065,7 +396075,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T20:15:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -396199,7 +396209,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-09T20:15:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -396333,7 +396343,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -396473,7 +396483,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -396618,7 +396628,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-09T20:15:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -396752,7 +396762,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -396886,7 +396896,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-09T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -397020,7 +397030,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T20:15:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -397154,7 +397164,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-09T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -397288,7 +397298,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-11T20:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -397422,7 +397432,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-11T20:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -397556,7 +397566,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-09T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -397690,7 +397700,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -397824,7 +397834,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -397960,7 +397970,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-09T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -398094,7 +398104,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-11T20:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -398228,7 +398238,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-09T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -398362,7 +398372,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-09T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -398523,7 +398533,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-09T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -398668,7 +398678,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-11T20:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -398802,7 +398812,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -398936,7 +398946,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -399070,7 +399080,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-09T20:15:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -399204,7 +399214,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T20:15:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -399338,7 +399348,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -399472,7 +399482,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -399606,7 +399616,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -399740,7 +399750,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-11T20:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -399874,7 +399884,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-09T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -400016,7 +400026,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-09T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -400150,7 +400160,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -400284,7 +400294,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-11T20:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -400418,7 +400428,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-11T20:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -400558,7 +400568,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T20:15:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -400692,7 +400702,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T20:15:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -400826,7 +400836,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-09T20:15:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -400960,7 +400970,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -401094,7 +401104,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -401228,7 +401238,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-09T20:15:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -401362,7 +401372,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T20:15:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -401496,7 +401506,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-11T20:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -401641,7 +401651,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -401775,7 +401785,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -401909,7 +401919,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -402045,7 +402055,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-09T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -402179,7 +402189,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -402313,7 +402323,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-11T20:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -402447,7 +402457,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-11T20:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -402608,7 +402618,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T20:15:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -402742,7 +402752,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-09T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -402876,7 +402886,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-09T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -403021,7 +403031,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-09T20:15:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -403155,7 +403165,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-09T20:15:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -403289,7 +403299,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -403423,7 +403433,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T20:15:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -403557,7 +403567,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-09T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -403691,7 +403701,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -403831,7 +403841,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -403965,7 +403975,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-09T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -404101,7 +404111,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -404235,7 +404245,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -404369,7 +404379,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-11T20:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -404503,7 +404513,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-09T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -404643,7 +404653,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-11T20:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -404777,7 +404787,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T20:15:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -404911,7 +404921,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -405045,7 +405055,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-11T20:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -405179,7 +405189,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-11T20:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -405313,7 +405323,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -405447,7 +405457,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -405581,7 +405591,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T20:15:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -405715,7 +405725,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-09T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -405849,7 +405859,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T20:15:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -405983,7 +405993,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -406125,7 +406135,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -406259,7 +406269,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-10T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -406393,7 +406403,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-09T19:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -406527,7 +406537,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-02-10T20:00:00Z"
+                    "kickoff_time": "2027-02-09T20:15:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -406690,7 +406700,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-20T17:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -406824,7 +406834,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-22T20:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -406958,7 +406968,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-22T20:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -407092,7 +407102,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 5,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-20T17:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -407226,7 +407236,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-21T14:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -407360,7 +407370,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-21T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -407494,7 +407504,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-20T17:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -407628,7 +407638,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-20T12:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -407773,7 +407783,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 5,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-20T17:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -407907,7 +407917,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-21T14:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -408311,7 +408321,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-21T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -408445,7 +408455,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-20T12:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -408719,7 +408729,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-21T14:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -408998,7 +409008,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-20T17:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -409534,7 +409544,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-21T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -409679,7 +409689,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-22T20:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -409813,7 +409823,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-20T17:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -410625,7 +410635,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-20T12:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -410786,7 +410796,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-21T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -410931,7 +410941,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-22T20:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -411065,7 +411075,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 5,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-20T17:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -411333,7 +411343,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-20T17:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -411601,7 +411611,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-20T12:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -412137,7 +412147,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-21T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -412407,7 +412417,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-20T12:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -412815,7 +412825,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-20T12:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -412949,7 +412959,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-22T20:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -413083,7 +413093,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-21T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -413217,7 +413227,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-20T12:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -413351,7 +413361,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-20T12:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -413485,7 +413495,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-21T14:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -413753,7 +413763,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-20T17:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -414021,7 +414031,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-22T20:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -414155,7 +414165,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-21T14:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -414431,7 +414441,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-21T14:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -414699,7 +414709,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-21T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -414994,7 +415004,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-20T17:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -415128,7 +415138,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-21T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -415402,7 +415412,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-21T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -415547,7 +415557,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-21T14:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -415949,7 +415959,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-22T20:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -416083,7 +416093,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-22T20:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -416755,7 +416765,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-21T14:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -416895,7 +416905,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-22T20:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -417308,7 +417318,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-22T20:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -417442,7 +417452,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-21T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -417576,7 +417586,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-21T14:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -417710,7 +417720,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-20T17:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -417978,7 +417988,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 5,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-20T12:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -418388,7 +418398,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 5,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-20T12:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -418656,7 +418666,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-20T12:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -418962,7 +418972,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-22T20:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -419096,7 +419106,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-21T14:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -419364,7 +419374,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-20T17:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -419498,7 +419508,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-20T12:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -419632,7 +419642,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-21T14:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -419777,7 +419787,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-21T14:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -420329,7 +420339,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-20T17:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -420465,7 +420475,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-21T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -420599,7 +420609,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-22T20:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -420733,7 +420743,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-22T20:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -420867,7 +420877,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 5,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-20T17:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -421152,7 +421162,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-20T12:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -421286,7 +421296,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-21T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -421420,7 +421430,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-21T14:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -421554,7 +421564,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-22T20:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -421688,7 +421698,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-20T17:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -422090,7 +422100,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 5,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-20T17:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -422224,7 +422234,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-20T12:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -422500,7 +422510,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-21T14:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -422768,7 +422778,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-20T12:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -422902,7 +422912,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "kickoff_time": "2027-02-20T12:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -423065,7 +423075,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-27T17:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -423210,7 +423220,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-26T20:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -423344,7 +423354,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-27T12:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -423746,7 +423756,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-28T14:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -424159,7 +424169,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-27T12:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -424433,7 +424443,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-28T14:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -424569,7 +424579,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-28T14:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -424837,7 +424847,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-28T14:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -424971,7 +424981,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-28T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -425256,7 +425266,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-27T17:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -425524,7 +425534,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-27T12:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -425658,7 +425668,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-28T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -425792,7 +425802,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-27T17:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -425937,7 +425947,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-27T17:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -426205,7 +426215,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-28T14:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -426489,7 +426499,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-27T12:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -426625,7 +426635,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-28T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -426759,7 +426769,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-27T17:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -427333,7 +427343,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-28T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -427601,7 +427611,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-27T17:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -427869,7 +427879,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-27T12:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -428003,7 +428013,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-28T14:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -428137,7 +428147,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-28T14:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -428405,7 +428415,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-28T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -428681,7 +428691,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-27T12:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -428815,7 +428825,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-28T14:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -428949,7 +428959,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-28T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -429083,7 +429093,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-28T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -429357,7 +429367,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-27T12:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -429491,7 +429501,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-28T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -429765,7 +429775,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-28T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -429910,7 +429920,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-27T17:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -430850,7 +430860,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-26T20:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -430984,7 +430994,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-26T20:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -431118,7 +431128,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-27T17:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -431279,7 +431289,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-27T17:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -431826,7 +431836,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-28T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -431960,7 +431970,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-27T17:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -432094,7 +432104,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-27T12:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -432362,7 +432372,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-26T20:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -432502,7 +432512,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-26T20:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -432772,7 +432782,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-26T20:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -432906,7 +432916,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-28T14:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -433040,7 +433050,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-28T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -433861,7 +433871,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-27T12:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -434129,7 +434139,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-28T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -434531,7 +434541,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-28T14:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -434935,7 +434945,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-28T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -435364,7 +435374,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-28T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -435498,7 +435508,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-27T17:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -435766,7 +435776,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-28T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -435900,7 +435910,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-28T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -436034,7 +436044,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-27T17:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -436302,7 +436312,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-27T12:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -436570,7 +436580,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-27T17:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -436704,7 +436714,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-27T17:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -436846,7 +436856,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 2,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-26T20:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -436980,7 +436990,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-27T17:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -437248,7 +437258,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-28T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -437388,7 +437398,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-27T12:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -437522,7 +437532,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-27T17:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -437924,7 +437934,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-27T17:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -438058,7 +438068,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-28T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -438192,7 +438202,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-27T12:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -438326,7 +438336,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-28T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -438605,7 +438615,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-27T17:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -439143,7 +439153,7 @@
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "kickoff_time": "2027-02-28T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -664731,26 +664741,48 @@
       ]
     },
     "24": {
-      "ARS": [
+      "LEE": [
         {
-          "opponent": "LIV",
+          "opponent": "BOU",
           "is_home": true,
           "team_score": null,
           "opponent_score": null,
           "finished": false,
-          "difficulty": 4,
-          "kickoff_time": "2027-02-06T15:00:00Z"
+          "difficulty": 3,
+          "kickoff_time": "2027-02-05T20:00:00Z"
         }
       ],
-      "LIV": [
+      "BOU": [
         {
-          "opponent": "ARS",
+          "opponent": "LEE",
           "is_home": false,
           "team_score": null,
           "opponent_score": null,
           "finished": false,
-          "difficulty": 5,
-          "kickoff_time": "2027-02-06T15:00:00Z"
+          "difficulty": 4,
+          "kickoff_time": "2027-02-05T20:00:00Z"
+        }
+      ],
+      "IPS": [
+        {
+          "opponent": "TOT",
+          "is_home": true,
+          "team_score": null,
+          "opponent_score": null,
+          "finished": false,
+          "difficulty": 3,
+          "kickoff_time": "2027-02-06T12:30:00Z"
+        }
+      ],
+      "TOT": [
+        {
+          "opponent": "IPS",
+          "is_home": false,
+          "team_score": null,
+          "opponent_score": null,
+          "finished": false,
+          "difficulty": 2,
+          "kickoff_time": "2027-02-06T12:30:00Z"
         }
       ],
       "BHA": [
@@ -664797,116 +664829,6 @@
           "kickoff_time": "2027-02-06T15:00:00Z"
         }
       ],
-      "EVE": [
-        {
-          "opponent": "NEW",
-          "is_home": true,
-          "team_score": null,
-          "opponent_score": null,
-          "finished": false,
-          "difficulty": 3,
-          "kickoff_time": "2027-02-06T15:00:00Z"
-        }
-      ],
-      "NEW": [
-        {
-          "opponent": "EVE",
-          "is_home": false,
-          "team_score": null,
-          "opponent_score": null,
-          "finished": false,
-          "difficulty": 3,
-          "kickoff_time": "2027-02-06T15:00:00Z"
-        }
-      ],
-      "FUL": [
-        {
-          "opponent": "MCI",
-          "is_home": true,
-          "team_score": null,
-          "opponent_score": null,
-          "finished": false,
-          "difficulty": 4,
-          "kickoff_time": "2027-02-06T15:00:00Z"
-        }
-      ],
-      "MCI": [
-        {
-          "opponent": "FUL",
-          "is_home": false,
-          "team_score": null,
-          "opponent_score": null,
-          "finished": false,
-          "difficulty": 2,
-          "kickoff_time": "2027-02-06T15:00:00Z"
-        }
-      ],
-      "IPS": [
-        {
-          "opponent": "TOT",
-          "is_home": true,
-          "team_score": null,
-          "opponent_score": null,
-          "finished": false,
-          "difficulty": 3,
-          "kickoff_time": "2027-02-06T15:00:00Z"
-        }
-      ],
-      "TOT": [
-        {
-          "opponent": "IPS",
-          "is_home": false,
-          "team_score": null,
-          "opponent_score": null,
-          "finished": false,
-          "difficulty": 2,
-          "kickoff_time": "2027-02-06T15:00:00Z"
-        }
-      ],
-      "LEE": [
-        {
-          "opponent": "BOU",
-          "is_home": true,
-          "team_score": null,
-          "opponent_score": null,
-          "finished": false,
-          "difficulty": 3,
-          "kickoff_time": "2027-02-06T15:00:00Z"
-        }
-      ],
-      "BOU": [
-        {
-          "opponent": "LEE",
-          "is_home": false,
-          "team_score": null,
-          "opponent_score": null,
-          "finished": false,
-          "difficulty": 4,
-          "kickoff_time": "2027-02-06T15:00:00Z"
-        }
-      ],
-      "MUN": [
-        {
-          "opponent": "CHE",
-          "is_home": true,
-          "team_score": null,
-          "opponent_score": null,
-          "finished": false,
-          "difficulty": 3,
-          "kickoff_time": "2027-02-06T15:00:00Z"
-        }
-      ],
-      "CHE": [
-        {
-          "opponent": "MUN",
-          "is_home": false,
-          "team_score": null,
-          "opponent_score": null,
-          "finished": false,
-          "difficulty": 3,
-          "kickoff_time": "2027-02-06T15:00:00Z"
-        }
-      ],
       "NFO": [
         {
           "opponent": "BRE",
@@ -664949,6 +664871,94 @@
           "finished": false,
           "difficulty": 3,
           "kickoff_time": "2027-02-06T15:00:00Z"
+        }
+      ],
+      "MUN": [
+        {
+          "opponent": "CHE",
+          "is_home": true,
+          "team_score": null,
+          "opponent_score": null,
+          "finished": false,
+          "difficulty": 3,
+          "kickoff_time": "2027-02-06T17:30:00Z"
+        }
+      ],
+      "CHE": [
+        {
+          "opponent": "MUN",
+          "is_home": false,
+          "team_score": null,
+          "opponent_score": null,
+          "finished": false,
+          "difficulty": 3,
+          "kickoff_time": "2027-02-06T17:30:00Z"
+        }
+      ],
+      "EVE": [
+        {
+          "opponent": "NEW",
+          "is_home": true,
+          "team_score": null,
+          "opponent_score": null,
+          "finished": false,
+          "difficulty": 3,
+          "kickoff_time": "2027-02-07T14:00:00Z"
+        }
+      ],
+      "NEW": [
+        {
+          "opponent": "EVE",
+          "is_home": false,
+          "team_score": null,
+          "opponent_score": null,
+          "finished": false,
+          "difficulty": 3,
+          "kickoff_time": "2027-02-07T14:00:00Z"
+        }
+      ],
+      "FUL": [
+        {
+          "opponent": "MCI",
+          "is_home": true,
+          "team_score": null,
+          "opponent_score": null,
+          "finished": false,
+          "difficulty": 4,
+          "kickoff_time": "2027-02-07T14:00:00Z"
+        }
+      ],
+      "MCI": [
+        {
+          "opponent": "FUL",
+          "is_home": false,
+          "team_score": null,
+          "opponent_score": null,
+          "finished": false,
+          "difficulty": 2,
+          "kickoff_time": "2027-02-07T14:00:00Z"
+        }
+      ],
+      "ARS": [
+        {
+          "opponent": "LIV",
+          "is_home": true,
+          "team_score": null,
+          "opponent_score": null,
+          "finished": false,
+          "difficulty": 4,
+          "kickoff_time": "2027-02-07T16:30:00Z"
+        }
+      ],
+      "LIV": [
+        {
+          "opponent": "ARS",
+          "is_home": false,
+          "team_score": null,
+          "opponent_score": null,
+          "finished": false,
+          "difficulty": 5,
+          "kickoff_time": "2027-02-07T16:30:00Z"
         }
       ]
     },
@@ -664961,7 +664971,7 @@
           "opponent_score": null,
           "finished": false,
           "difficulty": 3,
-          "kickoff_time": "2027-02-10T20:00:00Z"
+          "kickoff_time": "2027-02-09T19:30:00Z"
         }
       ],
       "BOU": [
@@ -664972,29 +664982,7 @@
           "opponent_score": null,
           "finished": false,
           "difficulty": 3,
-          "kickoff_time": "2027-02-10T20:00:00Z"
-        }
-      ],
-      "COV": [
-        {
-          "opponent": "LIV",
-          "is_home": true,
-          "team_score": null,
-          "opponent_score": null,
-          "finished": false,
-          "difficulty": 4,
-          "kickoff_time": "2027-02-10T20:00:00Z"
-        }
-      ],
-      "LIV": [
-        {
-          "opponent": "COV",
-          "is_home": false,
-          "team_score": null,
-          "opponent_score": null,
-          "finished": false,
-          "difficulty": 2,
-          "kickoff_time": "2027-02-10T20:00:00Z"
+          "kickoff_time": "2027-02-09T19:30:00Z"
         }
       ],
       "CRY": [
@@ -665005,7 +664993,7 @@
           "opponent_score": null,
           "finished": false,
           "difficulty": 3,
-          "kickoff_time": "2027-02-10T20:00:00Z"
+          "kickoff_time": "2027-02-09T19:30:00Z"
         }
       ],
       "BRE": [
@@ -665016,51 +665004,7 @@
           "opponent_score": null,
           "finished": false,
           "difficulty": 2,
-          "kickoff_time": "2027-02-10T20:00:00Z"
-        }
-      ],
-      "EVE": [
-        {
-          "opponent": "LEE",
-          "is_home": true,
-          "team_score": null,
-          "opponent_score": null,
-          "finished": false,
-          "difficulty": 3,
-          "kickoff_time": "2027-02-10T20:00:00Z"
-        }
-      ],
-      "LEE": [
-        {
-          "opponent": "EVE",
-          "is_home": false,
-          "team_score": null,
-          "opponent_score": null,
-          "finished": false,
-          "difficulty": 3,
-          "kickoff_time": "2027-02-10T20:00:00Z"
-        }
-      ],
-      "FUL": [
-        {
-          "opponent": "NFO",
-          "is_home": true,
-          "team_score": null,
-          "opponent_score": null,
-          "finished": false,
-          "difficulty": 2,
-          "kickoff_time": "2027-02-10T20:00:00Z"
-        }
-      ],
-      "NFO": [
-        {
-          "opponent": "FUL",
-          "is_home": false,
-          "team_score": null,
-          "opponent_score": null,
-          "finished": false,
-          "difficulty": 2,
-          "kickoff_time": "2027-02-10T20:00:00Z"
+          "kickoff_time": "2027-02-09T19:30:00Z"
         }
       ],
       "HUL": [
@@ -665071,7 +665015,7 @@
           "opponent_score": null,
           "finished": false,
           "difficulty": 2,
-          "kickoff_time": "2027-02-10T20:00:00Z"
+          "kickoff_time": "2027-02-09T19:30:00Z"
         }
       ],
       "SUN": [
@@ -665082,29 +665026,7 @@
           "opponent_score": null,
           "finished": false,
           "difficulty": 3,
-          "kickoff_time": "2027-02-10T20:00:00Z"
-        }
-      ],
-      "IPS": [
-        {
-          "opponent": "ARS",
-          "is_home": true,
-          "team_score": null,
-          "opponent_score": null,
-          "finished": false,
-          "difficulty": 4,
-          "kickoff_time": "2027-02-10T20:00:00Z"
-        }
-      ],
-      "ARS": [
-        {
-          "opponent": "IPS",
-          "is_home": false,
-          "team_score": null,
-          "opponent_score": null,
-          "finished": false,
-          "difficulty": 2,
-          "kickoff_time": "2027-02-10T20:00:00Z"
+          "kickoff_time": "2027-02-09T19:30:00Z"
         }
       ],
       "MUN": [
@@ -665115,7 +665037,7 @@
           "opponent_score": null,
           "finished": false,
           "difficulty": 4,
-          "kickoff_time": "2027-02-10T20:00:00Z"
+          "kickoff_time": "2027-02-09T20:15:00Z"
         }
       ],
       "BHA": [
@@ -665126,7 +665048,73 @@
           "opponent_score": null,
           "finished": false,
           "difficulty": 3,
-          "kickoff_time": "2027-02-10T20:00:00Z"
+          "kickoff_time": "2027-02-09T20:15:00Z"
+        }
+      ],
+      "COV": [
+        {
+          "opponent": "LIV",
+          "is_home": true,
+          "team_score": null,
+          "opponent_score": null,
+          "finished": false,
+          "difficulty": 4,
+          "kickoff_time": "2027-02-10T19:30:00Z"
+        }
+      ],
+      "LIV": [
+        {
+          "opponent": "COV",
+          "is_home": false,
+          "team_score": null,
+          "opponent_score": null,
+          "finished": false,
+          "difficulty": 2,
+          "kickoff_time": "2027-02-10T19:30:00Z"
+        }
+      ],
+      "EVE": [
+        {
+          "opponent": "LEE",
+          "is_home": true,
+          "team_score": null,
+          "opponent_score": null,
+          "finished": false,
+          "difficulty": 3,
+          "kickoff_time": "2027-02-10T19:30:00Z"
+        }
+      ],
+      "LEE": [
+        {
+          "opponent": "EVE",
+          "is_home": false,
+          "team_score": null,
+          "opponent_score": null,
+          "finished": false,
+          "difficulty": 3,
+          "kickoff_time": "2027-02-10T19:30:00Z"
+        }
+      ],
+      "FUL": [
+        {
+          "opponent": "NFO",
+          "is_home": true,
+          "team_score": null,
+          "opponent_score": null,
+          "finished": false,
+          "difficulty": 2,
+          "kickoff_time": "2027-02-10T19:30:00Z"
+        }
+      ],
+      "NFO": [
+        {
+          "opponent": "FUL",
+          "is_home": false,
+          "team_score": null,
+          "opponent_score": null,
+          "finished": false,
+          "difficulty": 2,
+          "kickoff_time": "2027-02-10T19:30:00Z"
         }
       ],
       "NEW": [
@@ -665137,7 +665125,7 @@
           "opponent_score": null,
           "finished": false,
           "difficulty": 3,
-          "kickoff_time": "2027-02-10T20:00:00Z"
+          "kickoff_time": "2027-02-10T19:30:00Z"
         }
       ],
       "CHE": [
@@ -665148,7 +665136,7 @@
           "opponent_score": null,
           "finished": false,
           "difficulty": 3,
-          "kickoff_time": "2027-02-10T20:00:00Z"
+          "kickoff_time": "2027-02-10T19:30:00Z"
         }
       ],
       "TOT": [
@@ -665159,7 +665147,7 @@
           "opponent_score": null,
           "finished": false,
           "difficulty": 4,
-          "kickoff_time": "2027-02-10T20:00:00Z"
+          "kickoff_time": "2027-02-10T20:15:00Z"
         }
       ],
       "MCI": [
@@ -665170,7 +665158,29 @@
           "opponent_score": null,
           "finished": false,
           "difficulty": 3,
-          "kickoff_time": "2027-02-10T20:00:00Z"
+          "kickoff_time": "2027-02-10T20:15:00Z"
+        }
+      ],
+      "IPS": [
+        {
+          "opponent": "ARS",
+          "is_home": true,
+          "team_score": null,
+          "opponent_score": null,
+          "finished": false,
+          "difficulty": 4,
+          "kickoff_time": "2027-02-11T20:00:00Z"
+        }
+      ],
+      "ARS": [
+        {
+          "opponent": "IPS",
+          "is_home": false,
+          "team_score": null,
+          "opponent_score": null,
+          "finished": false,
+          "difficulty": 2,
+          "kickoff_time": "2027-02-11T20:00:00Z"
         }
       ]
     },
@@ -665183,7 +665193,7 @@
           "opponent_score": null,
           "finished": false,
           "difficulty": 2,
-          "kickoff_time": "2027-02-20T15:00:00Z"
+          "kickoff_time": "2027-02-20T12:30:00Z"
         }
       ],
       "FUL": [
@@ -665194,7 +665204,7 @@
           "opponent_score": null,
           "finished": false,
           "difficulty": 5,
-          "kickoff_time": "2027-02-20T15:00:00Z"
+          "kickoff_time": "2027-02-20T12:30:00Z"
         }
       ],
       "BOU": [
@@ -665233,28 +665243,6 @@
       "COV": [
         {
           "opponent": "BRE",
-          "is_home": false,
-          "team_score": null,
-          "opponent_score": null,
-          "finished": false,
-          "difficulty": 4,
-          "kickoff_time": "2027-02-20T15:00:00Z"
-        }
-      ],
-      "BHA": [
-        {
-          "opponent": "TOT",
-          "is_home": true,
-          "team_score": null,
-          "opponent_score": null,
-          "finished": false,
-          "difficulty": 3,
-          "kickoff_time": "2027-02-20T15:00:00Z"
-        }
-      ],
-      "TOT": [
-        {
-          "opponent": "BHA",
           "is_home": false,
           "team_score": null,
           "opponent_score": null,
@@ -665307,9 +665295,9 @@
           "kickoff_time": "2027-02-20T15:00:00Z"
         }
       ],
-      "LIV": [
+      "SUN": [
         {
-          "opponent": "HUL",
+          "opponent": "EVE",
           "is_home": true,
           "team_score": null,
           "opponent_score": null,
@@ -665318,14 +665306,14 @@
           "kickoff_time": "2027-02-20T15:00:00Z"
         }
       ],
-      "HUL": [
+      "EVE": [
         {
-          "opponent": "LIV",
+          "opponent": "SUN",
           "is_home": false,
           "team_score": null,
           "opponent_score": null,
           "finished": false,
-          "difficulty": 4,
+          "difficulty": 3,
           "kickoff_time": "2027-02-20T15:00:00Z"
         }
       ],
@@ -665337,7 +665325,7 @@
           "opponent_score": null,
           "finished": false,
           "difficulty": 3,
-          "kickoff_time": "2027-02-20T15:00:00Z"
+          "kickoff_time": "2027-02-20T17:30:00Z"
         }
       ],
       "NEW": [
@@ -665348,7 +665336,29 @@
           "opponent_score": null,
           "finished": false,
           "difficulty": 5,
-          "kickoff_time": "2027-02-20T15:00:00Z"
+          "kickoff_time": "2027-02-20T17:30:00Z"
+        }
+      ],
+      "LIV": [
+        {
+          "opponent": "HUL",
+          "is_home": true,
+          "team_score": null,
+          "opponent_score": null,
+          "finished": false,
+          "difficulty": 3,
+          "kickoff_time": "2027-02-21T14:00:00Z"
+        }
+      ],
+      "HUL": [
+        {
+          "opponent": "LIV",
+          "is_home": false,
+          "team_score": null,
+          "opponent_score": null,
+          "finished": false,
+          "difficulty": 4,
+          "kickoff_time": "2027-02-21T14:00:00Z"
         }
       ],
       "NFO": [
@@ -665359,7 +665369,7 @@
           "opponent_score": null,
           "finished": false,
           "difficulty": 2,
-          "kickoff_time": "2027-02-20T15:00:00Z"
+          "kickoff_time": "2027-02-21T16:30:00Z"
         }
       ],
       "MUN": [
@@ -665370,121 +665380,33 @@
           "opponent_score": null,
           "finished": false,
           "difficulty": 3,
-          "kickoff_time": "2027-02-20T15:00:00Z"
+          "kickoff_time": "2027-02-21T16:30:00Z"
         }
       ],
-      "SUN": [
+      "BHA": [
         {
-          "opponent": "EVE",
+          "opponent": "TOT",
           "is_home": true,
           "team_score": null,
           "opponent_score": null,
           "finished": false,
           "difficulty": 3,
-          "kickoff_time": "2027-02-20T15:00:00Z"
+          "kickoff_time": "2027-02-22T20:00:00Z"
         }
       ],
-      "EVE": [
+      "TOT": [
         {
-          "opponent": "SUN",
+          "opponent": "BHA",
           "is_home": false,
           "team_score": null,
           "opponent_score": null,
           "finished": false,
-          "difficulty": 3,
-          "kickoff_time": "2027-02-20T15:00:00Z"
+          "difficulty": 4,
+          "kickoff_time": "2027-02-22T20:00:00Z"
         }
       ]
     },
     "27": {
-      "AVL": [
-        {
-          "opponent": "CHE",
-          "is_home": true,
-          "team_score": null,
-          "opponent_score": null,
-          "finished": false,
-          "difficulty": 3,
-          "kickoff_time": "2027-02-27T15:00:00Z"
-        }
-      ],
-      "CHE": [
-        {
-          "opponent": "AVL",
-          "is_home": false,
-          "team_score": null,
-          "opponent_score": null,
-          "finished": false,
-          "difficulty": 3,
-          "kickoff_time": "2027-02-27T15:00:00Z"
-        }
-      ],
-      "COV": [
-        {
-          "opponent": "BOU",
-          "is_home": true,
-          "team_score": null,
-          "opponent_score": null,
-          "finished": false,
-          "difficulty": 3,
-          "kickoff_time": "2027-02-27T15:00:00Z"
-        }
-      ],
-      "BOU": [
-        {
-          "opponent": "COV",
-          "is_home": false,
-          "team_score": null,
-          "opponent_score": null,
-          "finished": false,
-          "difficulty": 2,
-          "kickoff_time": "2027-02-27T15:00:00Z"
-        }
-      ],
-      "CRY": [
-        {
-          "opponent": "SUN",
-          "is_home": true,
-          "team_score": null,
-          "opponent_score": null,
-          "finished": false,
-          "difficulty": 2,
-          "kickoff_time": "2027-02-27T15:00:00Z"
-        }
-      ],
-      "SUN": [
-        {
-          "opponent": "CRY",
-          "is_home": false,
-          "team_score": null,
-          "opponent_score": null,
-          "finished": false,
-          "difficulty": 2,
-          "kickoff_time": "2027-02-27T15:00:00Z"
-        }
-      ],
-      "EVE": [
-        {
-          "opponent": "NFO",
-          "is_home": true,
-          "team_score": null,
-          "opponent_score": null,
-          "finished": false,
-          "difficulty": 2,
-          "kickoff_time": "2027-02-27T15:00:00Z"
-        }
-      ],
-      "NFO": [
-        {
-          "opponent": "EVE",
-          "is_home": false,
-          "team_score": null,
-          "opponent_score": null,
-          "finished": false,
-          "difficulty": 3,
-          "kickoff_time": "2027-02-27T15:00:00Z"
-        }
-      ],
       "FUL": [
         {
           "opponent": "LEE",
@@ -665493,7 +665415,7 @@
           "opponent_score": null,
           "finished": false,
           "difficulty": 3,
-          "kickoff_time": "2027-02-27T15:00:00Z"
+          "kickoff_time": "2027-02-26T20:00:00Z"
         }
       ],
       "LEE": [
@@ -665504,7 +665426,7 @@
           "opponent_score": null,
           "finished": false,
           "difficulty": 2,
-          "kickoff_time": "2027-02-27T15:00:00Z"
+          "kickoff_time": "2027-02-26T20:00:00Z"
         }
       ],
       "HUL": [
@@ -665515,12 +665437,78 @@
           "opponent_score": null,
           "finished": false,
           "difficulty": 4,
-          "kickoff_time": "2027-02-27T15:00:00Z"
+          "kickoff_time": "2027-02-27T12:30:00Z"
         }
       ],
       "MCI": [
         {
           "opponent": "HUL",
+          "is_home": false,
+          "team_score": null,
+          "opponent_score": null,
+          "finished": false,
+          "difficulty": 3,
+          "kickoff_time": "2027-02-27T12:30:00Z"
+        }
+      ],
+      "COV": [
+        {
+          "opponent": "BOU",
+          "is_home": true,
+          "team_score": null,
+          "opponent_score": null,
+          "finished": false,
+          "difficulty": 3,
+          "kickoff_time": "2027-02-27T15:00:00Z"
+        }
+      ],
+      "BOU": [
+        {
+          "opponent": "COV",
+          "is_home": false,
+          "team_score": null,
+          "opponent_score": null,
+          "finished": false,
+          "difficulty": 2,
+          "kickoff_time": "2027-02-27T15:00:00Z"
+        }
+      ],
+      "CRY": [
+        {
+          "opponent": "SUN",
+          "is_home": true,
+          "team_score": null,
+          "opponent_score": null,
+          "finished": false,
+          "difficulty": 2,
+          "kickoff_time": "2027-02-27T15:00:00Z"
+        }
+      ],
+      "SUN": [
+        {
+          "opponent": "CRY",
+          "is_home": false,
+          "team_score": null,
+          "opponent_score": null,
+          "finished": false,
+          "difficulty": 2,
+          "kickoff_time": "2027-02-27T15:00:00Z"
+        }
+      ],
+      "EVE": [
+        {
+          "opponent": "NFO",
+          "is_home": true,
+          "team_score": null,
+          "opponent_score": null,
+          "finished": false,
+          "difficulty": 2,
+          "kickoff_time": "2027-02-27T15:00:00Z"
+        }
+      ],
+      "NFO": [
+        {
+          "opponent": "EVE",
           "is_home": false,
           "team_score": null,
           "opponent_score": null,
@@ -665548,28 +665536,6 @@
           "opponent_score": null,
           "finished": false,
           "difficulty": 2,
-          "kickoff_time": "2027-02-27T15:00:00Z"
-        }
-      ],
-      "MUN": [
-        {
-          "opponent": "ARS",
-          "is_home": true,
-          "team_score": null,
-          "opponent_score": null,
-          "finished": false,
-          "difficulty": 4,
-          "kickoff_time": "2027-02-27T15:00:00Z"
-        }
-      ],
-      "ARS": [
-        {
-          "opponent": "MUN",
-          "is_home": false,
-          "team_score": null,
-          "opponent_score": null,
-          "finished": false,
-          "difficulty": 3,
           "kickoff_time": "2027-02-27T15:00:00Z"
         }
       ],
@@ -665603,7 +665569,7 @@
           "opponent_score": null,
           "finished": false,
           "difficulty": 4,
-          "kickoff_time": "2027-02-27T15:00:00Z"
+          "kickoff_time": "2027-02-27T17:30:00Z"
         }
       ],
       "LIV": [
@@ -665614,7 +665580,51 @@
           "opponent_score": null,
           "finished": false,
           "difficulty": 3,
-          "kickoff_time": "2027-02-27T15:00:00Z"
+          "kickoff_time": "2027-02-27T17:30:00Z"
+        }
+      ],
+      "AVL": [
+        {
+          "opponent": "CHE",
+          "is_home": true,
+          "team_score": null,
+          "opponent_score": null,
+          "finished": false,
+          "difficulty": 3,
+          "kickoff_time": "2027-02-28T14:00:00Z"
+        }
+      ],
+      "CHE": [
+        {
+          "opponent": "AVL",
+          "is_home": false,
+          "team_score": null,
+          "opponent_score": null,
+          "finished": false,
+          "difficulty": 3,
+          "kickoff_time": "2027-02-28T14:00:00Z"
+        }
+      ],
+      "MUN": [
+        {
+          "opponent": "ARS",
+          "is_home": true,
+          "team_score": null,
+          "opponent_score": null,
+          "finished": false,
+          "difficulty": 4,
+          "kickoff_time": "2027-02-28T16:30:00Z"
+        }
+      ],
+      "ARS": [
+        {
+          "opponent": "MUN",
+          "is_home": false,
+          "team_score": null,
+          "opponent_score": null,
+          "finished": false,
+          "difficulty": 3,
+          "kickoff_time": "2027-02-28T16:30:00Z"
         }
       ]
     },
@@ -670410,14 +670420,24 @@
     ],
     "24": [
       {
-        "home": "ARS",
-        "away": "LIV",
+        "home": "LEE",
+        "away": "BOU",
         "home_score": null,
         "away_score": null,
-        "kickoff_time": "2027-02-06T15:00:00Z",
+        "kickoff_time": "2027-02-05T20:00:00Z",
         "finished": false,
-        "home_difficulty": 4,
-        "away_difficulty": 5
+        "home_difficulty": 3,
+        "away_difficulty": 4
+      },
+      {
+        "home": "IPS",
+        "away": "TOT",
+        "home_score": null,
+        "away_score": null,
+        "kickoff_time": "2027-02-06T12:30:00Z",
+        "finished": false,
+        "home_difficulty": 3,
+        "away_difficulty": 2
       },
       {
         "home": "BHA",
@@ -670440,56 +670460,6 @@
         "away_difficulty": 2
       },
       {
-        "home": "EVE",
-        "away": "NEW",
-        "home_score": null,
-        "away_score": null,
-        "kickoff_time": "2027-02-06T15:00:00Z",
-        "finished": false,
-        "home_difficulty": 3,
-        "away_difficulty": 3
-      },
-      {
-        "home": "FUL",
-        "away": "MCI",
-        "home_score": null,
-        "away_score": null,
-        "kickoff_time": "2027-02-06T15:00:00Z",
-        "finished": false,
-        "home_difficulty": 4,
-        "away_difficulty": 2
-      },
-      {
-        "home": "IPS",
-        "away": "TOT",
-        "home_score": null,
-        "away_score": null,
-        "kickoff_time": "2027-02-06T15:00:00Z",
-        "finished": false,
-        "home_difficulty": 3,
-        "away_difficulty": 2
-      },
-      {
-        "home": "LEE",
-        "away": "BOU",
-        "home_score": null,
-        "away_score": null,
-        "kickoff_time": "2027-02-06T15:00:00Z",
-        "finished": false,
-        "home_difficulty": 3,
-        "away_difficulty": 4
-      },
-      {
-        "home": "MUN",
-        "away": "CHE",
-        "home_score": null,
-        "away_score": null,
-        "kickoff_time": "2027-02-06T15:00:00Z",
-        "finished": false,
-        "home_difficulty": 3,
-        "away_difficulty": 3
-      },
-      {
         "home": "NFO",
         "away": "BRE",
         "home_score": null,
@@ -670508,6 +670478,46 @@
         "finished": false,
         "home_difficulty": 3,
         "away_difficulty": 3
+      },
+      {
+        "home": "MUN",
+        "away": "CHE",
+        "home_score": null,
+        "away_score": null,
+        "kickoff_time": "2027-02-06T17:30:00Z",
+        "finished": false,
+        "home_difficulty": 3,
+        "away_difficulty": 3
+      },
+      {
+        "home": "EVE",
+        "away": "NEW",
+        "home_score": null,
+        "away_score": null,
+        "kickoff_time": "2027-02-07T14:00:00Z",
+        "finished": false,
+        "home_difficulty": 3,
+        "away_difficulty": 3
+      },
+      {
+        "home": "FUL",
+        "away": "MCI",
+        "home_score": null,
+        "away_score": null,
+        "kickoff_time": "2027-02-07T14:00:00Z",
+        "finished": false,
+        "home_difficulty": 4,
+        "away_difficulty": 2
+      },
+      {
+        "home": "ARS",
+        "away": "LIV",
+        "home_score": null,
+        "away_score": null,
+        "kickoff_time": "2027-02-07T16:30:00Z",
+        "finished": false,
+        "home_difficulty": 4,
+        "away_difficulty": 5
       }
     ],
     "25": [
@@ -670516,9 +670526,39 @@
         "away": "BOU",
         "home_score": null,
         "away_score": null,
-        "kickoff_time": "2027-02-10T20:00:00Z",
+        "kickoff_time": "2027-02-09T19:30:00Z",
         "finished": false,
         "home_difficulty": 3,
+        "away_difficulty": 3
+      },
+      {
+        "home": "CRY",
+        "away": "BRE",
+        "home_score": null,
+        "away_score": null,
+        "kickoff_time": "2027-02-09T19:30:00Z",
+        "finished": false,
+        "home_difficulty": 3,
+        "away_difficulty": 2
+      },
+      {
+        "home": "HUL",
+        "away": "SUN",
+        "home_score": null,
+        "away_score": null,
+        "kickoff_time": "2027-02-09T19:30:00Z",
+        "finished": false,
+        "home_difficulty": 2,
+        "away_difficulty": 3
+      },
+      {
+        "home": "MUN",
+        "away": "BHA",
+        "home_score": null,
+        "away_score": null,
+        "kickoff_time": "2027-02-09T20:15:00Z",
+        "finished": false,
+        "home_difficulty": 4,
         "away_difficulty": 3
       },
       {
@@ -670526,19 +670566,9 @@
         "away": "LIV",
         "home_score": null,
         "away_score": null,
-        "kickoff_time": "2027-02-10T20:00:00Z",
+        "kickoff_time": "2027-02-10T19:30:00Z",
         "finished": false,
         "home_difficulty": 4,
-        "away_difficulty": 2
-      },
-      {
-        "home": "CRY",
-        "away": "BRE",
-        "home_score": null,
-        "away_score": null,
-        "kickoff_time": "2027-02-10T20:00:00Z",
-        "finished": false,
-        "home_difficulty": 3,
         "away_difficulty": 2
       },
       {
@@ -670546,7 +670576,7 @@
         "away": "LEE",
         "home_score": null,
         "away_score": null,
-        "kickoff_time": "2027-02-10T20:00:00Z",
+        "kickoff_time": "2027-02-10T19:30:00Z",
         "finished": false,
         "home_difficulty": 3,
         "away_difficulty": 3
@@ -670556,47 +670586,17 @@
         "away": "NFO",
         "home_score": null,
         "away_score": null,
-        "kickoff_time": "2027-02-10T20:00:00Z",
+        "kickoff_time": "2027-02-10T19:30:00Z",
         "finished": false,
         "home_difficulty": 2,
         "away_difficulty": 2
-      },
-      {
-        "home": "HUL",
-        "away": "SUN",
-        "home_score": null,
-        "away_score": null,
-        "kickoff_time": "2027-02-10T20:00:00Z",
-        "finished": false,
-        "home_difficulty": 2,
-        "away_difficulty": 3
-      },
-      {
-        "home": "IPS",
-        "away": "ARS",
-        "home_score": null,
-        "away_score": null,
-        "kickoff_time": "2027-02-10T20:00:00Z",
-        "finished": false,
-        "home_difficulty": 4,
-        "away_difficulty": 2
-      },
-      {
-        "home": "MUN",
-        "away": "BHA",
-        "home_score": null,
-        "away_score": null,
-        "kickoff_time": "2027-02-10T20:00:00Z",
-        "finished": false,
-        "home_difficulty": 4,
-        "away_difficulty": 3
       },
       {
         "home": "NEW",
         "away": "CHE",
         "home_score": null,
         "away_score": null,
-        "kickoff_time": "2027-02-10T20:00:00Z",
+        "kickoff_time": "2027-02-10T19:30:00Z",
         "finished": false,
         "home_difficulty": 3,
         "away_difficulty": 3
@@ -670606,10 +670606,20 @@
         "away": "MCI",
         "home_score": null,
         "away_score": null,
-        "kickoff_time": "2027-02-10T20:00:00Z",
+        "kickoff_time": "2027-02-10T20:15:00Z",
         "finished": false,
         "home_difficulty": 4,
         "away_difficulty": 3
+      },
+      {
+        "home": "IPS",
+        "away": "ARS",
+        "home_score": null,
+        "away_score": null,
+        "kickoff_time": "2027-02-11T20:00:00Z",
+        "finished": false,
+        "home_difficulty": 4,
+        "away_difficulty": 2
       }
     ],
     "26": [
@@ -670618,7 +670628,7 @@
         "away": "FUL",
         "home_score": null,
         "away_score": null,
-        "kickoff_time": "2027-02-20T15:00:00Z",
+        "kickoff_time": "2027-02-20T12:30:00Z",
         "finished": false,
         "home_difficulty": 2,
         "away_difficulty": 5
@@ -670644,16 +670654,6 @@
         "away_difficulty": 4
       },
       {
-        "home": "BHA",
-        "away": "TOT",
-        "home_score": null,
-        "away_score": null,
-        "kickoff_time": "2027-02-20T15:00:00Z",
-        "finished": false,
-        "home_difficulty": 3,
-        "away_difficulty": 4
-      },
-      {
         "home": "CHE",
         "away": "IPS",
         "home_score": null,
@@ -670674,36 +670674,6 @@
         "away_difficulty": 4
       },
       {
-        "home": "LIV",
-        "away": "HUL",
-        "home_score": null,
-        "away_score": null,
-        "kickoff_time": "2027-02-20T15:00:00Z",
-        "finished": false,
-        "home_difficulty": 3,
-        "away_difficulty": 4
-      },
-      {
-        "home": "MCI",
-        "away": "NEW",
-        "home_score": null,
-        "away_score": null,
-        "kickoff_time": "2027-02-20T15:00:00Z",
-        "finished": false,
-        "home_difficulty": 3,
-        "away_difficulty": 5
-      },
-      {
-        "home": "NFO",
-        "away": "MUN",
-        "home_score": null,
-        "away_score": null,
-        "kickoff_time": "2027-02-20T15:00:00Z",
-        "finished": false,
-        "home_difficulty": 2,
-        "away_difficulty": 3
-      },
-      {
         "home": "SUN",
         "away": "EVE",
         "home_score": null,
@@ -670712,17 +670682,67 @@
         "finished": false,
         "home_difficulty": 3,
         "away_difficulty": 3
+      },
+      {
+        "home": "MCI",
+        "away": "NEW",
+        "home_score": null,
+        "away_score": null,
+        "kickoff_time": "2027-02-20T17:30:00Z",
+        "finished": false,
+        "home_difficulty": 3,
+        "away_difficulty": 5
+      },
+      {
+        "home": "LIV",
+        "away": "HUL",
+        "home_score": null,
+        "away_score": null,
+        "kickoff_time": "2027-02-21T14:00:00Z",
+        "finished": false,
+        "home_difficulty": 3,
+        "away_difficulty": 4
+      },
+      {
+        "home": "NFO",
+        "away": "MUN",
+        "home_score": null,
+        "away_score": null,
+        "kickoff_time": "2027-02-21T16:30:00Z",
+        "finished": false,
+        "home_difficulty": 2,
+        "away_difficulty": 3
+      },
+      {
+        "home": "BHA",
+        "away": "TOT",
+        "home_score": null,
+        "away_score": null,
+        "kickoff_time": "2027-02-22T20:00:00Z",
+        "finished": false,
+        "home_difficulty": 3,
+        "away_difficulty": 4
       }
     ],
     "27": [
       {
-        "home": "AVL",
-        "away": "CHE",
+        "home": "FUL",
+        "away": "LEE",
         "home_score": null,
         "away_score": null,
-        "kickoff_time": "2027-02-27T15:00:00Z",
+        "kickoff_time": "2027-02-26T20:00:00Z",
         "finished": false,
         "home_difficulty": 3,
+        "away_difficulty": 2
+      },
+      {
+        "home": "HUL",
+        "away": "MCI",
+        "home_score": null,
+        "away_score": null,
+        "kickoff_time": "2027-02-27T12:30:00Z",
+        "finished": false,
+        "home_difficulty": 4,
         "away_difficulty": 3
       },
       {
@@ -670756,26 +670776,6 @@
         "away_difficulty": 3
       },
       {
-        "home": "FUL",
-        "away": "LEE",
-        "home_score": null,
-        "away_score": null,
-        "kickoff_time": "2027-02-27T15:00:00Z",
-        "finished": false,
-        "home_difficulty": 3,
-        "away_difficulty": 2
-      },
-      {
-        "home": "HUL",
-        "away": "MCI",
-        "home_score": null,
-        "away_score": null,
-        "kickoff_time": "2027-02-27T15:00:00Z",
-        "finished": false,
-        "home_difficulty": 4,
-        "away_difficulty": 3
-      },
-      {
         "home": "IPS",
         "away": "BHA",
         "home_score": null,
@@ -670784,16 +670784,6 @@
         "finished": false,
         "home_difficulty": 4,
         "away_difficulty": 2
-      },
-      {
-        "home": "MUN",
-        "away": "ARS",
-        "home_score": null,
-        "away_score": null,
-        "kickoff_time": "2027-02-27T15:00:00Z",
-        "finished": false,
-        "home_difficulty": 4,
-        "away_difficulty": 3
       },
       {
         "home": "NEW",
@@ -670810,7 +670800,27 @@
         "away": "LIV",
         "home_score": null,
         "away_score": null,
-        "kickoff_time": "2027-02-27T15:00:00Z",
+        "kickoff_time": "2027-02-27T17:30:00Z",
+        "finished": false,
+        "home_difficulty": 4,
+        "away_difficulty": 3
+      },
+      {
+        "home": "AVL",
+        "away": "CHE",
+        "home_score": null,
+        "away_score": null,
+        "kickoff_time": "2027-02-28T14:00:00Z",
+        "finished": false,
+        "home_difficulty": 3,
+        "away_difficulty": 3
+      },
+      {
+        "home": "MUN",
+        "away": "ARS",
+        "home_score": null,
+        "away_score": null,
+        "kickoff_time": "2027-02-28T16:30:00Z",
         "finished": false,
         "home_difficulty": 4,
         "away_difficulty": 3
