@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T23:28:10.703366+00:00",
+  "generated_at": "2026-12-28T03:02:55.459859+00:00",
   "league": {
     "id": 6038,
     "name": "FPL Draft 26/7",
@@ -262297,8 +262297,8 @@
                 "own_goals": 0,
                 "goals_conceded": 0,
                 "saves": 0,
-                "xg": 0.04,
-                "xa": 0.07,
+                "xg": 0.06,
+                "xa": 0.05,
                 "xgi": 0.11,
                 "subbed_out": false,
                 "multiplier": 1,
@@ -264068,8 +264068,8 @@
                 "goals_conceded": 1,
                 "saves": 0,
                 "xg": 0.0,
-                "xa": 0.4,
-                "xgi": 0.4,
+                "xa": 0.39,
+                "xgi": 0.39,
                 "subbed_out": false,
                 "multiplier": 1,
                 "points": 6
@@ -266340,7 +266340,7 @@
                 "match_finished": true,
                 "clean_sheet": false,
                 "defensive_contribution": false,
-                "defensive_contribution_count": 0,
+                "defensive_contribution_count": 1,
                 "opponents": [
                   {
                     "opponent": "ARS",
@@ -270681,9 +270681,9 @@
                 "own_goals": 0,
                 "goals_conceded": 1,
                 "saves": 0,
-                "xg": 0.68,
+                "xg": 0.55,
                 "xa": 0.03,
-                "xgi": 0.71,
+                "xgi": 0.58,
                 "subbed_out": false,
                 "multiplier": 1,
                 "points": 9
@@ -678459,8 +678459,8 @@
         "goals_conceded": 1,
         "saves": 0,
         "xg": 0.0,
-        "xa": 0.4,
-        "xgi": 0.4,
+        "xa": 0.39,
+        "xgi": 0.39,
         "rank": 7,
         "owner_team_name": "PFC"
       },
@@ -679660,9 +679660,9 @@
         "own_goals": 0,
         "goals_conceded": 1,
         "saves": 0,
-        "xg": 0.68,
+        "xg": 0.55,
         "xa": 0.03,
-        "xgi": 0.71,
+        "xgi": 0.58,
         "rank": 7,
         "owner_team_name": ":)"
       },
@@ -682425,8 +682425,8 @@
         "goals_conceded": 1,
         "saves": 0,
         "xg": 0.0,
-        "xa": 0.4,
-        "xgi": 0.4,
+        "xa": 0.39,
+        "xgi": 0.39,
         "rank": 20,
         "owner_team_name": "PFC"
       },
@@ -684224,9 +684224,9 @@
         "own_goals": 0,
         "goals_conceded": 1,
         "saves": 0,
-        "xg": 0.68,
+        "xg": 0.55,
         "xa": 0.03,
-        "xgi": 0.71,
+        "xgi": 0.58,
         "rank": 35,
         "owner_team_name": ":)"
       },
@@ -686024,9 +686024,9 @@
         "own_goals": 0,
         "goals_conceded": 1,
         "saves": 0,
-        "xg": 0.09,
+        "xg": 0.11,
         "xa": 0.01,
-        "xgi": 0.1,
+        "xgi": 0.12,
         "rank": 50,
         "owner_team_name": null
       },
@@ -689126,7 +689126,7 @@
         "match_finished": true,
         "clean_sheet": false,
         "defensive_contribution": false,
-        "defensive_contribution_count": 11,
+        "defensive_contribution_count": 10,
         "opponents": [
           {
             "opponent": "ARS",
@@ -689144,9 +689144,9 @@
         "own_goals": 0,
         "goals_conceded": 1,
         "saves": 0,
-        "xg": 0.05,
+        "xg": 0.08,
         "xa": 0.13,
-        "xgi": 0.18,
+        "xgi": 0.21,
         "rank": 76,
         "owner_team_name": null
       },
@@ -697646,7 +697646,7 @@
         "match_finished": true,
         "clean_sheet": false,
         "defensive_contribution": true,
-        "defensive_contribution_count": 10,
+        "defensive_contribution_count": 11,
         "opponents": [
           {
             "opponent": "ARS",
@@ -698624,8 +698624,8 @@
         "own_goals": 0,
         "goals_conceded": 0,
         "saves": 0,
-        "xg": 0.04,
-        "xa": 0.07,
+        "xg": 0.06,
+        "xa": 0.05,
         "xgi": 0.11,
         "rank": 155,
         "owner_team_name": "FC Strup"
@@ -698846,7 +698846,7 @@
         "match_finished": true,
         "clean_sheet": false,
         "defensive_contribution": false,
-        "defensive_contribution_count": 5,
+        "defensive_contribution_count": 4,
         "opponents": [
           {
             "opponent": "CRY",
@@ -699465,8 +699465,8 @@
         "goals_conceded": 1,
         "saves": 0,
         "xg": 0.05,
-        "xa": 0.06,
-        "xgi": 0.11,
+        "xa": 0.27,
+        "xgi": 0.32,
         "rank": 162,
         "owner_team_name": null
       },
@@ -699566,7 +699566,7 @@
         "match_finished": true,
         "clean_sheet": false,
         "defensive_contribution": false,
-        "defensive_contribution_count": 0,
+        "defensive_contribution_count": 1,
         "opponents": [
           {
             "opponent": "ARS",
@@ -713625,8 +713625,8 @@
         "goals_conceded": 1,
         "saves": 0,
         "xg": 0.0,
-        "xa": 0.23,
-        "xgi": 0.23,
+        "xa": 0.21,
+        "xgi": 0.21,
         "rank": 280,
         "owner_team_name": null
       },
@@ -713984,9 +713984,9 @@
         "own_goals": 0,
         "goals_conceded": 0,
         "saves": 0,
-        "xg": 0.13,
+        "xg": 0.18,
         "xa": 0.01,
-        "xgi": 0.14,
+        "xgi": 0.19,
         "rank": 283,
         "owner_team_name": null
       },
@@ -728384,9 +728384,9 @@
         "own_goals": 0,
         "goals_conceded": 0,
         "saves": 0,
-        "xg": 0.59,
+        "xg": 0.54,
         "xa": 0.01,
-        "xgi": 0.6,
+        "xgi": 0.55,
         "rank": 403,
         "owner_team_name": null
       },
@@ -778650,7 +778650,7 @@
         "match_finished": true,
         "clean_sheet": false,
         "defensive_contribution": true,
-        "defensive_contribution_count": 10,
+        "defensive_contribution_count": 11,
         "opponents": [
           {
             "opponent": "ARS",
@@ -800271,8 +800271,8 @@
         "goals_conceded": 1,
         "saves": 0,
         "xg": 0.0,
-        "xa": 0.4,
-        "xgi": 0.4,
+        "xa": 0.39,
+        "xgi": 0.39,
         "rank": 7,
         "owner_team_name": "PFC"
       },
@@ -801830,9 +801830,9 @@
         "own_goals": 0,
         "goals_conceded": 1,
         "saves": 0,
-        "xg": 0.09,
+        "xg": 0.11,
         "xa": 0.01,
-        "xgi": 0.1,
+        "xgi": 0.12,
         "rank": 20,
         "owner_team_name": null
       },
@@ -803012,7 +803012,7 @@
         "match_finished": true,
         "clean_sheet": false,
         "defensive_contribution": false,
-        "defensive_contribution_count": 11,
+        "defensive_contribution_count": 10,
         "opponents": [
           {
             "opponent": "ARS",
@@ -803030,9 +803030,9 @@
         "own_goals": 0,
         "goals_conceded": 1,
         "saves": 0,
-        "xg": 0.05,
+        "xg": 0.08,
         "xa": 0.13,
-        "xgi": 0.18,
+        "xgi": 0.21,
         "rank": 30,
         "owner_team_name": null
       },
@@ -807830,8 +807830,8 @@
         "own_goals": 0,
         "goals_conceded": 0,
         "saves": 0,
-        "xg": 0.04,
-        "xa": 0.07,
+        "xg": 0.06,
+        "xa": 0.05,
         "xgi": 0.11,
         "rank": 70,
         "owner_team_name": "FC Strup"
@@ -808052,7 +808052,7 @@
         "match_finished": true,
         "clean_sheet": false,
         "defensive_contribution": false,
-        "defensive_contribution_count": 5,
+        "defensive_contribution_count": 4,
         "opponents": [
           {
             "opponent": "CRY",
@@ -808431,8 +808431,8 @@
         "goals_conceded": 1,
         "saves": 0,
         "xg": 0.05,
-        "xa": 0.06,
-        "xgi": 0.11,
+        "xa": 0.27,
+        "xgi": 0.32,
         "rank": 75,
         "owner_team_name": null
       },
@@ -815031,8 +815031,8 @@
         "goals_conceded": 1,
         "saves": 0,
         "xg": 0.0,
-        "xa": 0.23,
-        "xgi": 0.23,
+        "xa": 0.21,
+        "xgi": 0.21,
         "rank": 130,
         "owner_team_name": null
       },
@@ -822830,9 +822830,9 @@
         "own_goals": 0,
         "goals_conceded": 0,
         "saves": 0,
-        "xg": 0.59,
+        "xg": 0.54,
         "xa": 0.01,
-        "xgi": 0.6,
+        "xgi": 0.55,
         "rank": 195,
         "owner_team_name": null
       },
@@ -836992,9 +836992,9 @@
         "own_goals": 0,
         "goals_conceded": 1,
         "saves": 0,
-        "xg": 0.68,
+        "xg": 0.55,
         "xa": 0.03,
-        "xgi": 0.71,
+        "xgi": 0.58,
         "rank": 7,
         "owner_team_name": ":)"
       },
@@ -838174,7 +838174,7 @@
         "match_finished": true,
         "clean_sheet": false,
         "defensive_contribution": false,
-        "defensive_contribution_count": 0,
+        "defensive_contribution_count": 1,
         "opponents": [
           {
             "opponent": "ARS",
@@ -839872,9 +839872,9 @@
         "own_goals": 0,
         "goals_conceded": 0,
         "saves": 0,
-        "xg": 0.13,
+        "xg": 0.18,
         "xa": 0.01,
-        "xgi": 0.14,
+        "xgi": 0.19,
         "rank": 31,
         "owner_team_name": null
       },
@@ -848972,8 +848972,8 @@
           "own_goals": 0,
           "goals_conceded": 0,
           "saves": 0,
-          "xg": 0.04,
-          "xa": 0.07,
+          "xg": 0.06,
+          "xa": 0.05,
           "xgi": 0.11,
           "subbed_out": false,
           "multiplier": 1,
@@ -850721,8 +850721,8 @@
           "goals_conceded": 1,
           "saves": 0,
           "xg": 0.0,
-          "xa": 0.4,
-          "xgi": 0.4,
+          "xa": 0.39,
+          "xgi": 0.39,
           "subbed_out": false,
           "multiplier": 1,
           "points": 6
@@ -852993,7 +852993,7 @@
           "match_finished": true,
           "clean_sheet": false,
           "defensive_contribution": false,
-          "defensive_contribution_count": 0,
+          "defensive_contribution_count": 1,
           "opponents": [
             {
               "opponent": "ARS",
@@ -857312,9 +857312,9 @@
           "own_goals": 0,
           "goals_conceded": 1,
           "saves": 0,
-          "xg": 0.68,
+          "xg": 0.55,
           "xa": 0.03,
-          "xgi": 0.71,
+          "xgi": 0.58,
           "subbed_out": false,
           "multiplier": 1,
           "points": 9
