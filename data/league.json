@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T03:54:00.470816+00:00",
+  "generated_at": "2026-12-29T11:47:32.153080+00:00",
   "league": {
     "id": 6038,
     "name": "FPL Draft 26/7",
@@ -281367,18 +281367,19 @@
                 "subbed_out": false
               },
               {
-                "name": "Rayan",
+                "name": "Rashford",
                 "position": "MID",
-                "club": "BOU",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/499604.png",
-                "shirt_color": "#DA020E",
+                "club": "MUN",
+                "club_id": 16,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/176297.png",
+                "shirt_color": "#DA291C",
                 "initials": "RA",
-                "season_points": 45,
+                "season_points": 30,
                 "next_fixtures": [
                   {
                     "event": 18,
-                    "opponent": "CRY",
-                    "is_home": false,
+                    "opponent": "SUN",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
@@ -281387,87 +281388,74 @@
                   },
                   {
                     "event": 19,
-                    "opponent": "AVL",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2027-01-02T17:30:00Z"
-                  },
-                  {
-                    "event": 20,
                     "opponent": "BHA",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-01-05T19:30:00Z"
+                    "kickoff_time": "2027-01-02T12:30:00Z"
                   },
                   {
-                    "event": 21,
-                    "opponent": "IPS",
+                    "event": 20,
+                    "opponent": "NEW",
                     "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 2,
-                    "kickoff_time": "2027-01-17T14:00:00Z"
+                    "difficulty": 3,
+                    "kickoff_time": "2027-01-07T20:00:00Z"
                   },
                   {
-                    "event": 22,
-                    "opponent": "NFO",
+                    "event": 21,
+                    "opponent": "AVL",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-01-24T14:00:00Z"
+                    "kickoff_time": "2027-01-16T17:30:00Z"
+                  },
+                  {
+                    "event": 22,
+                    "opponent": "LIV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 4,
+                    "kickoff_time": "2027-01-24T16:30:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 15,
-                    "points": 2,
-                    "opponent_label": "ars"
+                    "points": 4,
+                    "opponent_label": "cry"
                   },
                   {
                     "event": 16,
-                    "points": 1,
-                    "opponent_label": "COV"
+                    "points": 4,
+                    "opponent_label": "ars"
                   },
                   {
                     "event": 17,
-                    "points": 2,
-                    "opponent_label": "tot"
+                    "points": 11,
+                    "opponent_label": "NFO"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 1,
-                "season_assists": 0,
-                "season_clean_sheets": 5,
-                "season_bonus": 0,
-                "season_defcon": 88,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 62,
-                  "assists": 124,
-                  "bonus": 116,
-                  "clean_sheets": 26,
-                  "ga": 104,
-                  "defcon": 65
-                },
-                "form": [
-                  3,
-                  2,
-                  2,
-                  1,
-                  2
-                ],
+                "form": 3.8,
+                "season_xg": 1.53,
+                "season_xa": 1.39,
+                "season_xgi": 2.92,
+                "season_minutes": 574,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -281477,8 +281465,8 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "CRY",
-                    "is_home": false,
+                    "opponent": "SUN",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
@@ -281494,11 +281482,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_in": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_out": false
+                "xgi": 0.0
               },
               {
                 "name": "Wissa",
@@ -305870,18 +305854,19 @@
                 "subbed_out": false
               },
               {
-                "name": "Rayan",
+                "name": "Rashford",
                 "position": "MID",
-                "club": "BOU",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/499604.png",
-                "shirt_color": "#DA020E",
+                "club": "MUN",
+                "club_id": 16,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/176297.png",
+                "shirt_color": "#DA291C",
                 "initials": "RA",
-                "season_points": 45,
+                "season_points": 30,
                 "next_fixtures": [
                   {
                     "event": 18,
-                    "opponent": "CRY",
-                    "is_home": false,
+                    "opponent": "SUN",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
@@ -305890,87 +305875,74 @@
                   },
                   {
                     "event": 19,
-                    "opponent": "AVL",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2027-01-02T17:30:00Z"
-                  },
-                  {
-                    "event": 20,
                     "opponent": "BHA",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-01-05T19:30:00Z"
+                    "kickoff_time": "2027-01-02T12:30:00Z"
                   },
                   {
-                    "event": 21,
-                    "opponent": "IPS",
+                    "event": 20,
+                    "opponent": "NEW",
                     "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 2,
-                    "kickoff_time": "2027-01-17T14:00:00Z"
+                    "difficulty": 3,
+                    "kickoff_time": "2027-01-07T20:00:00Z"
                   },
                   {
-                    "event": 22,
-                    "opponent": "NFO",
+                    "event": 21,
+                    "opponent": "AVL",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-01-24T14:00:00Z"
+                    "kickoff_time": "2027-01-16T17:30:00Z"
+                  },
+                  {
+                    "event": 22,
+                    "opponent": "LIV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 4,
+                    "kickoff_time": "2027-01-24T16:30:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 15,
-                    "points": 2,
-                    "opponent_label": "ars"
+                    "points": 4,
+                    "opponent_label": "cry"
                   },
                   {
                     "event": 16,
-                    "points": 1,
-                    "opponent_label": "COV"
+                    "points": 4,
+                    "opponent_label": "ars"
                   },
                   {
                     "event": 17,
-                    "points": 2,
-                    "opponent_label": "tot"
+                    "points": 11,
+                    "opponent_label": "NFO"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 1,
-                "season_assists": 0,
-                "season_clean_sheets": 5,
-                "season_bonus": 0,
-                "season_defcon": 88,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 62,
-                  "assists": 124,
-                  "bonus": 116,
-                  "clean_sheets": 26,
-                  "ga": 104,
-                  "defcon": 65
-                },
-                "form": [
-                  3,
-                  2,
-                  2,
-                  1,
-                  2
-                ],
+                "form": 3.8,
+                "season_xg": 1.53,
+                "season_xa": 1.39,
+                "season_xgi": 2.92,
+                "season_minutes": 574,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -305980,13 +305952,13 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "AVL",
-                    "is_home": true,
+                    "opponent": "BHA",
+                    "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2027-01-02T17:30:00Z"
+                    "difficulty": 4,
+                    "kickoff_time": "2027-01-02T12:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -305997,11 +305969,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_in": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_out": false
+                "xgi": 0.0
               },
               {
                 "name": "Wissa",
@@ -312026,18 +311994,19 @@
                 "subbed_out": false
               },
               {
-                "name": "Rayan",
+                "name": "Rashford",
                 "position": "MID",
-                "club": "BOU",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/499604.png",
-                "shirt_color": "#DA020E",
+                "club": "MUN",
+                "club_id": 16,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/176297.png",
+                "shirt_color": "#DA291C",
                 "initials": "RA",
-                "season_points": 45,
+                "season_points": 30,
                 "next_fixtures": [
                   {
                     "event": 18,
-                    "opponent": "CRY",
-                    "is_home": false,
+                    "opponent": "SUN",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
@@ -312046,87 +312015,74 @@
                   },
                   {
                     "event": 19,
-                    "opponent": "AVL",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2027-01-02T17:30:00Z"
-                  },
-                  {
-                    "event": 20,
                     "opponent": "BHA",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-01-05T19:30:00Z"
+                    "kickoff_time": "2027-01-02T12:30:00Z"
                   },
                   {
-                    "event": 21,
-                    "opponent": "IPS",
+                    "event": 20,
+                    "opponent": "NEW",
                     "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 2,
-                    "kickoff_time": "2027-01-17T14:00:00Z"
+                    "difficulty": 3,
+                    "kickoff_time": "2027-01-07T20:00:00Z"
                   },
                   {
-                    "event": 22,
-                    "opponent": "NFO",
+                    "event": 21,
+                    "opponent": "AVL",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-01-24T14:00:00Z"
+                    "kickoff_time": "2027-01-16T17:30:00Z"
+                  },
+                  {
+                    "event": 22,
+                    "opponent": "LIV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 4,
+                    "kickoff_time": "2027-01-24T16:30:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 15,
-                    "points": 2,
-                    "opponent_label": "ars"
+                    "points": 4,
+                    "opponent_label": "cry"
                   },
                   {
                     "event": 16,
-                    "points": 1,
-                    "opponent_label": "COV"
+                    "points": 4,
+                    "opponent_label": "ars"
                   },
                   {
                     "event": 17,
-                    "points": 2,
-                    "opponent_label": "tot"
+                    "points": 11,
+                    "opponent_label": "NFO"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 1,
-                "season_assists": 0,
-                "season_clean_sheets": 5,
-                "season_bonus": 0,
-                "season_defcon": 88,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 62,
-                  "assists": 124,
-                  "bonus": 116,
-                  "clean_sheets": 26,
-                  "ga": 104,
-                  "defcon": 65
-                },
-                "form": [
-                  3,
-                  2,
-                  2,
-                  1,
-                  2
-                ],
+                "form": 3.8,
+                "season_xg": 1.53,
+                "season_xa": 1.39,
+                "season_xgi": 2.92,
+                "season_minutes": 574,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -312136,13 +312092,13 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "BHA",
-                    "is_home": false,
+                    "opponent": "NEW",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2027-01-05T19:30:00Z"
+                    "difficulty": 3,
+                    "kickoff_time": "2027-01-07T20:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -312153,11 +312109,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_in": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_out": false
+                "xgi": 0.0
               },
               {
                 "name": "Wissa",
@@ -332456,18 +332408,19 @@
                 "subbed_out": false
               },
               {
-                "name": "Rayan",
+                "name": "Rashford",
                 "position": "MID",
-                "club": "BOU",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/499604.png",
-                "shirt_color": "#DA020E",
+                "club": "MUN",
+                "club_id": 16,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/176297.png",
+                "shirt_color": "#DA291C",
                 "initials": "RA",
-                "season_points": 45,
+                "season_points": 30,
                 "next_fixtures": [
                   {
                     "event": 18,
-                    "opponent": "CRY",
-                    "is_home": false,
+                    "opponent": "SUN",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
@@ -332476,87 +332429,74 @@
                   },
                   {
                     "event": 19,
-                    "opponent": "AVL",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2027-01-02T17:30:00Z"
-                  },
-                  {
-                    "event": 20,
                     "opponent": "BHA",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-01-05T19:30:00Z"
+                    "kickoff_time": "2027-01-02T12:30:00Z"
                   },
                   {
-                    "event": 21,
-                    "opponent": "IPS",
+                    "event": 20,
+                    "opponent": "NEW",
                     "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 2,
-                    "kickoff_time": "2027-01-17T14:00:00Z"
+                    "difficulty": 3,
+                    "kickoff_time": "2027-01-07T20:00:00Z"
                   },
                   {
-                    "event": 22,
-                    "opponent": "NFO",
+                    "event": 21,
+                    "opponent": "AVL",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-01-24T14:00:00Z"
+                    "kickoff_time": "2027-01-16T17:30:00Z"
+                  },
+                  {
+                    "event": 22,
+                    "opponent": "LIV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 4,
+                    "kickoff_time": "2027-01-24T16:30:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 15,
-                    "points": 2,
-                    "opponent_label": "ars"
+                    "points": 4,
+                    "opponent_label": "cry"
                   },
                   {
                     "event": 16,
-                    "points": 1,
-                    "opponent_label": "COV"
+                    "points": 4,
+                    "opponent_label": "ars"
                   },
                   {
                     "event": 17,
-                    "points": 2,
-                    "opponent_label": "tot"
+                    "points": 11,
+                    "opponent_label": "NFO"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 1,
-                "season_assists": 0,
-                "season_clean_sheets": 5,
-                "season_bonus": 0,
-                "season_defcon": 88,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 62,
-                  "assists": 124,
-                  "bonus": 116,
-                  "clean_sheets": 26,
-                  "ga": 104,
-                  "defcon": 65
-                },
-                "form": [
-                  3,
-                  2,
-                  2,
-                  1,
-                  2
-                ],
+                "form": 3.8,
+                "season_xg": 1.53,
+                "season_xa": 1.39,
+                "season_xgi": 2.92,
+                "season_minutes": 574,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -332566,13 +332506,13 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "IPS",
-                    "is_home": true,
+                    "opponent": "AVL",
+                    "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 2,
-                    "kickoff_time": "2027-01-17T14:00:00Z"
+                    "difficulty": 3,
+                    "kickoff_time": "2027-01-16T17:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -332583,11 +332523,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_in": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_out": false
+                "xgi": 0.0
               },
               {
                 "name": "Wissa",
@@ -352890,18 +352826,19 @@
                 "subbed_out": false
               },
               {
-                "name": "Rayan",
+                "name": "Rashford",
                 "position": "MID",
-                "club": "BOU",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/499604.png",
-                "shirt_color": "#DA020E",
+                "club": "MUN",
+                "club_id": 16,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/176297.png",
+                "shirt_color": "#DA291C",
                 "initials": "RA",
-                "season_points": 45,
+                "season_points": 30,
                 "next_fixtures": [
                   {
                     "event": 18,
-                    "opponent": "CRY",
-                    "is_home": false,
+                    "opponent": "SUN",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
@@ -352910,87 +352847,74 @@
                   },
                   {
                     "event": 19,
-                    "opponent": "AVL",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2027-01-02T17:30:00Z"
-                  },
-                  {
-                    "event": 20,
                     "opponent": "BHA",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-01-05T19:30:00Z"
+                    "kickoff_time": "2027-01-02T12:30:00Z"
                   },
                   {
-                    "event": 21,
-                    "opponent": "IPS",
+                    "event": 20,
+                    "opponent": "NEW",
                     "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 2,
-                    "kickoff_time": "2027-01-17T14:00:00Z"
+                    "difficulty": 3,
+                    "kickoff_time": "2027-01-07T20:00:00Z"
                   },
                   {
-                    "event": 22,
-                    "opponent": "NFO",
+                    "event": 21,
+                    "opponent": "AVL",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-01-24T14:00:00Z"
+                    "kickoff_time": "2027-01-16T17:30:00Z"
+                  },
+                  {
+                    "event": 22,
+                    "opponent": "LIV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 4,
+                    "kickoff_time": "2027-01-24T16:30:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 15,
-                    "points": 2,
-                    "opponent_label": "ars"
+                    "points": 4,
+                    "opponent_label": "cry"
                   },
                   {
                     "event": 16,
-                    "points": 1,
-                    "opponent_label": "COV"
+                    "points": 4,
+                    "opponent_label": "ars"
                   },
                   {
                     "event": 17,
-                    "points": 2,
-                    "opponent_label": "tot"
+                    "points": 11,
+                    "opponent_label": "NFO"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 1,
-                "season_assists": 0,
-                "season_clean_sheets": 5,
-                "season_bonus": 0,
-                "season_defcon": 88,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 62,
-                  "assists": 124,
-                  "bonus": 116,
-                  "clean_sheets": 26,
-                  "ga": 104,
-                  "defcon": 65
-                },
-                "form": [
-                  3,
-                  2,
-                  2,
-                  1,
-                  2
-                ],
+                "form": 3.8,
+                "season_xg": 1.53,
+                "season_xa": 1.39,
+                "season_xgi": 2.92,
+                "season_minutes": 574,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -353000,13 +352924,13 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "NFO",
-                    "is_home": false,
+                    "opponent": "LIV",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2027-01-24T14:00:00Z"
+                    "difficulty": 4,
+                    "kickoff_time": "2027-01-24T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -353017,11 +352941,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_in": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_out": false
+                "xgi": 0.0
               },
               {
                 "name": "Wissa",
@@ -367246,18 +367166,19 @@
                 "subbed_out": false
               },
               {
-                "name": "Rayan",
+                "name": "Rashford",
                 "position": "MID",
-                "club": "BOU",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/499604.png",
-                "shirt_color": "#DA020E",
+                "club": "MUN",
+                "club_id": 16,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/176297.png",
+                "shirt_color": "#DA291C",
                 "initials": "RA",
-                "season_points": 45,
+                "season_points": 30,
                 "next_fixtures": [
                   {
                     "event": 18,
-                    "opponent": "CRY",
-                    "is_home": false,
+                    "opponent": "SUN",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
@@ -367266,87 +367187,74 @@
                   },
                   {
                     "event": 19,
-                    "opponent": "AVL",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2027-01-02T17:30:00Z"
-                  },
-                  {
-                    "event": 20,
                     "opponent": "BHA",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-01-05T19:30:00Z"
+                    "kickoff_time": "2027-01-02T12:30:00Z"
                   },
                   {
-                    "event": 21,
-                    "opponent": "IPS",
+                    "event": 20,
+                    "opponent": "NEW",
                     "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 2,
-                    "kickoff_time": "2027-01-17T14:00:00Z"
+                    "difficulty": 3,
+                    "kickoff_time": "2027-01-07T20:00:00Z"
                   },
                   {
-                    "event": 22,
-                    "opponent": "NFO",
+                    "event": 21,
+                    "opponent": "AVL",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-01-24T14:00:00Z"
+                    "kickoff_time": "2027-01-16T17:30:00Z"
+                  },
+                  {
+                    "event": 22,
+                    "opponent": "LIV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 4,
+                    "kickoff_time": "2027-01-24T16:30:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 15,
-                    "points": 2,
-                    "opponent_label": "ars"
+                    "points": 4,
+                    "opponent_label": "cry"
                   },
                   {
                     "event": 16,
-                    "points": 1,
-                    "opponent_label": "COV"
+                    "points": 4,
+                    "opponent_label": "ars"
                   },
                   {
                     "event": 17,
-                    "points": 2,
-                    "opponent_label": "tot"
+                    "points": 11,
+                    "opponent_label": "NFO"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 1,
-                "season_assists": 0,
-                "season_clean_sheets": 5,
-                "season_bonus": 0,
-                "season_defcon": 88,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 62,
-                  "assists": 124,
-                  "bonus": 116,
-                  "clean_sheets": 26,
-                  "ga": 104,
-                  "defcon": 65
-                },
-                "form": [
-                  3,
-                  2,
-                  2,
-                  1,
-                  2
-                ],
+                "form": 3.8,
+                "season_xg": 1.53,
+                "season_xa": 1.39,
+                "season_xgi": 2.92,
+                "season_minutes": 574,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -367356,13 +367264,13 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "FUL",
-                    "is_home": true,
+                    "opponent": "BRE",
+                    "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 2,
-                    "kickoff_time": "2027-01-31T14:00:00Z"
+                    "difficulty": 4,
+                    "kickoff_time": "2027-02-01T20:00:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -367373,11 +367281,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_in": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_out": false
+                "xgi": 0.0
               },
               {
                 "name": "Wissa",
@@ -389700,18 +389604,19 @@
                 "subbed_out": false
               },
               {
-                "name": "Rayan",
+                "name": "Rashford",
                 "position": "MID",
-                "club": "BOU",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/499604.png",
-                "shirt_color": "#DA020E",
+                "club": "MUN",
+                "club_id": 16,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/176297.png",
+                "shirt_color": "#DA291C",
                 "initials": "RA",
-                "season_points": 45,
+                "season_points": 30,
                 "next_fixtures": [
                   {
                     "event": 18,
-                    "opponent": "CRY",
-                    "is_home": false,
+                    "opponent": "SUN",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
@@ -389720,87 +389625,74 @@
                   },
                   {
                     "event": 19,
-                    "opponent": "AVL",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2027-01-02T17:30:00Z"
-                  },
-                  {
-                    "event": 20,
                     "opponent": "BHA",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-01-05T19:30:00Z"
+                    "kickoff_time": "2027-01-02T12:30:00Z"
                   },
                   {
-                    "event": 21,
-                    "opponent": "IPS",
+                    "event": 20,
+                    "opponent": "NEW",
                     "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 2,
-                    "kickoff_time": "2027-01-17T14:00:00Z"
+                    "difficulty": 3,
+                    "kickoff_time": "2027-01-07T20:00:00Z"
                   },
                   {
-                    "event": 22,
-                    "opponent": "NFO",
+                    "event": 21,
+                    "opponent": "AVL",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-01-24T14:00:00Z"
+                    "kickoff_time": "2027-01-16T17:30:00Z"
+                  },
+                  {
+                    "event": 22,
+                    "opponent": "LIV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 4,
+                    "kickoff_time": "2027-01-24T16:30:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 15,
-                    "points": 2,
-                    "opponent_label": "ars"
+                    "points": 4,
+                    "opponent_label": "cry"
                   },
                   {
                     "event": 16,
-                    "points": 1,
-                    "opponent_label": "COV"
+                    "points": 4,
+                    "opponent_label": "ars"
                   },
                   {
                     "event": 17,
-                    "points": 2,
-                    "opponent_label": "tot"
+                    "points": 11,
+                    "opponent_label": "NFO"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 1,
-                "season_assists": 0,
-                "season_clean_sheets": 5,
-                "season_bonus": 0,
-                "season_defcon": 88,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 62,
-                  "assists": 124,
-                  "bonus": 116,
-                  "clean_sheets": 26,
-                  "ga": 104,
-                  "defcon": 65
-                },
-                "form": [
-                  3,
-                  2,
-                  2,
-                  1,
-                  2
-                ],
+                "form": 3.8,
+                "season_xg": 1.53,
+                "season_xa": 1.39,
+                "season_xgi": 2.92,
+                "season_minutes": 574,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -389810,13 +389702,13 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "LEE",
-                    "is_home": false,
+                    "opponent": "CHE",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
-                    "kickoff_time": "2027-02-05T20:00:00Z"
+                    "difficulty": 3,
+                    "kickoff_time": "2027-02-06T17:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -389827,11 +389719,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_in": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_out": false
+                "xgi": 0.0
               },
               {
                 "name": "Wissa",
@@ -395887,18 +395775,19 @@
                 "subbed_out": false
               },
               {
-                "name": "Rayan",
+                "name": "Rashford",
                 "position": "MID",
-                "club": "BOU",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/499604.png",
-                "shirt_color": "#DA020E",
+                "club": "MUN",
+                "club_id": 16,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/176297.png",
+                "shirt_color": "#DA291C",
                 "initials": "RA",
-                "season_points": 45,
+                "season_points": 30,
                 "next_fixtures": [
                   {
                     "event": 18,
-                    "opponent": "CRY",
-                    "is_home": false,
+                    "opponent": "SUN",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
@@ -395907,87 +395796,74 @@
                   },
                   {
                     "event": 19,
-                    "opponent": "AVL",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2027-01-02T17:30:00Z"
-                  },
-                  {
-                    "event": 20,
                     "opponent": "BHA",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-01-05T19:30:00Z"
+                    "kickoff_time": "2027-01-02T12:30:00Z"
                   },
                   {
-                    "event": 21,
-                    "opponent": "IPS",
+                    "event": 20,
+                    "opponent": "NEW",
                     "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 2,
-                    "kickoff_time": "2027-01-17T14:00:00Z"
+                    "difficulty": 3,
+                    "kickoff_time": "2027-01-07T20:00:00Z"
                   },
                   {
-                    "event": 22,
-                    "opponent": "NFO",
+                    "event": 21,
+                    "opponent": "AVL",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-01-24T14:00:00Z"
+                    "kickoff_time": "2027-01-16T17:30:00Z"
+                  },
+                  {
+                    "event": 22,
+                    "opponent": "LIV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 4,
+                    "kickoff_time": "2027-01-24T16:30:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 15,
-                    "points": 2,
-                    "opponent_label": "ars"
+                    "points": 4,
+                    "opponent_label": "cry"
                   },
                   {
                     "event": 16,
-                    "points": 1,
-                    "opponent_label": "COV"
+                    "points": 4,
+                    "opponent_label": "ars"
                   },
                   {
                     "event": 17,
-                    "points": 2,
-                    "opponent_label": "tot"
+                    "points": 11,
+                    "opponent_label": "NFO"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 1,
-                "season_assists": 0,
-                "season_clean_sheets": 5,
-                "season_bonus": 0,
-                "season_defcon": 88,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 62,
-                  "assists": 124,
-                  "bonus": 116,
-                  "clean_sheets": 26,
-                  "ga": 104,
-                  "defcon": 65
-                },
-                "form": [
-                  3,
-                  2,
-                  2,
-                  1,
-                  2
-                ],
+                "form": 3.8,
+                "season_xg": 1.53,
+                "season_xa": 1.39,
+                "season_xgi": 2.92,
+                "season_minutes": 574,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -395997,13 +395873,13 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "AVL",
-                    "is_home": false,
+                    "opponent": "BHA",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2027-02-09T19:30:00Z"
+                    "difficulty": 4,
+                    "kickoff_time": "2027-02-09T20:15:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -396014,11 +395890,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_in": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_out": false
+                "xgi": 0.0
               },
               {
                 "name": "Wissa",
@@ -420390,18 +420262,19 @@
                 "subbed_out": false
               },
               {
-                "name": "Rayan",
+                "name": "Rashford",
                 "position": "MID",
-                "club": "BOU",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/499604.png",
-                "shirt_color": "#DA020E",
+                "club": "MUN",
+                "club_id": 16,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/176297.png",
+                "shirt_color": "#DA291C",
                 "initials": "RA",
-                "season_points": 45,
+                "season_points": 30,
                 "next_fixtures": [
                   {
                     "event": 18,
-                    "opponent": "CRY",
-                    "is_home": false,
+                    "opponent": "SUN",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
@@ -420410,87 +420283,74 @@
                   },
                   {
                     "event": 19,
-                    "opponent": "AVL",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2027-01-02T17:30:00Z"
-                  },
-                  {
-                    "event": 20,
                     "opponent": "BHA",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-01-05T19:30:00Z"
+                    "kickoff_time": "2027-01-02T12:30:00Z"
                   },
                   {
-                    "event": 21,
-                    "opponent": "IPS",
+                    "event": 20,
+                    "opponent": "NEW",
                     "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 2,
-                    "kickoff_time": "2027-01-17T14:00:00Z"
+                    "difficulty": 3,
+                    "kickoff_time": "2027-01-07T20:00:00Z"
                   },
                   {
-                    "event": 22,
-                    "opponent": "NFO",
+                    "event": 21,
+                    "opponent": "AVL",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-01-24T14:00:00Z"
+                    "kickoff_time": "2027-01-16T17:30:00Z"
+                  },
+                  {
+                    "event": 22,
+                    "opponent": "LIV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 4,
+                    "kickoff_time": "2027-01-24T16:30:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 15,
-                    "points": 2,
-                    "opponent_label": "ars"
+                    "points": 4,
+                    "opponent_label": "cry"
                   },
                   {
                     "event": 16,
-                    "points": 1,
-                    "opponent_label": "COV"
+                    "points": 4,
+                    "opponent_label": "ars"
                   },
                   {
                     "event": 17,
-                    "points": 2,
-                    "opponent_label": "tot"
+                    "points": 11,
+                    "opponent_label": "NFO"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 1,
-                "season_assists": 0,
-                "season_clean_sheets": 5,
-                "season_bonus": 0,
-                "season_defcon": 88,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 62,
-                  "assists": 124,
-                  "bonus": 116,
-                  "clean_sheets": 26,
-                  "ga": 104,
-                  "defcon": 65
-                },
-                "form": [
-                  3,
-                  2,
-                  2,
-                  1,
-                  2
-                ],
+                "form": 3.8,
+                "season_xg": 1.53,
+                "season_xa": 1.39,
+                "season_xgi": 2.92,
+                "season_minutes": 574,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -420500,13 +420360,13 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "CRY",
-                    "is_home": true,
+                    "opponent": "NFO",
+                    "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 2,
-                    "kickoff_time": "2027-02-20T15:00:00Z"
+                    "difficulty": 3,
+                    "kickoff_time": "2027-02-21T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -420517,11 +420377,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_in": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_out": false
+                "xgi": 0.0
               },
               {
                 "name": "Wissa",
@@ -426546,18 +426402,19 @@
                 "subbed_out": false
               },
               {
-                "name": "Rayan",
+                "name": "Rashford",
                 "position": "MID",
-                "club": "BOU",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/499604.png",
-                "shirt_color": "#DA020E",
+                "club": "MUN",
+                "club_id": 16,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/176297.png",
+                "shirt_color": "#DA291C",
                 "initials": "RA",
-                "season_points": 45,
+                "season_points": 30,
                 "next_fixtures": [
                   {
                     "event": 18,
-                    "opponent": "CRY",
-                    "is_home": false,
+                    "opponent": "SUN",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
@@ -426566,87 +426423,74 @@
                   },
                   {
                     "event": 19,
-                    "opponent": "AVL",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2027-01-02T17:30:00Z"
-                  },
-                  {
-                    "event": 20,
                     "opponent": "BHA",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-01-05T19:30:00Z"
+                    "kickoff_time": "2027-01-02T12:30:00Z"
                   },
                   {
-                    "event": 21,
-                    "opponent": "IPS",
+                    "event": 20,
+                    "opponent": "NEW",
                     "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 2,
-                    "kickoff_time": "2027-01-17T14:00:00Z"
+                    "difficulty": 3,
+                    "kickoff_time": "2027-01-07T20:00:00Z"
                   },
                   {
-                    "event": 22,
-                    "opponent": "NFO",
+                    "event": 21,
+                    "opponent": "AVL",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-01-24T14:00:00Z"
+                    "kickoff_time": "2027-01-16T17:30:00Z"
+                  },
+                  {
+                    "event": 22,
+                    "opponent": "LIV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 4,
+                    "kickoff_time": "2027-01-24T16:30:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 15,
-                    "points": 2,
-                    "opponent_label": "ars"
+                    "points": 4,
+                    "opponent_label": "cry"
                   },
                   {
                     "event": 16,
-                    "points": 1,
-                    "opponent_label": "COV"
+                    "points": 4,
+                    "opponent_label": "ars"
                   },
                   {
                     "event": 17,
-                    "points": 2,
-                    "opponent_label": "tot"
+                    "points": 11,
+                    "opponent_label": "NFO"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 1,
-                "season_assists": 0,
-                "season_clean_sheets": 5,
-                "season_bonus": 0,
-                "season_defcon": 88,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 62,
-                  "assists": 124,
-                  "bonus": 116,
-                  "clean_sheets": 26,
-                  "ga": 104,
-                  "defcon": 65
-                },
-                "form": [
-                  3,
-                  2,
-                  2,
-                  1,
-                  2
-                ],
+                "form": 3.8,
+                "season_xg": 1.53,
+                "season_xa": 1.39,
+                "season_xgi": 2.92,
+                "season_minutes": 574,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -426656,13 +426500,13 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "COV",
-                    "is_home": false,
+                    "opponent": "ARS",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 2,
-                    "kickoff_time": "2027-02-27T15:00:00Z"
+                    "difficulty": 4,
+                    "kickoff_time": "2027-02-28T16:30:00Z"
                   }
                 ],
                 "bonus": 0,
@@ -426673,11 +426517,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_in": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_out": false
+                "xgi": 0.0
               },
               {
                 "name": "Wissa",
@@ -446976,18 +446816,19 @@
                 "subbed_out": false
               },
               {
-                "name": "Rayan",
+                "name": "Rashford",
                 "position": "MID",
-                "club": "BOU",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/499604.png",
-                "shirt_color": "#DA020E",
+                "club": "MUN",
+                "club_id": 16,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/176297.png",
+                "shirt_color": "#DA291C",
                 "initials": "RA",
-                "season_points": 45,
+                "season_points": 30,
                 "next_fixtures": [
                   {
                     "event": 18,
-                    "opponent": "CRY",
-                    "is_home": false,
+                    "opponent": "SUN",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
@@ -446996,87 +446837,74 @@
                   },
                   {
                     "event": 19,
-                    "opponent": "AVL",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2027-01-02T17:30:00Z"
-                  },
-                  {
-                    "event": 20,
                     "opponent": "BHA",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-01-05T19:30:00Z"
+                    "kickoff_time": "2027-01-02T12:30:00Z"
                   },
                   {
-                    "event": 21,
-                    "opponent": "IPS",
+                    "event": 20,
+                    "opponent": "NEW",
                     "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 2,
-                    "kickoff_time": "2027-01-17T14:00:00Z"
+                    "difficulty": 3,
+                    "kickoff_time": "2027-01-07T20:00:00Z"
                   },
                   {
-                    "event": 22,
-                    "opponent": "NFO",
+                    "event": 21,
+                    "opponent": "AVL",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-01-24T14:00:00Z"
+                    "kickoff_time": "2027-01-16T17:30:00Z"
+                  },
+                  {
+                    "event": 22,
+                    "opponent": "LIV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 4,
+                    "kickoff_time": "2027-01-24T16:30:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 15,
-                    "points": 2,
-                    "opponent_label": "ars"
+                    "points": 4,
+                    "opponent_label": "cry"
                   },
                   {
                     "event": 16,
-                    "points": 1,
-                    "opponent_label": "COV"
+                    "points": 4,
+                    "opponent_label": "ars"
                   },
                   {
                     "event": 17,
-                    "points": 2,
-                    "opponent_label": "tot"
+                    "points": 11,
+                    "opponent_label": "NFO"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 1,
-                "season_assists": 0,
-                "season_clean_sheets": 5,
-                "season_bonus": 0,
-                "season_defcon": 88,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 62,
-                  "assists": 124,
-                  "bonus": 116,
-                  "clean_sheets": 26,
-                  "ga": 104,
-                  "defcon": 65
-                },
-                "form": [
-                  3,
-                  2,
-                  2,
-                  1,
-                  2
-                ],
+                "form": 3.8,
+                "season_xg": 1.53,
+                "season_xa": 1.39,
+                "season_xgi": 2.92,
+                "season_minutes": 574,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -447086,8 +446914,8 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "TOT",
-                    "is_home": true,
+                    "opponent": "SUN",
+                    "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
@@ -447103,11 +446931,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_in": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_out": false
+                "xgi": 0.0
               },
               {
                 "name": "Wissa",
@@ -467410,18 +467234,19 @@
                 "subbed_out": false
               },
               {
-                "name": "Rayan",
+                "name": "Rashford",
                 "position": "MID",
-                "club": "BOU",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/499604.png",
-                "shirt_color": "#DA020E",
+                "club": "MUN",
+                "club_id": 16,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/176297.png",
+                "shirt_color": "#DA291C",
                 "initials": "RA",
-                "season_points": 45,
+                "season_points": 30,
                 "next_fixtures": [
                   {
                     "event": 18,
-                    "opponent": "CRY",
-                    "is_home": false,
+                    "opponent": "SUN",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
@@ -467430,87 +467255,74 @@
                   },
                   {
                     "event": 19,
-                    "opponent": "AVL",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2027-01-02T17:30:00Z"
-                  },
-                  {
-                    "event": 20,
                     "opponent": "BHA",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-01-05T19:30:00Z"
+                    "kickoff_time": "2027-01-02T12:30:00Z"
                   },
                   {
-                    "event": 21,
-                    "opponent": "IPS",
+                    "event": 20,
+                    "opponent": "NEW",
                     "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 2,
-                    "kickoff_time": "2027-01-17T14:00:00Z"
+                    "difficulty": 3,
+                    "kickoff_time": "2027-01-07T20:00:00Z"
                   },
                   {
-                    "event": 22,
-                    "opponent": "NFO",
+                    "event": 21,
+                    "opponent": "AVL",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-01-24T14:00:00Z"
+                    "kickoff_time": "2027-01-16T17:30:00Z"
+                  },
+                  {
+                    "event": 22,
+                    "opponent": "LIV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 4,
+                    "kickoff_time": "2027-01-24T16:30:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 15,
-                    "points": 2,
-                    "opponent_label": "ars"
+                    "points": 4,
+                    "opponent_label": "cry"
                   },
                   {
                     "event": 16,
-                    "points": 1,
-                    "opponent_label": "COV"
+                    "points": 4,
+                    "opponent_label": "ars"
                   },
                   {
                     "event": 17,
-                    "points": 2,
-                    "opponent_label": "tot"
+                    "points": 11,
+                    "opponent_label": "NFO"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 1,
-                "season_assists": 0,
-                "season_clean_sheets": 5,
-                "season_bonus": 0,
-                "season_defcon": 88,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 62,
-                  "assists": 124,
-                  "bonus": 116,
-                  "clean_sheets": 26,
-                  "ga": 104,
-                  "defcon": 65
-                },
-                "form": [
-                  3,
-                  2,
-                  2,
-                  1,
-                  2
-                ],
+                "form": 3.8,
+                "season_xg": 1.53,
+                "season_xa": 1.39,
+                "season_xgi": 2.92,
+                "season_minutes": 574,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -467520,7 +467332,7 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "NEW",
+                    "opponent": "EVE",
                     "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
@@ -467537,11 +467349,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_in": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_out": false
+                "xgi": 0.0
               },
               {
                 "name": "Wissa",
@@ -481766,18 +481574,19 @@
                 "subbed_out": false
               },
               {
-                "name": "Rayan",
+                "name": "Rashford",
                 "position": "MID",
-                "club": "BOU",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/499604.png",
-                "shirt_color": "#DA020E",
+                "club": "MUN",
+                "club_id": 16,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/176297.png",
+                "shirt_color": "#DA291C",
                 "initials": "RA",
-                "season_points": 45,
+                "season_points": 30,
                 "next_fixtures": [
                   {
                     "event": 18,
-                    "opponent": "CRY",
-                    "is_home": false,
+                    "opponent": "SUN",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
@@ -481786,87 +481595,74 @@
                   },
                   {
                     "event": 19,
-                    "opponent": "AVL",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2027-01-02T17:30:00Z"
-                  },
-                  {
-                    "event": 20,
                     "opponent": "BHA",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-01-05T19:30:00Z"
+                    "kickoff_time": "2027-01-02T12:30:00Z"
                   },
                   {
-                    "event": 21,
-                    "opponent": "IPS",
+                    "event": 20,
+                    "opponent": "NEW",
                     "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 2,
-                    "kickoff_time": "2027-01-17T14:00:00Z"
+                    "difficulty": 3,
+                    "kickoff_time": "2027-01-07T20:00:00Z"
                   },
                   {
-                    "event": 22,
-                    "opponent": "NFO",
+                    "event": 21,
+                    "opponent": "AVL",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-01-24T14:00:00Z"
+                    "kickoff_time": "2027-01-16T17:30:00Z"
+                  },
+                  {
+                    "event": 22,
+                    "opponent": "LIV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 4,
+                    "kickoff_time": "2027-01-24T16:30:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 15,
-                    "points": 2,
-                    "opponent_label": "ars"
+                    "points": 4,
+                    "opponent_label": "cry"
                   },
                   {
                     "event": 16,
-                    "points": 1,
-                    "opponent_label": "COV"
+                    "points": 4,
+                    "opponent_label": "ars"
                   },
                   {
                     "event": 17,
-                    "points": 2,
-                    "opponent_label": "tot"
+                    "points": 11,
+                    "opponent_label": "NFO"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 1,
-                "season_assists": 0,
-                "season_clean_sheets": 5,
-                "season_bonus": 0,
-                "season_defcon": 88,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 62,
-                  "assists": 124,
-                  "bonus": 116,
-                  "clean_sheets": 26,
-                  "ga": 104,
-                  "defcon": 65
-                },
-                "form": [
-                  3,
-                  2,
-                  2,
-                  1,
-                  2
-                ],
+                "form": 3.8,
+                "season_xg": 1.53,
+                "season_xa": 1.39,
+                "season_xgi": 2.92,
+                "season_minutes": 574,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -481876,12 +481672,12 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "BRE",
+                    "opponent": "MCI",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
+                    "difficulty": 5,
                     "kickoff_time": "2027-03-20T15:00:00Z"
                   }
                 ],
@@ -481893,11 +481689,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_in": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_out": false
+                "xgi": 0.0
               },
               {
                 "name": "Wissa",
@@ -504220,18 +504012,19 @@
                 "subbed_out": false
               },
               {
-                "name": "Rayan",
+                "name": "Rashford",
                 "position": "MID",
-                "club": "BOU",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/499604.png",
-                "shirt_color": "#DA020E",
+                "club": "MUN",
+                "club_id": 16,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/176297.png",
+                "shirt_color": "#DA291C",
                 "initials": "RA",
-                "season_points": 45,
+                "season_points": 30,
                 "next_fixtures": [
                   {
                     "event": 18,
-                    "opponent": "CRY",
-                    "is_home": false,
+                    "opponent": "SUN",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
@@ -504240,87 +504033,74 @@
                   },
                   {
                     "event": 19,
-                    "opponent": "AVL",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2027-01-02T17:30:00Z"
-                  },
-                  {
-                    "event": 20,
                     "opponent": "BHA",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-01-05T19:30:00Z"
+                    "kickoff_time": "2027-01-02T12:30:00Z"
                   },
                   {
-                    "event": 21,
-                    "opponent": "IPS",
+                    "event": 20,
+                    "opponent": "NEW",
                     "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 2,
-                    "kickoff_time": "2027-01-17T14:00:00Z"
+                    "difficulty": 3,
+                    "kickoff_time": "2027-01-07T20:00:00Z"
                   },
                   {
-                    "event": 22,
-                    "opponent": "NFO",
+                    "event": 21,
+                    "opponent": "AVL",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-01-24T14:00:00Z"
+                    "kickoff_time": "2027-01-16T17:30:00Z"
+                  },
+                  {
+                    "event": 22,
+                    "opponent": "LIV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 4,
+                    "kickoff_time": "2027-01-24T16:30:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 15,
-                    "points": 2,
-                    "opponent_label": "ars"
+                    "points": 4,
+                    "opponent_label": "cry"
                   },
                   {
                     "event": 16,
-                    "points": 1,
-                    "opponent_label": "COV"
+                    "points": 4,
+                    "opponent_label": "ars"
                   },
                   {
                     "event": 17,
-                    "points": 2,
-                    "opponent_label": "tot"
+                    "points": 11,
+                    "opponent_label": "NFO"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 1,
-                "season_assists": 0,
-                "season_clean_sheets": 5,
-                "season_bonus": 0,
-                "season_defcon": 88,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 62,
-                  "assists": 124,
-                  "bonus": 116,
-                  "clean_sheets": 26,
-                  "ga": 104,
-                  "defcon": 65
-                },
-                "form": [
-                  3,
-                  2,
-                  2,
-                  1,
-                  2
-                ],
+                "form": 3.8,
+                "season_xg": 1.53,
+                "season_xa": 1.39,
+                "season_xgi": 2.92,
+                "season_minutes": 574,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -504330,12 +504110,12 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "MCI",
+                    "opponent": "HUL",
                     "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
+                    "difficulty": 3,
                     "kickoff_time": "2027-04-10T14:00:00Z"
                   }
                 ],
@@ -504347,11 +504127,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_in": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_out": false
+                "xgi": 0.0
               },
               {
                 "name": "Wissa",
@@ -510407,18 +510183,19 @@
                 "subbed_out": false
               },
               {
-                "name": "Rayan",
+                "name": "Rashford",
                 "position": "MID",
-                "club": "BOU",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/499604.png",
-                "shirt_color": "#DA020E",
+                "club": "MUN",
+                "club_id": 16,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/176297.png",
+                "shirt_color": "#DA291C",
                 "initials": "RA",
-                "season_points": 45,
+                "season_points": 30,
                 "next_fixtures": [
                   {
                     "event": 18,
-                    "opponent": "CRY",
-                    "is_home": false,
+                    "opponent": "SUN",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
@@ -510427,87 +510204,74 @@
                   },
                   {
                     "event": 19,
-                    "opponent": "AVL",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2027-01-02T17:30:00Z"
-                  },
-                  {
-                    "event": 20,
                     "opponent": "BHA",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-01-05T19:30:00Z"
+                    "kickoff_time": "2027-01-02T12:30:00Z"
                   },
                   {
-                    "event": 21,
-                    "opponent": "IPS",
+                    "event": 20,
+                    "opponent": "NEW",
                     "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 2,
-                    "kickoff_time": "2027-01-17T14:00:00Z"
+                    "difficulty": 3,
+                    "kickoff_time": "2027-01-07T20:00:00Z"
                   },
                   {
-                    "event": 22,
-                    "opponent": "NFO",
+                    "event": 21,
+                    "opponent": "AVL",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-01-24T14:00:00Z"
+                    "kickoff_time": "2027-01-16T17:30:00Z"
+                  },
+                  {
+                    "event": 22,
+                    "opponent": "LIV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 4,
+                    "kickoff_time": "2027-01-24T16:30:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 15,
-                    "points": 2,
-                    "opponent_label": "ars"
+                    "points": 4,
+                    "opponent_label": "cry"
                   },
                   {
                     "event": 16,
-                    "points": 1,
-                    "opponent_label": "COV"
+                    "points": 4,
+                    "opponent_label": "ars"
                   },
                   {
                     "event": 17,
-                    "points": 2,
-                    "opponent_label": "tot"
+                    "points": 11,
+                    "opponent_label": "NFO"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 1,
-                "season_assists": 0,
-                "season_clean_sheets": 5,
-                "season_bonus": 0,
-                "season_defcon": 88,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 62,
-                  "assists": 124,
-                  "bonus": 116,
-                  "clean_sheets": 26,
-                  "ga": 104,
-                  "defcon": 65
-                },
-                "form": [
-                  3,
-                  2,
-                  2,
-                  1,
-                  2
-                ],
+                "form": 3.8,
+                "season_xg": 1.53,
+                "season_xa": 1.39,
+                "season_xgi": 2.92,
+                "season_minutes": 574,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -510517,12 +510281,12 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "EVE",
+                    "opponent": "IPS",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 3,
+                    "difficulty": 2,
                     "kickoff_time": "2027-04-17T14:00:00Z"
                   }
                 ],
@@ -510534,11 +510298,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_in": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_out": false
+                "xgi": 0.0
               },
               {
                 "name": "Wissa",
@@ -534910,18 +534670,19 @@
                 "subbed_out": false
               },
               {
-                "name": "Rayan",
+                "name": "Rashford",
                 "position": "MID",
-                "club": "BOU",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/499604.png",
-                "shirt_color": "#DA020E",
+                "club": "MUN",
+                "club_id": 16,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/176297.png",
+                "shirt_color": "#DA291C",
                 "initials": "RA",
-                "season_points": 45,
+                "season_points": 30,
                 "next_fixtures": [
                   {
                     "event": 18,
-                    "opponent": "CRY",
-                    "is_home": false,
+                    "opponent": "SUN",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
@@ -534930,87 +534691,74 @@
                   },
                   {
                     "event": 19,
-                    "opponent": "AVL",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2027-01-02T17:30:00Z"
-                  },
-                  {
-                    "event": 20,
                     "opponent": "BHA",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-01-05T19:30:00Z"
+                    "kickoff_time": "2027-01-02T12:30:00Z"
                   },
                   {
-                    "event": 21,
-                    "opponent": "IPS",
+                    "event": 20,
+                    "opponent": "NEW",
                     "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 2,
-                    "kickoff_time": "2027-01-17T14:00:00Z"
+                    "difficulty": 3,
+                    "kickoff_time": "2027-01-07T20:00:00Z"
                   },
                   {
-                    "event": 22,
-                    "opponent": "NFO",
+                    "event": 21,
+                    "opponent": "AVL",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-01-24T14:00:00Z"
+                    "kickoff_time": "2027-01-16T17:30:00Z"
+                  },
+                  {
+                    "event": 22,
+                    "opponent": "LIV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 4,
+                    "kickoff_time": "2027-01-24T16:30:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 15,
-                    "points": 2,
-                    "opponent_label": "ars"
+                    "points": 4,
+                    "opponent_label": "cry"
                   },
                   {
                     "event": 16,
-                    "points": 1,
-                    "opponent_label": "COV"
+                    "points": 4,
+                    "opponent_label": "ars"
                   },
                   {
                     "event": 17,
-                    "points": 2,
-                    "opponent_label": "tot"
+                    "points": 11,
+                    "opponent_label": "NFO"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 1,
-                "season_assists": 0,
-                "season_clean_sheets": 5,
-                "season_bonus": 0,
-                "season_defcon": 88,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 62,
-                  "assists": 124,
-                  "bonus": 116,
-                  "clean_sheets": 26,
-                  "ga": 104,
-                  "defcon": 65
-                },
-                "form": [
-                  3,
-                  2,
-                  2,
-                  1,
-                  2
-                ],
+                "form": 3.8,
+                "season_xg": 1.53,
+                "season_xa": 1.39,
+                "season_xgi": 2.92,
+                "season_minutes": 574,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -535020,12 +534768,12 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "ARS",
+                    "opponent": "CRY",
                     "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
+                    "difficulty": 2,
                     "kickoff_time": "2027-04-24T14:00:00Z"
                   }
                 ],
@@ -535037,11 +534785,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_in": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_out": false
+                "xgi": 0.0
               },
               {
                 "name": "Wissa",
@@ -541066,18 +540810,19 @@
                 "subbed_out": false
               },
               {
-                "name": "Rayan",
+                "name": "Rashford",
                 "position": "MID",
-                "club": "BOU",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/499604.png",
-                "shirt_color": "#DA020E",
+                "club": "MUN",
+                "club_id": 16,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/176297.png",
+                "shirt_color": "#DA291C",
                 "initials": "RA",
-                "season_points": 45,
+                "season_points": 30,
                 "next_fixtures": [
                   {
                     "event": 18,
-                    "opponent": "CRY",
-                    "is_home": false,
+                    "opponent": "SUN",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
@@ -541086,87 +540831,74 @@
                   },
                   {
                     "event": 19,
-                    "opponent": "AVL",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2027-01-02T17:30:00Z"
-                  },
-                  {
-                    "event": 20,
                     "opponent": "BHA",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-01-05T19:30:00Z"
+                    "kickoff_time": "2027-01-02T12:30:00Z"
                   },
                   {
-                    "event": 21,
-                    "opponent": "IPS",
+                    "event": 20,
+                    "opponent": "NEW",
                     "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 2,
-                    "kickoff_time": "2027-01-17T14:00:00Z"
+                    "difficulty": 3,
+                    "kickoff_time": "2027-01-07T20:00:00Z"
                   },
                   {
-                    "event": 22,
-                    "opponent": "NFO",
+                    "event": 21,
+                    "opponent": "AVL",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-01-24T14:00:00Z"
+                    "kickoff_time": "2027-01-16T17:30:00Z"
+                  },
+                  {
+                    "event": 22,
+                    "opponent": "LIV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 4,
+                    "kickoff_time": "2027-01-24T16:30:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 15,
-                    "points": 2,
-                    "opponent_label": "ars"
+                    "points": 4,
+                    "opponent_label": "cry"
                   },
                   {
                     "event": 16,
-                    "points": 1,
-                    "opponent_label": "COV"
+                    "points": 4,
+                    "opponent_label": "ars"
                   },
                   {
                     "event": 17,
-                    "points": 2,
-                    "opponent_label": "tot"
+                    "points": 11,
+                    "opponent_label": "NFO"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 1,
-                "season_assists": 0,
-                "season_clean_sheets": 5,
-                "season_bonus": 0,
-                "season_defcon": 88,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 62,
-                  "assists": 124,
-                  "bonus": 116,
-                  "clean_sheets": 26,
-                  "ga": 104,
-                  "defcon": 65
-                },
-                "form": [
-                  3,
-                  2,
-                  2,
-                  1,
-                  2
-                ],
+                "form": 3.8,
+                "season_xg": 1.53,
+                "season_xa": 1.39,
+                "season_xgi": 2.92,
+                "season_minutes": 574,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -541176,12 +540908,12 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "HUL",
+                    "opponent": "COV",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 3,
+                    "difficulty": 2,
                     "kickoff_time": "2027-05-01T14:00:00Z"
                   }
                 ],
@@ -541193,11 +540925,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_in": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_out": false
+                "xgi": 0.0
               },
               {
                 "name": "Wissa",
@@ -561496,18 +561224,19 @@
                 "subbed_out": false
               },
               {
-                "name": "Rayan",
+                "name": "Rashford",
                 "position": "MID",
-                "club": "BOU",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/499604.png",
-                "shirt_color": "#DA020E",
+                "club": "MUN",
+                "club_id": 16,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/176297.png",
+                "shirt_color": "#DA291C",
                 "initials": "RA",
-                "season_points": 45,
+                "season_points": 30,
                 "next_fixtures": [
                   {
                     "event": 18,
-                    "opponent": "CRY",
-                    "is_home": false,
+                    "opponent": "SUN",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
@@ -561516,87 +561245,74 @@
                   },
                   {
                     "event": 19,
-                    "opponent": "AVL",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2027-01-02T17:30:00Z"
-                  },
-                  {
-                    "event": 20,
                     "opponent": "BHA",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-01-05T19:30:00Z"
+                    "kickoff_time": "2027-01-02T12:30:00Z"
                   },
                   {
-                    "event": 21,
-                    "opponent": "IPS",
+                    "event": 20,
+                    "opponent": "NEW",
                     "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 2,
-                    "kickoff_time": "2027-01-17T14:00:00Z"
+                    "difficulty": 3,
+                    "kickoff_time": "2027-01-07T20:00:00Z"
                   },
                   {
-                    "event": 22,
-                    "opponent": "NFO",
+                    "event": 21,
+                    "opponent": "AVL",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-01-24T14:00:00Z"
+                    "kickoff_time": "2027-01-16T17:30:00Z"
+                  },
+                  {
+                    "event": 22,
+                    "opponent": "LIV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 4,
+                    "kickoff_time": "2027-01-24T16:30:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 15,
-                    "points": 2,
-                    "opponent_label": "ars"
+                    "points": 4,
+                    "opponent_label": "cry"
                   },
                   {
                     "event": 16,
-                    "points": 1,
-                    "opponent_label": "COV"
+                    "points": 4,
+                    "opponent_label": "ars"
                   },
                   {
                     "event": 17,
-                    "points": 2,
-                    "opponent_label": "tot"
+                    "points": 11,
+                    "opponent_label": "NFO"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 1,
-                "season_assists": 0,
-                "season_clean_sheets": 5,
-                "season_bonus": 0,
-                "season_defcon": 88,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 62,
-                  "assists": 124,
-                  "bonus": 116,
-                  "clean_sheets": 26,
-                  "ga": 104,
-                  "defcon": 65
-                },
-                "form": [
-                  3,
-                  2,
-                  2,
-                  1,
-                  2
-                ],
+                "form": 3.8,
+                "season_xg": 1.53,
+                "season_xa": 1.39,
+                "season_xgi": 2.92,
+                "season_minutes": 574,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -561606,12 +561322,12 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "MUN",
-                    "is_home": true,
+                    "opponent": "BOU",
+                    "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 2,
+                    "difficulty": 3,
                     "kickoff_time": "2027-05-08T14:00:00Z"
                   }
                 ],
@@ -561623,11 +561339,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_in": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_out": false
+                "xgi": 0.0
               },
               {
                 "name": "Wissa",
@@ -581930,18 +581642,19 @@
                 "subbed_out": false
               },
               {
-                "name": "Rayan",
+                "name": "Rashford",
                 "position": "MID",
-                "club": "BOU",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/499604.png",
-                "shirt_color": "#DA020E",
+                "club": "MUN",
+                "club_id": 16,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/176297.png",
+                "shirt_color": "#DA291C",
                 "initials": "RA",
-                "season_points": 45,
+                "season_points": 30,
                 "next_fixtures": [
                   {
                     "event": 18,
-                    "opponent": "CRY",
-                    "is_home": false,
+                    "opponent": "SUN",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
@@ -581950,87 +581663,74 @@
                   },
                   {
                     "event": 19,
-                    "opponent": "AVL",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2027-01-02T17:30:00Z"
-                  },
-                  {
-                    "event": 20,
                     "opponent": "BHA",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-01-05T19:30:00Z"
+                    "kickoff_time": "2027-01-02T12:30:00Z"
                   },
                   {
-                    "event": 21,
-                    "opponent": "IPS",
+                    "event": 20,
+                    "opponent": "NEW",
                     "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 2,
-                    "kickoff_time": "2027-01-17T14:00:00Z"
+                    "difficulty": 3,
+                    "kickoff_time": "2027-01-07T20:00:00Z"
                   },
                   {
-                    "event": 22,
-                    "opponent": "NFO",
+                    "event": 21,
+                    "opponent": "AVL",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-01-24T14:00:00Z"
+                    "kickoff_time": "2027-01-16T17:30:00Z"
+                  },
+                  {
+                    "event": 22,
+                    "opponent": "LIV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 4,
+                    "kickoff_time": "2027-01-24T16:30:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 15,
-                    "points": 2,
-                    "opponent_label": "ars"
+                    "points": 4,
+                    "opponent_label": "cry"
                   },
                   {
                     "event": 16,
-                    "points": 1,
-                    "opponent_label": "COV"
+                    "points": 4,
+                    "opponent_label": "ars"
                   },
                   {
                     "event": 17,
-                    "points": 2,
-                    "opponent_label": "tot"
+                    "points": 11,
+                    "opponent_label": "NFO"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 1,
-                "season_assists": 0,
-                "season_clean_sheets": 5,
-                "season_bonus": 0,
-                "season_defcon": 88,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 62,
-                  "assists": 124,
-                  "bonus": 116,
-                  "clean_sheets": 26,
-                  "ga": 104,
-                  "defcon": 65
-                },
-                "form": [
-                  3,
-                  2,
-                  2,
-                  1,
-                  2
-                ],
+                "form": 3.8,
+                "season_xg": 1.53,
+                "season_xa": 1.39,
+                "season_xgi": 2.92,
+                "season_minutes": 574,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -582040,8 +581740,8 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "SUN",
-                    "is_home": false,
+                    "opponent": "LEE",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
@@ -582057,11 +581757,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_in": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_out": false
+                "xgi": 0.0
               },
               {
                 "name": "Wissa",
@@ -596286,18 +595982,19 @@
                 "subbed_out": false
               },
               {
-                "name": "Rayan",
+                "name": "Rashford",
                 "position": "MID",
-                "club": "BOU",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/499604.png",
-                "shirt_color": "#DA020E",
+                "club": "MUN",
+                "club_id": 16,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/176297.png",
+                "shirt_color": "#DA291C",
                 "initials": "RA",
-                "season_points": 45,
+                "season_points": 30,
                 "next_fixtures": [
                   {
                     "event": 18,
-                    "opponent": "CRY",
-                    "is_home": false,
+                    "opponent": "SUN",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
@@ -596306,87 +596003,74 @@
                   },
                   {
                     "event": 19,
-                    "opponent": "AVL",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2027-01-02T17:30:00Z"
-                  },
-                  {
-                    "event": 20,
                     "opponent": "BHA",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-01-05T19:30:00Z"
+                    "kickoff_time": "2027-01-02T12:30:00Z"
                   },
                   {
-                    "event": 21,
-                    "opponent": "IPS",
+                    "event": 20,
+                    "opponent": "NEW",
                     "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 2,
-                    "kickoff_time": "2027-01-17T14:00:00Z"
+                    "difficulty": 3,
+                    "kickoff_time": "2027-01-07T20:00:00Z"
                   },
                   {
-                    "event": 22,
-                    "opponent": "NFO",
+                    "event": 21,
+                    "opponent": "AVL",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-01-24T14:00:00Z"
+                    "kickoff_time": "2027-01-16T17:30:00Z"
+                  },
+                  {
+                    "event": 22,
+                    "opponent": "LIV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 4,
+                    "kickoff_time": "2027-01-24T16:30:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 15,
-                    "points": 2,
-                    "opponent_label": "ars"
+                    "points": 4,
+                    "opponent_label": "cry"
                   },
                   {
                     "event": 16,
-                    "points": 1,
-                    "opponent_label": "COV"
+                    "points": 4,
+                    "opponent_label": "ars"
                   },
                   {
                     "event": 17,
-                    "points": 2,
-                    "opponent_label": "tot"
+                    "points": 11,
+                    "opponent_label": "NFO"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 1,
-                "season_assists": 0,
-                "season_clean_sheets": 5,
-                "season_bonus": 0,
-                "season_defcon": 88,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 62,
-                  "assists": 124,
-                  "bonus": 116,
-                  "clean_sheets": 26,
-                  "ga": 104,
-                  "defcon": 65
-                },
-                "form": [
-                  3,
-                  2,
-                  2,
-                  1,
-                  2
-                ],
+                "form": 3.8,
+                "season_xg": 1.53,
+                "season_xa": 1.39,
+                "season_xgi": 2.92,
+                "season_minutes": 574,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -596396,8 +596080,8 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "CHE",
-                    "is_home": true,
+                    "opponent": "TOT",
+                    "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
@@ -596413,11 +596097,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_in": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_out": false
+                "xgi": 0.0
               },
               {
                 "name": "Wissa",
@@ -618740,18 +618420,19 @@
                 "subbed_out": false
               },
               {
-                "name": "Rayan",
+                "name": "Rashford",
                 "position": "MID",
-                "club": "BOU",
-                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/499604.png",
-                "shirt_color": "#DA020E",
+                "club": "MUN",
+                "club_id": 16,
+                "photo_url": "https://resources.premierleague.com/premierleague25/photos/players/110x140/176297.png",
+                "shirt_color": "#DA291C",
                 "initials": "RA",
-                "season_points": 45,
+                "season_points": 30,
                 "next_fixtures": [
                   {
                     "event": 18,
-                    "opponent": "CRY",
-                    "is_home": false,
+                    "opponent": "SUN",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
@@ -618760,87 +618441,74 @@
                   },
                   {
                     "event": 19,
-                    "opponent": "AVL",
-                    "is_home": true,
-                    "team_score": null,
-                    "opponent_score": null,
-                    "finished": false,
-                    "difficulty": 3,
-                    "kickoff_time": "2027-01-02T17:30:00Z"
-                  },
-                  {
-                    "event": 20,
                     "opponent": "BHA",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 4,
-                    "kickoff_time": "2027-01-05T19:30:00Z"
+                    "kickoff_time": "2027-01-02T12:30:00Z"
                   },
                   {
-                    "event": 21,
-                    "opponent": "IPS",
+                    "event": 20,
+                    "opponent": "NEW",
                     "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 2,
-                    "kickoff_time": "2027-01-17T14:00:00Z"
+                    "difficulty": 3,
+                    "kickoff_time": "2027-01-07T20:00:00Z"
                   },
                   {
-                    "event": 22,
-                    "opponent": "NFO",
+                    "event": 21,
+                    "opponent": "AVL",
                     "is_home": false,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
                     "difficulty": 3,
-                    "kickoff_time": "2027-01-24T14:00:00Z"
+                    "kickoff_time": "2027-01-16T17:30:00Z"
+                  },
+                  {
+                    "event": 22,
+                    "opponent": "LIV",
+                    "is_home": true,
+                    "team_score": null,
+                    "opponent_score": null,
+                    "finished": false,
+                    "difficulty": 4,
+                    "kickoff_time": "2027-01-24T16:30:00Z"
                   }
                 ],
                 "recent_scores": [
                   {
                     "event": 15,
-                    "points": 2,
-                    "opponent_label": "ars"
+                    "points": 4,
+                    "opponent_label": "cry"
                   },
                   {
                     "event": 16,
-                    "points": 1,
-                    "opponent_label": "COV"
+                    "points": 4,
+                    "opponent_label": "ars"
                   },
                   {
                     "event": 17,
-                    "points": 2,
-                    "opponent_label": "tot"
+                    "points": 11,
+                    "opponent_label": "NFO"
                   }
                 ],
-                "schema_v": 2,
-                "season_goals": 1,
-                "season_assists": 0,
-                "season_clean_sheets": 5,
-                "season_bonus": 0,
-                "season_defcon": 88,
-                "badges": [],
-                "position_ranks": {
-                  "goals": 62,
-                  "assists": 124,
-                  "bonus": 116,
-                  "clean_sheets": 26,
-                  "ga": 104,
-                  "defcon": 65
-                },
-                "form": [
-                  3,
-                  2,
-                  2,
-                  1,
-                  2
-                ],
+                "form": 3.8,
+                "season_xg": 1.53,
+                "season_xa": 1.39,
+                "season_xgi": 2.92,
+                "season_minutes": 574,
+                "api_rank": null,
                 "is_captain": false,
                 "is_vice_captain": false,
+                "subbed_in": false,
+                "subbed_out": false,
                 "base_points": 0,
+                "points": 0,
                 "goals": 0,
                 "assists": 0,
                 "minutes": 0,
@@ -618850,12 +618518,12 @@
                 "defensive_contribution_count": 0,
                 "opponents": [
                   {
-                    "opponent": "LIV",
-                    "is_home": false,
+                    "opponent": "FUL",
+                    "is_home": true,
                     "team_score": null,
                     "opponent_score": null,
                     "finished": false,
-                    "difficulty": 4,
+                    "difficulty": 2,
                     "kickoff_time": "2027-05-30T15:00:00Z"
                   }
                 ],
@@ -618867,11 +618535,7 @@
                 "saves": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "xgi": 0.0,
-                "subbed_in": false,
-                "multiplier": 1,
-                "points": 0,
-                "subbed_out": false
+                "xgi": 0.0
               },
               {
                 "name": "Wissa",
@@ -626263,6 +625927,15 @@
       "player_in": "Alysson",
       "player_out": "E.Le F\u00e9e",
       "kind": "Waiver"
+    },
+    {
+      "event": 18,
+      "team_name": "Eki-Tiki",
+      "manager_name": "Hugh Chalmers",
+      "league_entry_id": 27143,
+      "player_in": "Rashford",
+      "player_out": "Rayan",
+      "kind": "Free Agent"
     }
   ],
   "best_signings": [
@@ -629460,8 +629133,8 @@
       "league_entry_id": 27143,
       "kind": "Waiver",
       "signed_event": 9,
-      "dropped_event": null,
-      "still_owned": true,
+      "dropped_event": 18,
+      "still_owned": false,
       "gameweeks_owned": 9,
       "total_points": 20,
       "team_points": 18,
